@@ -1,5 +1,5 @@
 {
-  "date": "November 30, 2026",
+  "date": "December 02, 2026",
   "categories": {
     "zkp-finance": {
       "title": "ZKP in Finance",
@@ -7,20 +7,28 @@
       "color": "#ffb900",
       "articles": [
         {
+          "title": "LayerZero builds a hash-based Jolt Pro prover as a second post-quantum path for Zero",
+          "description": "LayerZero's dual post-quantum paths enhance blockchain resilience, ensuring security against potential quantum threats and diversifying cryptographic foundations.\nThe post LayerZero builds a hash-based Jolt Pro prover as a second post-quantum path for Zero ap…",
+          "url": "https://cryptobriefing.com/layerzero-hash-based-jolt-pro-prover-zero/",
+          "source": "Crypto Briefing",
+          "published": "2026-11-30T06:31:54Z",
+          "image": "https://static.cryptobriefing.com/wp-content/uploads/2026/11/30013145/library-layerzero-builds-a-hash-based-jolt-pro-prover-as-a-secon-800x450.jpg"
+        },
+        {
+          "title": "Anthropic lattice ‘breakthrough’ report, but many rumors ‘wrong’: Hodler’s Digest",
+          "description": "Rumors that AI models are on the verge of breaking Lattice or RSA cryptography reach fever pitch. Ethereum makes upgraded defenses against AI and quantum threats its top priority.",
+          "url": "https://cointelegraph.com/magazine/anthropic-lattice-breakthrough-report-but-many-rumors-wrong-hodlers-digest",
+          "source": "Cointelegraph",
+          "published": "2026-11-29T23:10:47Z",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8MKVK0RAQEKXNXHKKKQZK47/collage-2.jpg"
+        },
+        {
           "title": "Starknet highlights quantum computing threats to elliptic-curve SNARKs",
           "description": "The rise of quantum computing challenges traditional cryptographic systems, urging a shift towards more resilient, hash-based alternatives.\nThe post Starknet highlights quantum computing threats to elliptic-curve SNARKs appeared first on Crypto Briefing.",
           "url": "https://cryptobriefing.com/starknet-quantum-threats-elliptic-curve-snarks/",
           "source": "Crypto Briefing",
           "published": "2026-11-26T15:37:44Z",
           "image": "https://static.cryptobriefing.com/wp-content/uploads/2026/11/26103734/library-starknet-highlights-quantum-computing-threats-to-ellipti-800x450.jpg"
-        },
-        {
-          "title": "Extended sets XTEN airdrop for Nov. 29, a day before trading begins",
-          "description": "The staggered XTEN airdrop could impact initial trading liquidity and influence user engagement, affecting Extended's market dynamics and growth.\nThe post Extended sets XTEN airdrop for Nov. 29, a day before trading begins appeared first on Crypto Briefing.",
-          "url": "https://cryptobriefing.com/extended-xten-airdrop-nov-29/",
-          "source": "Crypto Briefing",
-          "published": "2026-11-26T14:21:39Z",
-          "image": "https://static.cryptobriefing.com/wp-content/uploads/2026/11/26092127/library-extended-sets-xten-airdrop-for-nov-29-a-day-before-tradi-800x450.jpg"
         }
       ]
     },
@@ -77,68 +85,68 @@
       "color": "#00a4ef",
       "articles": [
         {
-          "title": "Franklin Templeton to add Hyperliquid’s HYPE to its EZPZ ETF on Dec. 1",
-          "description": "Franklin Templeton's EZPZ crypto index ETF adds Hyperliquid's HYPE on Dec. 1 per an SEC filing, landing amid a 23% monthly decline and a Dec. 6 token unlock.\nThe post Franklin Templeton to add Hyperliquid’s HYPE to its EZPZ ETF on Dec. 1 appeared first on Val…",
-          "url": "https://www.valuewalk.com/franklin-templeton-ezpz-hype-etf-dec-1/",
-          "source": "ValueWalk",
-          "published": "2026-11-29T16:07:28Z",
-          "image": "https://www.valuewalk.com/wp-content/uploads/2026/11/senseserp-1795968428.jpg"
+          "title": "XRP Ledger’s tokenized fund market posts 10x annual growth, led by credit funds",
+          "description": "Tokenized funds on XRP Ledger have grown from $309.6 million to $3.2 billion in a year, making it the fifth-largest blockchain for these investment products.",
+          "url": "https://cointelegraph.com/news/xrp-ledgers-tokenized-fund-market-posts-10x-annual-growth-credit-funds",
+          "source": "Cointelegraph",
+          "published": "2026-11-30T19:26:45Z",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8PQTWSH0F3X1H3GKQVQ8VA8/ripple-vs-xrp-vs-xrp-ledger-1280x853.webp"
         },
         {
-          "title": "Tokenized Finance Cannot Escape Liquidity Risk",
-          "description": "Imagine owning an investment that can change hands on Saturday night, but cannot be redeemed for a bank balance until Monday. The software behind this transaction may be working perfectly. The difficulty is turning the investment into money to pay a bill. Thi…",
-          "url": "https://www.fairobserver.com/economics/tokenized-finance-cannot-escape-liquidity-risk/",
-          "source": "Fair Observer",
-          "published": "2026-11-29T13:45:55Z",
-          "image": "https://www.fairobserver.com/wp-content/uploads/2026/11/BIS-building.jpg"
-        },
-        {
-          "title": "Staking Ethereum ETFs can earn investors extra income but getting out could come at a hidden cost",
-          "description": "When you sell a share in a staking Ethereum ETF, the buyer pays for it even if some of the ETH backing the fund is still committed to validating transactions on the network. You can leave the investment while those coins keep earning rewards, because selling …",
-          "url": "https://cryptoslate.com/grayscale-ethereum-etf-cash-redemptions-staked-ether/",
+          "title": "Russia’s 22% USDT tax threatens to undermine its new regulated crypto market",
+          "description": "Buying clearing members pay the tax to the clearinghouse in rubles at settlement, and brokers’ terms will determine what reaches customers.\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in…",
+          "url": "https://cryptoslate.com/russias-22-usdt-tax-threatens-to-undermine-its-new-regulated-crypto-market/",
           "source": "CryptoSlate",
-          "published": "2026-11-29T08:30:14Z",
-          "image": "https://cryptoslate.com/wp-content/uploads/2026/11/01-cash-now-ether-later-960x720.webp"
+          "published": "2026-11-30T18:30:04Z",
+          "image": "https://cryptoslate.com/wp-content/uploads/2026/11/usdt-ruble-settlement-counterweight-960x720.webp"
         },
         {
-          "title": "Binance widens stock trading in push into traditional finance",
-          "description": "Binance’s ambitions reflect a growing push across the crypto industry into mainstream financial markets amid a prolonged downturn in digital assets",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-29/binance-widens-stock-trading-in-push-into-traditional-finance",
-          "source": "Bloomberg",
-          "published": "2026-11-29T06:34:41Z",
-          "image": "https://bl-i.thgim.com/public/incoming/7pwnpb/article71757109.ece/alternates/LANDSCAPE_1200/2026-11-18T072444Z_1300262260_RC2JDOACOIMS_RTRMADP_3_FINTECH-CRYPTO-BINANCE.JPG"
+          "title": "Tom Lee’s Bitmine Adds $12.5M in Ethereum, Citing Fears Encryption May Be Cracked",
+          "description": "Chairman Tom Lee pointed to fears that AI may be breaking encryption like 2048-bit RSA to argue institutions will flock to blockchain settlement—but cryptographers say the underlying result doesn’t threaten Bitcoin or Ethereum.",
+          "url": "https://decrypt.co/384260/tom-lee-bitmine-ethereum-fears-encryption-may-be-cracked",
+          "source": "Decrypt",
+          "published": "2026-11-30T17:46:02Z",
+          "image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/05/Ethereum-decrypt-style-04-gID_7.png"
         },
         {
-          "title": "Binance to offer trading in over 1,000 Hong Kong stocks, ETFs from Dec 1",
-          "description": "The announcement was made by Yi He, Binance's co-chief executive officer and co-founder, at a conference in Bangkok on Sunday",
-          "url": "https://www.business-standard.com/markets/cryptocurrency/binance-to-offer-trading-in-over-1-000-hong-kong-stocks-etfs-from-dec-1-126112900153_1.html",
-          "source": "Business Standard",
-          "published": "2026-11-29T05:11:20Z",
-          "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-11/29/full/1795928793-8907.jpg"
+          "title": "USD1’s Slide to 94 Cents Shows What Stablecoins Can Cost Corporate Treasurers",
+          "description": "The trajectory of cryptocurrency’s institutional adoption has been defined by a pace of one step forward, two steps back. After all, while the institutional digital asset space readies for the impact of the GENIUS Act taking effect on Jan. 18, 2027, bitcoin h…",
+          "url": "https://www.pymnts.com/cryptocurrency/2026/usd1s-slide-to-94-cents-shows-what-stablecoins-can-cost-corporate-treasurers/",
+          "source": "pymnts.com",
+          "published": "2026-11-30T17:02:02Z",
+          "image": "https://www.pymnts.com/wp-content/uploads/2026/11/stablecoins-treasury.jpeg"
         },
         {
-          "title": "Bank of Japan Official Wants Stablecoins Wired to Central Bank Money",
-          "description": "A Bank of Japan executive says stablecoins need reserve rules and links to central bank money to keep face value, as dollar coins dominate a $279 billion market.",
-          "url": "https://www.dcforecasts.com/blockchain-news/bank-of-japan-stablecoins-central-bank-money/",
-          "source": "Dcforecasts.com",
-          "published": "2026-11-29T00:45:10Z",
-          "image": "https://www.dcforecasts.com/wp-content/uploads/2026/11/bank-of-japan-stablecoins-central-bank-money.webp"
+          "title": "Paper firms, real money: ED uncovers illegal crypto remittances in Bengaluru",
+          "description": "ED raids Bengaluru premises, probes Aspora and Dodo Payments for illegal crypto/stablecoin remittances, FEMA violations, paper firms, and Dubai property buys.",
+          "url": "https://timesofindia.indiatimes.com/city/bengaluru/paper-firms-real-money-ed-uncovers-illegal-crypto-remittances-in-bengaluru/articleshow/136301291.cms",
+          "source": "The Times of India",
+          "published": "2026-11-30T15:46:39Z",
+          "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136301289/136301289.jpg"
         },
         {
-          "title": "Ukraine passes crypto tax bill, leaving a question for stablecoin recipients",
-          "description": "The bill would tax annual crypto gains and bring providers under oversight, with the exact rules for stablecoin recipients still unclear.\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in y…",
-          "url": "https://cryptoslate.com/ukraine-passes-crypto-tax-bill-leaving-a-question-for-stablecoin-recipients/",
+          "title": "Creative Destruction: 9/11, Enron, and American Bitcoin",
+          "description": "“The process of transformation, even if it brings revolutionary change, is likely to be a long one, absent some catastrophic and catalyzing event — like a new Pearl Harbor.”— REBUILDING AMERICA’S DEFENSES: Strategy, Forces and Resources for a New Century by T…",
+          "url": "https://activistpost.com/creative-destruction-9-11-enron-and-american-bitcoin/",
+          "source": "Activistpost.com",
+          "published": "2026-11-30T14:00:00Z",
+          "image": "https://activistpost.com/wp-content/uploads/2026/11/istockphoto-1332373834-612x612-1.jpg"
+        },
+        {
+          "title": "Brazil’s stock exchange wants a stablecoin to settle tokenized trades around the clock",
+          "description": "Banco B3 would issue the real-linked stablecoin while the exchange runs the technology and six partners build integrations.\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+          "url": "https://cryptoslate.com/brazils-stock-exchange-wants-a-stablecoin-to-settle-tokenized-trades-around-the-clock/",
           "source": "CryptoSlate",
-          "published": "2026-11-28T23:30:29Z",
-          "image": "https://cryptoslate.com/wp-content/uploads/2026/11/ukraine-crypto-tax-stencil-960x720.webp"
+          "published": "2026-11-30T01:10:38Z",
+          "image": "https://cryptoslate.com/wp-content/uploads/2026/11/brazil-tokenized-trade-balance-960x720.webp"
         },
         {
-          "title": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
-          "description": "Vercel Security Checkpoint\ncle1::1795892914-bnNyW2x9XJZcYxow7rDtkIQzhLTg0rXx-3c4bf8e3a7d5",
-          "url": "https://biztoc.com/x/83edbc59ca0318fc",
-          "source": "Biztoc.com",
-          "published": "2026-11-28T19:08:37Z",
-          "image": "https://cdn.biztoc.com/83edbc59ca0318fc_s.webp"
+          "title": "Binance Expands Footprint in Traditional Stock-Trading Space",
+          "description": "Binance reportedly aims to offer customers trading in Hong Kong-listed equities and exchange-traded funds. That’s per a Sunday (Nov. 29) report by Bloomberg News, which characterizes this move as part of Binance’s ongoing push beyond digital assets and into t…",
+          "url": "https://www.pymnts.com/cryptocurrency/2026/binance-expands-footprint-in-traditional-stock-trading-space/",
+          "source": "pymnts.com",
+          "published": "2026-11-29T20:59:46Z",
+          "image": "https://www.pymnts.com/wp-content/uploads/2025/05/Binance-Kraken.jpg"
         }
       ]
     },
@@ -148,60 +156,12 @@
       "color": "#00cc88",
       "articles": [
         {
-          "title": "Vitalik Buterin warns against rushing Ethereum gas change that could break some contracts",
-          "description": "Ethereum co-founder Vitalik Buterin has warned against rushing the Glamsterdam upgrade because its new gas rules could break some existing smart contracts. Developers are targeting Dec. 15 for a testnet activation. In a Nov. 28 post on X, Buterin acknowledged…",
-          "url": "https://cryptoslate.com/vitalik-buterin-warns-against-rushing-ethereum-gas-change-that-could-break-some-contracts/",
-          "source": "CryptoSlate",
-          "published": "2026-11-28T11:00:35Z",
-          "image": "https://cryptoslate.com/wp-content/uploads/2026/11/glamsterdam-01-meter-bypass.jpg"
-        },
-        {
-          "title": "Gelephu Mindfulness City’s New Central Bank Gives Binance a Conditional Nod",
-          "description": "Binance won in-principle approval from the Gelephu Central Bank, created by Royal Decree on Nov. 1, to build an Asia hub in Bhutan. A full licence still requires local capital, offices and staff.",
-          "url": "https://www.dcforecasts.com/binance-news/gelephu-mindfulness-city-binance-approval/",
-          "source": "Dcforecasts.com",
-          "published": "2026-11-28T08:39:08Z",
-          "image": "https://www.dcforecasts.com/wp-content/uploads/2026/11/gelephu-mindfulness-city-binance-approval.webp"
-        },
-        {
-          "title": "What Happens When You Mine Crypto in a Game Instead of Real Life?",
-          "description": "Learn how crypto mining games work, how they differ from real cryptocurrency mining, and what to know about rewards, withdrawals, costs and risks.",
-          "url": "https://hackread.com/what-happens-when-you-mine-crypto-in-game/",
-          "source": "HackRead",
-          "published": "2026-11-27T11:01:03Z",
-          "image": "https://hackread.com/wp-content/uploads/2026/11/what-happens-when-you-mine-crypto-in-game.jpg"
-        },
-        {
-          "title": "The​‍​‌‍​‍‌ Connection Between Digital Wallets and Modern Gaming Platforms",
-          "description": "The gaming industry has changed a lot, and one factor in that change is the evolution of digital technology and, more specifically, how people interact with entertainment. Take casino games on mobile devices, for example: modern game environments rely heavily…",
-          "url": "https://punchng.com/the-connection-between-digital-wallets-and-modern-gaming-platforms/",
-          "source": "The Punch",
-          "published": "2026-11-27T07:55:34Z",
-          "image": "https://cdn.punchng.com/wp-content/uploads/2026/11/27084435/gam_1795765475.webp"
-        },
-        {
-          "title": "CFTC Says FIs Can Count Stablecoins as Financial Resources, Not Cash",
-          "description": "Financial institutions are finding that digital dollars can be useful for moving money without necessarily being an acceptable substitute for the money they need in an emergency. In a Tuesday (Nov. 23) advisory, Commodity Futures Trading Commission staff said…",
-          "url": "https://www.pymnts.com/cryptocurrency/2026/cftc-says-financial-institutions-can-count-stablecoins-financial-resources-not-cash/",
-          "source": "pymnts.com",
-          "published": "2026-11-24T23:02:08Z",
-          "image": "https://www.pymnts.com/wp-content/uploads/2022/07/CFTC.png?quality=82"
-        },
-        {
-          "title": "Microsoft’s ‘Code Red’ Exposes Crypto’s Own Cloud Problem",
-          "description": "Key takeaways Microsoft has reportedly declared a “Code Red” to overhaul its engineering and crisis response after a global outage on November 12-13 that lasted about 24 hours. Coinbase’s May outage was traced to a cooling failure in an AWS data center: all f…",
-          "url": "https://www.newsbtc.com/market-news/microsoft-code-red-crypto-cloud-problem/",
-          "source": "newsBTC",
-          "published": "2026-11-24T16:50:14Z",
-          "image": "https://www.newsbtc.com/wp-content/uploads/2026/11/Code-Red_-Crypto-Cloud-Infrastructure-860x484.png"
-        },
-        {
-          "title": "ECB to let banks pledge more tokenized securities as collateral",
-          "description": "The ECB aims to start accepting securities issued on platforms licensed under the EU’s distributed ledger pilot program in June 2027.",
-          "url": "https://cointelegraph.com/news/ecb-expands-eurosystem-collateral-tokenized-securities",
+          "title": "USD1 recovered its peg, but can Gate’s customers get their tokens back on time?",
+          "description": "Gate said customers could get their USD1 back the day after requesting it, but the lending pool behind its yield product has almost no tokens left to withdraw.",
+          "url": "https://cointelegraph.com/news/usd1-recovered-peg-can-gates-customers-get-tokens-back-time",
           "source": "Cointelegraph",
-          "published": "2026-11-23T11:49:38Z",
-          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M39CZ68WWY72HF76F9JQMDJD/hi-what-is-a-decentralized-money-market-and-eu-stablecoin-3-1280x853.webp"
+          "published": "2026-11-30T22:42:35Z",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8P05D633SAM7ZB5VP74PP3V/hi-trump-speak-red-market-wlfi-1280x853.webp"
         }
       ]
     },
@@ -215,28 +175,28 @@
           "icon": "💡",
           "articles": [
             {
-              "title": "Show HN: Agentic trading on Solana without exposing private keys",
-              "description": "Founder of Beluga here. Beluga lets you run your own agent (Claude Code, Codex, OpenClaw) to trade a vault you own on Solana, without exposing your private keys.Most agent trading setups give the agent a private key and unilateral control over funds belonging…",
-              "url": "https://docs.beluga.financial/guides/agent-advisor/",
-              "source": "Beluga.financial",
-              "published": "2026-11-29T17:30:27Z",
-              "image": null
-            },
-            {
-              "title": "S&P cuts France’s credit outlook. What Bitcoin traders should watch Monday",
-              "description": "A 145-basis-point bond gap gives traders a baseline for watching credit spreads and dollar funding.\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-              "url": "https://cryptoslate.com/sp-cuts-frances-credit-outlook-what-bitcoin-traders-should-watch-monday/",
+              "title": "Hyperliquid’s $139 million silver market exposes a hidden risk in 24/7 commodity trading",
+              "description": "On Thanksgiving Sunday, CME’s 100-ounce silver futures were available while Hyperliquid’s own order book helped set the mark used for margin and liquidation.\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. G…",
+              "url": "https://cryptoslate.com/hyperliquids-139-million-silver-market-exposes-a-hidden-risk-in-24-7-commodity-trading/",
               "source": "CryptoSlate",
-              "published": "2026-11-29T16:10:46Z",
-              "image": "https://cryptoslate.com/wp-content/uploads/2026/11/french-bond-pressure-valve-960x720.webp"
+              "published": "2026-12-01T00:50:42Z",
+              "image": "https://cryptoslate.com/wp-content/uploads/2026/11/cme-hyperliquid-weekend-silver-960x720.webp"
             },
             {
-              "title": "Perps and Swaps: How to Trade the News on Decrypt",
-              "description": "Decrypt readers can now swap tokens and trade perpetual futures from a single Money Account. Here's how The Information Exchange works.",
-              "url": "https://decrypt.co/resources/perps-and-swaps-how-to-trade-the-news-on-decrypt",
-              "source": "Decrypt",
-              "published": "2026-11-23T18:15:45Z",
-              "image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2026/11/decrypt-trade-the-news-learn-gID_1-pID_2.png"
+              "title": "Strategy Spent $227M on STRC Stock and Bought Bitcoin at $59,842",
+              "description": "Strategy's Nov. 30 SEC filing shows $227.1 million of STRC repurchases and 1,195 bitcoin bought at $59,842, its lowest weekly price in November.",
+              "url": "https://www.dcforecasts.com/bitcoin-news/strc-stock-buybacks-strategy-bitcoin-59842/",
+              "source": "Dcforecasts.com",
+              "published": "2026-11-30T22:41:06Z",
+              "image": "https://www.dcforecasts.com/wp-content/uploads/2026/11/strc-stock-buybacks-strategy-bitcoin-59842.webp"
+            },
+            {
+              "title": "The island that gave America a founding father is weighing a $1 billion deal with a Bitcoin tycoon",
+              "description": "Nevis may let a Belgian multimillionaire develop a semiautonomous, tax-free zone covering nearly 12% of the country’s territory.",
+              "url": "https://fortune.com/2026/11/30/island-america-founding-father-1-billion-deal-bitcoin-tycoon/",
+              "source": "Fortune",
+              "published": "2026-11-30T18:26:40Z",
+              "image": "https://fortune.com/img-assets/wp-content/uploads/2026/11/GettyImages-1296518345-e1796062819354.jpg"
             }
           ]
         },
@@ -245,12 +205,20 @@
           "icon": "☁️",
           "articles": [
             {
-              "title": "Sam Bankman-Fried tries to blame everyone but himself for FTX crypto-crash in new doc",
-              "description": "A new documentary series sheds light on how famed fraudster Sam Bankman-Fried seduced two of his closest partners — one with romance (or lack thereof), another with business  — and how the deterioration of those relationships led to the undoing of his crypto …",
-              "url": "https://nypost.com/2026/11/29/business/sam-bankman-fried-tries-to-blame-everyone-but-himself-for-ftx-crypto-crash-in-new-doc/",
-              "source": "New York Post",
-              "published": "2026-11-29T14:00:00Z",
-              "image": "https://nypost.com/wp-content/uploads/sites/2/2026/11/newspress-collage-nw5ozbelx-1795819927838.jpg?quality=75&strip=all&1795802029&w=1200"
+              "title": "Trump’s crypto woes deepen as World Liberty token loses more than half its value",
+              "description": "The token linked to Trump's crypto venture World Liberty Financial has plunged 70% over the past week.",
+              "url": "https://www.businessinsider.com/donald-trump-crypto-world-liberty-financial-binance-perps-token-wlfi-2026-11",
+              "source": "Business Insider",
+              "published": "2026-11-30T19:59:36Z",
+              "image": "https://i.insider.com/6b0dcac373f126f9eccbbd53?width=1200&format=jpeg"
+            },
+            {
+              "title": "Chainlink jumps 10% as its Wall Street ambitions gain momentum on two fronts",
+              "description": "Chainlink's LINK token climbed 10% over the past 24 hours to $9.20 as the network deepened its integration with traditional finance. The rally comes as Fidelity Investments filed to launch a spot Chainlink exchange-traded fund (ETF), a day after enabling dire…",
+              "url": "https://cryptoslate.com/chainlink-jumps-10-as-its-wall-street-ambitions-gain-momentum-on-two-fronts/",
+              "source": "CryptoSlate",
+              "published": "2026-11-26T20:40:01Z",
+              "image": "https://cryptoslate.com/wp-content/uploads/2026/11/fidelity-chainlink-etf-filing-960x720.webp"
             },
             {
               "title": "Fidelity Files for Chainlink ETF. What Does It Mean for LINK?",
@@ -259,14 +227,6 @@
               "source": "newsBTC",
               "published": "2026-11-26T03:58:10Z",
               "image": "https://www.newsbtc.com/wp-content/uploads/2026/11/Chainlink-Hexagon-in-Glass-Vault-1.png"
-            },
-            {
-              "title": "Curator Karen Archey Wants Zero 10 to Showcase the Breadth of Digital Art",
-              "description": "This year’s edition, titled “Generation,” brings together modern generative works and historical material under a definition of digital art that goes well past the blockchain. \"A work does not necessarily have to be on a screen\" to be part of Zero 10, the cur…",
-              "url": "https://observer.com/2026/11/interview-curator-karen-archey-zero-10-digital-art-art-basel-miami-beach/",
-              "source": "Observer",
-              "published": "2026-11-24T18:58:22Z",
-              "image": "https://observer.com/wp-content/uploads/sites/2/2026/11/Karen_Archey_Zero_10_Ivan_Erofeev_for_Art_Basel_Courtesy_of_Art_B_HiRes-2.jpg?quality=80"
             }
           ]
         }
