@@ -1,5 +1,5 @@
 {
-  "date": "December 02, 2026",
+  "date": "December 03, 2026",
   "categories": {
     "zkp-finance": {
       "title": "ZKP in Finance",
@@ -68,14 +68,6 @@
           "source": "Crypto Briefing",
           "published": "2026-11-26T12:08:31Z",
           "image": "https://static.cryptobriefing.com/wp-content/uploads/2026/11/26070822/library-bnb-chain-unveils-new-l1-litepaper-built-for-high-freque-800x450.jpg"
-        },
-        {
-          "title": "Ethereum Foundation backs Keccak-256 to counter quantum, AI threats",
-          "description": "Ethlabs co-founder Julian Ma told Cointelegraph that AI poses a more immediate threat as Ethereum prepares for one of its biggest security overhauls since the Merge.",
-          "url": "https://cointelegraph.com/news/ethereum-foundation-keccak-256-counter-quantum-ai-threats",
-          "source": "Cointelegraph",
-          "published": "2026-11-25T18:54:51Z",
-          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M89SXA51G4YCM0WZSF0YF9C3/ethereum-characters-in-line-1280x543.webp"
         }
       ]
     },
@@ -85,68 +77,68 @@
       "color": "#00a4ef",
       "articles": [
         {
-          "title": "XRP Ledger’s tokenized fund market posts 10x annual growth, led by credit funds",
-          "description": "Tokenized funds on XRP Ledger have grown from $309.6 million to $3.2 billion in a year, making it the fifth-largest blockchain for these investment products.",
-          "url": "https://cointelegraph.com/news/xrp-ledgers-tokenized-fund-market-posts-10x-annual-growth-credit-funds",
+          "title": "Bitcoin needs to break a 13-year historical pattern to deliver a December rally",
+          "description": "Bitcoin enters December facing conflicting historical signals after suffering its steepest monthly decline since June 2022, falling 23.1% in November. According to CoinGlass data, Bitcoin is trading near $60,000 after eight consecutive weekly losses. The down…",
+          "url": "https://cryptoslate.com/bitcoin-needs-to-break-a-13-year-historical-pattern-to-deliver-a-december-rally/",
+          "source": "CryptoSlate",
+          "published": "2026-12-01T23:10:10Z",
+          "image": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-december-rebound-risk-960x720.webp"
+        },
+        {
+          "title": "Tokenized Deposits Give FinTechs a New Opening in Core Banking",
+          "description": "A smaller bank can add tokenized deposits without replacing its core, but it still has to account for every dollar that moves on the blockchain. Corporate treasurers are driving early demand for tokenized deposits, The Clearing House CEO David Watson told PYM…",
+          "url": "https://www.pymnts.com/blockchain/2026/tokenized-deposits-give-fintechs-a-new-opening-in-core-banking/",
+          "source": "pymnts.com",
+          "published": "2026-12-01T21:27:06Z",
+          "image": "https://www.pymnts.com/wp-content/uploads/2026/12/Blockchain-Tokenized-Deposits-1.jpg"
+        },
+        {
+          "title": "New CFTC picks, old hurdles: Can bipartisan leadership deliver for crypto?",
+          "description": "Two CFTC nominees could restore bipartisan leadership at the agency, but experts warn that legal limits and staffing shortages remain challenges for crypto regulation.",
+          "url": "https://cointelegraph.com/news/cftcs-new-commissioner-picks-mean-crypto-regulation",
           "source": "Cointelegraph",
-          "published": "2026-11-30T19:26:45Z",
-          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8PQTWSH0F3X1H3GKQVQ8VA8/ripple-vs-xrp-vs-xrp-ledger-1280x853.webp"
+          "published": "2026-12-01T20:23:20Z",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2TJB7047S01XKJY4FWVJGEK/judge-hammer-regulation-cftc-2-1280x853.webp"
         },
         {
-          "title": "Russia’s 22% USDT tax threatens to undermine its new regulated crypto market",
-          "description": "Buying clearing members pay the tax to the clearinghouse in rubles at settlement, and brokers’ terms will determine what reaches customers.\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in…",
-          "url": "https://cryptoslate.com/russias-22-usdt-tax-threatens-to-undermine-its-new-regulated-crypto-market/",
-          "source": "CryptoSlate",
-          "published": "2026-11-30T18:30:04Z",
-          "image": "https://cryptoslate.com/wp-content/uploads/2026/11/usdt-ruble-settlement-counterweight-960x720.webp"
+          "title": "Crypto may have grown up, but the Trump token crash shows a Wild West flavor remains",
+          "description": "The crypto market, despite its seeming maturation, still remains vulnerable to volatility and financial risks that have long plagued the sector.",
+          "url": "https://www.cnbc.com/2026/12/01/crypto-may-have-grown-up-but-the-trump-token-crash-shows-a-wild-west-flavor-remains-.html",
+          "source": "CNBC",
+          "published": "2026-12-01T20:00:22Z",
+          "image": "https://image.cnbcfm.com/api/v1/image/108182038-1754428092261-gettyimages-2227968862-raa-donaldtr250805_npHP0.jpeg?v=1754428127&w=1200&h=675"
         },
         {
-          "title": "Tom Lee’s Bitmine Adds $12.5M in Ethereum, Citing Fears Encryption May Be Cracked",
-          "description": "Chairman Tom Lee pointed to fears that AI may be breaking encryption like 2048-bit RSA to argue institutions will flock to blockchain settlement—but cryptographers say the underlying result doesn’t threaten Bitcoin or Ethereum.",
-          "url": "https://decrypt.co/384260/tom-lee-bitmine-ethereum-fears-encryption-may-be-cracked",
-          "source": "Decrypt",
-          "published": "2026-11-30T17:46:02Z",
-          "image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/05/Ethereum-decrypt-style-04-gID_7.png"
-        },
-        {
-          "title": "USD1’s Slide to 94 Cents Shows What Stablecoins Can Cost Corporate Treasurers",
-          "description": "The trajectory of cryptocurrency’s institutional adoption has been defined by a pace of one step forward, two steps back. After all, while the institutional digital asset space readies for the impact of the GENIUS Act taking effect on Jan. 18, 2027, bitcoin h…",
-          "url": "https://www.pymnts.com/cryptocurrency/2026/usd1s-slide-to-94-cents-shows-what-stablecoins-can-cost-corporate-treasurers/",
+          "title": "Stablecoins Are Unbundling the Bank",
+          "description": "Issuing money, distributing it, safeguarding it, financing its movement and guaranteeing its value are becoming separable businesses. At least, they are across the blockchain. A succession of developments over the past week, from Wall Street and Washington’s …",
+          "url": "https://www.pymnts.com/news/banking/2026/stablecoins-are-unbundling-the-bank/",
           "source": "pymnts.com",
-          "published": "2026-11-30T17:02:02Z",
-          "image": "https://www.pymnts.com/wp-content/uploads/2026/11/stablecoins-treasury.jpeg"
+          "published": "2026-12-01T19:20:20Z",
+          "image": "https://www.pymnts.com/wp-content/uploads/2026/12/stablecoins-bank.jpeg"
         },
         {
-          "title": "Paper firms, real money: ED uncovers illegal crypto remittances in Bengaluru",
-          "description": "ED raids Bengaluru premises, probes Aspora and Dodo Payments for illegal crypto/stablecoin remittances, FEMA violations, paper firms, and Dubai property buys.",
-          "url": "https://timesofindia.indiatimes.com/city/bengaluru/paper-firms-real-money-ed-uncovers-illegal-crypto-remittances-in-bengaluru/articleshow/136301291.cms",
-          "source": "The Times of India",
-          "published": "2026-11-30T15:46:39Z",
-          "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136301289/136301289.jpg"
+          "title": "Binance Launches Revamped SIP Product for Indian Investors",
+          "description": "Mumbai (Maharashtra) [India], December 1: Binance, the leading global financial platform powered by blockchain, today announced the launch of a revamped systematic investment plan (SIP) product, enabling zero-commission, automated recurring investments in dig…",
+          "url": "https://www.business-standard.com/content/press-releases-ani/binance-launches-revamped-sip-product-for-indian-investors-126120100727_1.html",
+          "source": "Business Standard",
+          "published": "2026-12-01T10:35:24Z",
+          "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/01/full/20261201142448.jpg"
         },
         {
-          "title": "Creative Destruction: 9/11, Enron, and American Bitcoin",
-          "description": "“The process of transformation, even if it brings revolutionary change, is likely to be a long one, absent some catastrophic and catalyzing event — like a new Pearl Harbor.”— REBUILDING AMERICA’S DEFENSES: Strategy, Forces and Resources for a New Century by T…",
-          "url": "https://activistpost.com/creative-destruction-9-11-enron-and-american-bitcoin/",
-          "source": "Activistpost.com",
-          "published": "2026-11-30T14:00:00Z",
-          "image": "https://activistpost.com/wp-content/uploads/2026/11/istockphoto-1332373834-612x612-1.jpg"
+          "title": "Galaxy-led investor group to buy ~3.2 billion SKY tokens for $103 million",
+          "description": "A Galaxy-led group will buy ~3.2 billion SKY tokens, about 14% of supply, for ~$103 million in USDC, locked until August 2027, Sky Frontier Foundation says.\nThe post Galaxy-led investor group to buy ~3.2 billion SKY tokens for $103 million appeared first on V…",
+          "url": "https://www.valuewalk.com/galaxy-sky-token-acquisition-14-percent-supply/",
+          "source": "ValueWalk",
+          "published": "2026-12-01T08:09:14Z",
+          "image": "https://www.valuewalk.com/wp-content/uploads/2026/12/galaxy-sky-token-acquisition.jpg"
         },
         {
-          "title": "Brazil’s stock exchange wants a stablecoin to settle tokenized trades around the clock",
-          "description": "Banco B3 would issue the real-linked stablecoin while the exchange runs the technology and six partners build integrations.\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-          "url": "https://cryptoslate.com/brazils-stock-exchange-wants-a-stablecoin-to-settle-tokenized-trades-around-the-clock/",
-          "source": "CryptoSlate",
-          "published": "2026-11-30T01:10:38Z",
-          "image": "https://cryptoslate.com/wp-content/uploads/2026/11/brazil-tokenized-trade-balance-960x720.webp"
-        },
-        {
-          "title": "Binance Expands Footprint in Traditional Stock-Trading Space",
-          "description": "Binance reportedly aims to offer customers trading in Hong Kong-listed equities and exchange-traded funds. That’s per a Sunday (Nov. 29) report by Bloomberg News, which characterizes this move as part of Binance’s ongoing push beyond digital assets and into t…",
-          "url": "https://www.pymnts.com/cryptocurrency/2026/binance-expands-footprint-in-traditional-stock-trading-space/",
-          "source": "pymnts.com",
-          "published": "2026-11-29T20:59:46Z",
-          "image": "https://www.pymnts.com/wp-content/uploads/2025/05/Binance-Kraken.jpg"
+          "title": "Stablecoin probe: ED raids 4 Bengaluru premises; Aspora’s alleged ₹4,000-cr remittances, Dodo Payments under scanner -",
+          "description": "The ED searched four premises in Bengaluru over alleged FEMA violations involving Aspora, Dodo Payments and two individuals. The agency estimates that transactions allegedly routed through Aspora could amount to  ₹4,000 crore and is also probing crypto-linked…",
+          "url": "https://www.livemint.com/companies/news/stablecoin-probe-ed-raids-4-bengaluru-premises-aspora-s-alleged-rs-4-000-cr-remittances-dodo-payments-under-scanner-11796101569264.html",
+          "source": "Livemint",
+          "published": "2026-12-01T05:17:01Z",
+          "image": "https://www.livemint.com/lm-img/img/2026/12/01/1600x900/logo/Aspora-Dodo_ED_stablecoin_AI-image_1796102036544_llPQ_1796102036640_tONA_f38de1d6-6277-43c7-8f62-7cccca7277eb_73c4.jpg"
         }
       ]
     },
@@ -155,6 +147,30 @@
       "icon": "🏥",
       "color": "#00cc88",
       "articles": [
+        {
+          "title": "24/7 Trading Roundtable Puts Coinbase Beside Cotton Traders at the CFTC",
+          "description": "The CFTC's Dec. 15 roundtable on 24/7 trading seats five crypto and stablecoin firms among 30 participants, months after CME took Bitcoin futures round the clock.",
+          "url": "https://www.dcforecasts.com/bitcoin-news/24-7-trading-cftc-roundtable-coinbase-cotton-traders/",
+          "source": "Dcforecasts.com",
+          "published": "2026-12-02T02:49:14Z",
+          "image": "https://www.dcforecasts.com/wp-content/uploads/2026/12/24-7-trading-cftc-roundtable-coinbase-cotton-traders.webp"
+        },
+        {
+          "title": "Cayman Surpasses $1.5B in Tokenized Assets as its $16T Funds Industry Embrace Tokenization",
+          "description": "Cayman Finance reports that the value of tokenized real-world assets issued by Cayman Islands-domiciled entities has surpassed US$1.5bn. The figure is based on data provided by RWA.xyz, a global analytics platform that tracks tokenized assets. RWA.xyz classif…",
+          "url": "https://zycrypto.com/cayman-surpasses-1-5b-in-tokenized-assets-as-its-16t-funds-industry-embrace-tokenization/",
+          "source": "ZyCrypto",
+          "published": "2026-12-01T14:02:14Z",
+          "image": "https://zycrypto.com/wp-content/uploads/2026/12/unnamed-2026-12-01T134916.075.jpg"
+        },
+        {
+          "title": "Cayman Surpasses US$1.5bn in Tokenised Assets as its US$16tn Funds Industry Embraces Tokenisation",
+          "description": "Georgetown, Cayman Islands, 1st December 2026, Chainwire\nThe post Cayman Surpasses US$1.5bn in Tokenised Assets as its US$16tn Funds Industry Embraces Tokenisation appeared first on The Daily Hodl.",
+          "url": "https://dailyhodl.com/2026/12/01/cayman-surpasses-us1-5bn-in-tokenised-assets-as-its-us16tn-funds-industry-embraces-tokenisation/",
+          "source": "The Daily Hodl",
+          "published": "2026-12-01T13:36:05Z",
+          "image": "https://dailyhodl.com/wp-content/uploads/2026/12/Camana_Bay_-_Cayman_Islands_1794861910n9cTjQVNxi.jpg?resize=1728,1152"
+        },
         {
           "title": "USD1 recovered its peg, but can Gate’s customers get their tokens back on time?",
           "description": "Gate said customers could get their USD1 back the day after requesting it, but the lending pool behind its yield product has almost no tokens left to withdraw.",
@@ -175,28 +191,28 @@
           "icon": "💡",
           "articles": [
             {
-              "title": "Hyperliquid’s $139 million silver market exposes a hidden risk in 24/7 commodity trading",
-              "description": "On Thanksgiving Sunday, CME’s 100-ounce silver futures were available while Hyperliquid’s own order book helped set the mark used for margin and liquidation.\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. G…",
-              "url": "https://cryptoslate.com/hyperliquids-139-million-silver-market-exposes-a-hidden-risk-in-24-7-commodity-trading/",
+              "title": "Tickdesk – Chart, trading, and journal tools for crypto traders",
+              "description": "Chart, trading, and journal tools for crypto traders",
+              "url": "https://betalist.com/startups/tickdesk",
+              "source": "Betalist.com",
+              "published": "2026-12-01T22:55:00Z",
+              "image": "https://resize.imagekit.co/dCXxYHP8RZxw_Aw-9UJ6_7Jy-W-q6HJ6dz0YUei8jDM/plain/s3://betalist-production/217vbayt1si5qz3b8ifybt6praa6"
+            },
+            {
+              "title": "Jour Cards – Buy and exchange digital gift cards using crypto and cards",
+              "description": "Buy and exchange digital gift cards using crypto and cards",
+              "url": "https://betalist.com/startups/jour-cards",
+              "source": "Betalist.com",
+              "published": "2026-12-01T22:05:00Z",
+              "image": "https://resize.imagekit.co/0Nmuc6clvo1AGrwUoQ6l6aog4h1ZWDDuKeX4Msmt7R0/plain/s3://betalist-production/nrw4pkqddu85vn2z3u6r6wv8j382"
+            },
+            {
+              "title": "Binance eyes a comeback in the Philippines with a $29.7 billion stablecoin opportunity",
+              "description": "Yi He says Binance is still trying to apply for a license, while the sandbox plan puts peso deposits and withdrawals with a locally licensed provider.\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The …",
+              "url": "https://cryptoslate.com/binance-eyes-a-comeback-in-the-philippines-with-a-29-7-billion-stablecoin-opportunity/",
               "source": "CryptoSlate",
-              "published": "2026-12-01T00:50:42Z",
-              "image": "https://cryptoslate.com/wp-content/uploads/2026/11/cme-hyperliquid-weekend-silver-960x720.webp"
-            },
-            {
-              "title": "Strategy Spent $227M on STRC Stock and Bought Bitcoin at $59,842",
-              "description": "Strategy's Nov. 30 SEC filing shows $227.1 million of STRC repurchases and 1,195 bitcoin bought at $59,842, its lowest weekly price in November.",
-              "url": "https://www.dcforecasts.com/bitcoin-news/strc-stock-buybacks-strategy-bitcoin-59842/",
-              "source": "Dcforecasts.com",
-              "published": "2026-11-30T22:41:06Z",
-              "image": "https://www.dcforecasts.com/wp-content/uploads/2026/11/strc-stock-buybacks-strategy-bitcoin-59842.webp"
-            },
-            {
-              "title": "The island that gave America a founding father is weighing a $1 billion deal with a Bitcoin tycoon",
-              "description": "Nevis may let a Belgian multimillionaire develop a semiautonomous, tax-free zone covering nearly 12% of the country’s territory.",
-              "url": "https://fortune.com/2026/11/30/island-america-founding-father-1-billion-deal-bitcoin-tycoon/",
-              "source": "Fortune",
-              "published": "2026-11-30T18:26:40Z",
-              "image": "https://fortune.com/img-assets/wp-content/uploads/2026/11/GettyImages-1296518345-e1796062819354.jpg"
+              "published": "2026-12-01T12:50:40Z",
+              "image": "https://cryptoslate.com/wp-content/uploads/2026/11/philippines-stablecoin-remittance-wait-960x720.webp"
             }
           ]
         },
@@ -205,12 +221,36 @@
           "icon": "☁️",
           "articles": [
             {
-              "title": "Trump’s crypto woes deepen as World Liberty token loses more than half its value",
-              "description": "The token linked to Trump's crypto venture World Liberty Financial has plunged 70% over the past week.",
-              "url": "https://www.businessinsider.com/donald-trump-crypto-world-liberty-financial-binance-perps-token-wlfi-2026-11",
-              "source": "Business Insider",
-              "published": "2026-11-30T19:59:36Z",
-              "image": "https://i.insider.com/6b0dcac373f126f9eccbbd53?width=1200&format=jpeg"
+              "title": "Anthropic Lattice Crypto; Authenticator iOS Crash; Raspberry Pi OS; Fake Game Cheats (Dec 2nd 2026)",
+              "description": "Anthropic's lattice-cryptography findings are not a practical threat; a Google Authenticator update crashed on iOS 27; Raspberry Pi OS is moving to daily images and optional browsers; JFrog found thousands of Hugging Face Spaces pushing malware as game cheats…",
+              "url": "https://isc.sans.edu/podcastdetail/10200",
+              "source": "Sans.edu",
+              "published": "2026-12-02T02:00:02Z",
+              "image": "https://isc.sans.edu/images/podcast1400.jpg"
+            },
+            {
+              "title": "Launch global cards faster with Stripe’s managed stablecoin card program",
+              "description": "Today, we’re introducing a managed stablecoin card program that gives businesses a faster, simpler way to offer branded virtual cards linked to their customers’ stablecoin balances.",
+              "url": "https://stripe.com/blog/launch-global-cards-faster-with-stripes-managed-stablecoin-card-program",
+              "source": "Stripe.com",
+              "published": "2026-12-02T00:00:00Z",
+              "image": "https://images.stripeassets.com/fzn2n1nzq965/1rhPlL7zhWbW9vrbYHfYfJ/93010cb7a0bc102f092b87227534c60a/INDEX_-Graphic_concept__UI_image___Prebuilt_card_capabilities_and_digital_wallet_design-__1_.png"
+            },
+            {
+              "title": "Did Army detonate lead azide to clear land for Iowa data center?",
+              "description": "People questioned if the detonation was connected to a plan to expand a nearby bitcoin mine into a data center.",
+              "url": "https://www.snopes.com/news/2026/12/01/iowa-lead-detonation-data-center/",
+              "source": "Snopes.com",
+              "published": "2026-12-01T17:31:00Z",
+              "image": "https://mediaproxy.snopes.com/width/1200/height/675/https://media.snopes.com/2026/11/lead_azide_army_detonation_data_center_feature.png"
+            },
+            {
+              "title": "The Sandbox Studio Launches, Enabling Creators to Turn Prototypes Into Published Monetizable Multiplayer Games",
+              "description": "Hong Kong, HK, 1st December 2026, Chainwire\nThe post The Sandbox Studio Launches, Enabling Creators to Turn Prototypes Into Published Monetizable Multiplayer Games appeared first on The Daily Hodl.",
+              "url": "https://dailyhodl.com/2026/12/01/the-sandbox-studio-launches-enabling-creators-to-turn-prototypes-into-published-monetizable-multiplayer-games/",
+              "source": "The Daily Hodl",
+              "published": "2026-12-01T15:09:31Z",
+              "image": "https://dailyhodl.com/wp-content/uploads/2026/12/TSBS_Launch_Key_Art_16x9_Blue_1795774006TLcC3w36Jc.jpg?resize=1920,1080"
             },
             {
               "title": "Chainlink jumps 10% as its Wall Street ambitions gain momentum on two fronts",
