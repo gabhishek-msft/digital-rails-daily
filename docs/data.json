@@ -1,11 +1,35 @@
 {
-  "date": "December 04, 2026",
+  "date": "December 05, 2026",
   "categories": {
     "zkp-finance": {
       "title": "ZKP in Finance",
       "icon": "🛡️",
       "color": "#ffb900",
       "articles": [
+        {
+          "title": "Starknet Price Pulls Back 23%: The Quantum Bet Behind STRK",
+          "description": "STRK pulled back 23% from its displayed high after a sharp rally. Starknet’s quantum security ambitions, futures activity and adoption figures tell a more complicated story.",
+          "url": "https://www.newsbtc.com/altcoin-news/starknet-price-quantum-security/",
+          "source": "newsBTC",
+          "published": "2026-12-04T03:23:39Z",
+          "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/starknet-quantum-security-featured.jpg"
+        },
+        {
+          "title": "STRK jumps over 40% as Starknet unveils quantum-resistant L1 plans, adds Nikita Bier",
+          "description": "Former X product chief Nikita Bier joins Starknet as STRK rallies and crypto industry leaders request briefings on US cryptographic discoveries.",
+          "url": "https://cointelegraph.com/news/strk-jumps-starknet-quantum-resistant-l1-nikita-bier",
+          "source": "Cointelegraph",
+          "published": "2026-12-03T21:58:24Z",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YT6VMM97TM8ZFBSC9ZNZSJ/hi-cryptocurrency-vs-quantum-computing.png"
+        },
+        {
+          "title": "StarkWare pitches quantum-resistant ‘vault’ to replace Ethereum as Starknet’s settlement layer",
+          "description": "Starknet would continue to run its apps, with STRK serving as the only token across both layers.",
+          "url": "https://biztoc.com/x/f77335a42849dcc0",
+          "source": "Biztoc.com",
+          "published": "2026-12-03T17:27:33Z",
+          "image": "https://cdn.biztoc.com/f77335a42849dcc0_s.webp"
+        },
         {
           "title": "ARB Price Prediction: Standard Chartered Targets $10 by 2030",
           "description": "Standard Chartered forecasts ARB to hit $10 by 2030 if Bitcoin reaches $500K. See the full ARB price prediction, governance rights, and investment risks.\nThe post ARB Price Prediction: Standard Chartered Targets $10 by 2030 appeared first on Bitcoin Foundatio…",
@@ -52,14 +76,6 @@
           "source": "Dcforecasts.com",
           "published": "2026-11-28T04:45:53Z",
           "image": "https://www.dcforecasts.com/wp-content/uploads/2026/11/binance-withdrawal-suspension-ends-four-weeks.webp"
-        },
-        {
-          "title": "BNB Chain unveils litepaper for a second L1 built for traders, payments and AI agents",
-          "description": "BNB Chain's new L1 could revolutionize trading and payments, enhancing speed, privacy, and AI integration, impacting blockchain efficiency.\nThe post BNB Chain unveils litepaper for a second L1 built for traders, payments and AI agents appeared first on Crypto…",
-          "url": "https://cryptobriefing.com/bnb-chain-new-l1-litepaper/",
-          "source": "Crypto Briefing",
-          "published": "2026-11-27T21:05:27Z",
-          "image": "https://static.cryptobriefing.com/wp-content/uploads/2026/11/27160520/library-bnb-chain-unveils-litepaper-for-a-second-l1-built-for-tr-800x450.jpg"
         }
       ]
     },
@@ -68,6 +84,46 @@
       "icon": "🏦",
       "color": "#00a4ef",
       "articles": [
+        {
+          "title": "Hyperliquid’s $748 Million Revenue Beats Ethereum, Solana and BNB Chain Combined",
+          "description": "BlackRock’s latest research puts Hyperliquid ahead of Ethereum, Solana and BNB Chain in combined revenue. Its new USDC income could further strengthen its business model.",
+          "url": "https://www.newsbtc.com/crypto-news/hyperliquid-revenue-blackrock-report/",
+          "source": "newsBTC",
+          "published": "2026-12-04T11:10:34Z",
+          "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/hyperliquid-blackrock-revenue-featured.jpg"
+        },
+        {
+          "title": "FINRA approves Alpaca to custody and clear tokenized stocks",
+          "description": "FINRA approved Alpaca to custody and clear tokenized stocks. The firm says it already custodies shares behind more than 90% of tokenized U.S. equities.\nThe post FINRA approves Alpaca to custody and clear tokenized stocks appeared first on ValueWalk.",
+          "url": "https://www.valuewalk.com/alpaca-finra-approval-tokenized-stocks-custody/",
+          "source": "ValueWalk",
+          "published": "2026-12-04T08:09:45Z",
+          "image": "https://www.valuewalk.com/wp-content/uploads/2026/12/senseserp-1796371765.jpg"
+        },
+        {
+          "title": "South Korea Set to Let 3,500 Companies Buy Bitcoin, Report Says",
+          "description": "South Korea’s Financial Services Commission plans to publish guidelines next week that would let about 3,500 listed companies and professional-investor firms buy bitcoin and other crypto for investment, a local news agency reported Wednesday. The guidelines w…",
+          "url": "https://activistpost.com/south-korea-set-to-let-3500-companies-buy-bitcoin-report-says/",
+          "source": "Activistpost.com",
+          "published": "2026-12-03T20:04:00Z",
+          "image": "https://activistpost.com/wp-content/uploads/2026/11/4ff54342affad4b8b70857ff46850518ef027461-1500x1125-1.avif"
+        },
+        {
+          "title": "FDIC chair tells Congress deposit insurance fund should not rescue failed stablecoin banks",
+          "description": "FDIC Chairman Travis Hill urged Congress to amend GENIUS Act Section 11(g) so the Deposit Insurance Fund cannot fund uninsured stablecoin-bank failures.\nThe post FDIC chair tells Congress deposit insurance fund should not rescue failed stablecoin banks appear…",
+          "url": "https://www.valuewalk.com/fdic-hill-deposit-insurance-fund-stablecoin-bank-failures/",
+          "source": "ValueWalk",
+          "published": "2026-12-03T16:07:33Z",
+          "image": "https://www.valuewalk.com/wp-content/uploads/2026/12/fdic-hill-stablecoin-dif.jpg"
+        },
+        {
+          "title": "FDIC chair asks who pays to wind down an uninsured bank that issues stablecoins",
+          "description": "FDIC Chair Travis Hill says the GENIUS Act leaves open who funds the wind-down of an uninsured national bank that issues stablecoins.\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your …",
+          "url": "https://cryptoslate.com/fdic-chair-asks-who-pays-to-wind-down-an-uninsured-bank-that-issues-stablecoins/",
+          "source": "CryptoSlate",
+          "published": "2026-12-03T15:10:08Z",
+          "image": "https://cryptoslate.com/wp-content/uploads/2026/12/stablecoin-bank-wind-down-960x720.webp"
+        },
         {
           "title": "Euro Stablecoin Tokens Outnumber Dollar Ones 24 to 13 Yet Hold 1% of the Market",
           "description": "The EBA counts 45 MiCA e-money tokens: 24 in euros, 13 in dollars. Only 16 have an observable market cap, and USDC holds more than 95% of it.",
@@ -91,46 +147,6 @@
           "source": "Cointelegraph",
           "published": "2026-12-02T22:04:48Z",
           "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8W8JBJVTSWG3SCYNATYSQGG/hi-bitcoin-copying-2022-almost-perfectly.png"
-        },
-        {
-          "title": "Why the Clock Is Ticking on Trump's SEC Picks That Could Cement Crypto’s Rules",
-          "description": "Committee votes advanced Trump’s SEC and CFTC picks, but the full Senate must confirm all four before the new Congress convenes in January—or the process resets, leaving crypto’s rulemakers short-staffed.",
-          "url": "https://decrypt.co/384439/clock-ticking-trump-sec-picks-cement-crypto-rules",
-          "source": "Decrypt",
-          "published": "2026-12-02T18:36:03Z",
-          "image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/06/SecuritiesExchange_logo-gID_7.png"
-        },
-        {
-          "title": "Alpaca wins FINRA approval to custody and clear tokenized stocks",
-          "description": "Alpaca won FINRA approval to custody and clear digital asset securities, holding tokenized stocks and underlying shares for broker partners.",
-          "url": "https://biztoc.com/x/e070205d467c0eef",
-          "source": "Biztoc.com",
-          "published": "2026-12-02T17:36:30Z",
-          "image": "https://cdn.biztoc.com/e070205d467c0eef_s.webp"
-        },
-        {
-          "title": "XRP Ledger’s lending delay put a second upgrade on hold",
-          "description": "The XRP Ledger has put its built-in lending upgrade on hold after final checks turned up problems in the proposed software. Dec. 11 had been the earliest possible launch date. On Dec. 1, XRP Ledger Operations announced that validators were withdrawing support…",
-          "url": "https://cryptoslate.com/xrp-ledgers-lending-delay-put-a-second-upgrade-on-hold/",
-          "source": "CryptoSlate",
-          "published": "2026-12-02T17:30:22Z",
-          "image": "https://cryptoslate.com/wp-content/uploads/2026/12/xrp-lending-prelaunch-inspection-768x576.png"
-        },
-        {
-          "title": "STS Digital Brings kHYPE Into Institutional Trading Infrastructure",
-          "description": "STS Digital plans to accept Kinetiq’s kHYPE as institutional trading collateral, connecting liquid staking with derivatives liquidity and capital efficiency.",
-          "url": "https://hackernoon.com/sts-digital-brings-khype-into-institutional-trading-infrastructure",
-          "source": "hackernoon.com",
-          "published": "2026-12-02T16:53:10Z",
-          "image": "https://hackernoon.imgix.net/images/InxBRjRIs6M1kdhuWcyNHiiUrxm1-ya93bsf.png"
-        },
-        {
-          "title": "Top 5 Altcoins That Could Turn $100 Into $10,000 – Best Crypto to Buy in 2027",
-          "description": "What occupies the thoughts of dedicated investors right now? A short list of the top 5 altcoins that could surge 10x–100x in 2027 stands out...\nThe post Top 5 Altcoins That Could Turn $100 Into $10,000 – Best Crypto to Buy in 2027 appeared first on Bitcoin Fo…",
-          "url": "https://bitcoinfoundation.org/news/altcoins/best-altcoins-to-buy/",
-          "source": "Bitcoinfoundation.org",
-          "published": "2026-12-02T15:56:00Z",
-          "image": "https://bitcoinfoundation.org/wp-content/uploads/2026/04/1-2-1776779218.webp"
         }
       ]
     },
@@ -140,6 +156,14 @@
       "color": "#00cc88",
       "articles": [
         {
+          "title": "Unusual security alert sends crypto plunging; Did it trigger the movement of 17-year-old coins?",
+          "description": "Crypto market panic: An unusual warning from the US intelligence agency regarding artificial intelligence discoveries sent Bitcoin's price tumbling by more than 5.5% within four-and-a-half hours.",
+          "url": "https://www.jpost.com/business-and-innovation/all-news/article-917090",
+          "source": "The Jerusalem Post",
+          "published": "2026-12-04T06:50:40Z",
+          "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/749206"
+        },
+        {
           "title": "Non-GamStop Casinos for UK Players – Payment Methods",
           "description": "Non-GamStop Casinos for UK Players – Payment Methods ?? PLAY ?????????? eWallets that bypass GamStop restrictions Popular eWallet options Prepaid cards for anonymous deposits Use a reputable crypto wallet for instant deposits at any casino not on Gamstop Popu…",
           "url": "https://learningjquery.com/2026/12/non-gamstop-casinos-for-uk-players-payment-methods",
@@ -148,20 +172,12 @@
           "image": null
         },
         {
-          "title": "CoinShares Forecasts Bitcoin Stuck in $60,000 to $90,000 Range Until Inflation Eases",
-          "description": "CoinShares projects Bitcoin will trade between $60,000 and $90,000 in 2027 unless inflation clearly falls or whales ramp up buying.\nThe post CoinShares Forecasts Bitcoin Stuck in $60,000 to $90,000 Range Until Inflation Eases appeared first on The Daily Hodl.",
-          "url": "https://dailyhodl.com/2026/12/02/coinshares-forecasts-bitcoin-stuck-in-60000-to-90000-range-until-inflation-eases/",
-          "source": "The Daily Hodl",
-          "published": "2026-12-02T09:28:43Z",
-          "image": "https://dailyhodl.com/wp-content/uploads/2025/10/bitcoin-entering-vertical.jpg?resize=1365,800"
-        },
-        {
-          "title": "A 12-hour Cosmos outage exposes why blockchain recovery does not guarantee access to crypto funds",
-          "description": "Around 18:17 UTC, Coinbase and Gemini still listed pauses on ATOM transfers, and Kraken warned that deposits and withdrawals could be delayed.\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst…",
-          "url": "https://cryptoslate.com/a-12-hour-cosmos-outage-exposes-why-blockchain-recovery-does-not-guarantee-access-to-crypto-funds/",
-          "source": "CryptoSlate",
-          "published": "2026-12-02T08:40:24Z",
-          "image": "https://cryptoslate.com/wp-content/uploads/2026/12/atom-exchange-switchboard-960x720.webp"
+          "title": "Alibaba Cloud joins Big Tech panel on bringing blockchain finance to everyday apps",
+          "description": "Big Tech's integration of blockchain into everyday apps could revolutionize digital finance, enhancing user experience and reshaping economies.\nThe post Alibaba Cloud joins Big Tech panel on bringing blockchain finance to everyday apps appeared first on Crypt…",
+          "url": "https://cryptobriefing.com/alibaba-cloud-big-tech-blockchain-finance-panel/",
+          "source": "Crypto Briefing",
+          "published": "2026-11-29T09:47:05Z",
+          "image": "https://static.cryptobriefing.com/wp-content/uploads/2026/11/29044656/library-alibaba-cloud-joins-big-tech-panel-on-bringing-blockchai-800x450.jpg"
         }
       ]
     },
@@ -175,20 +191,36 @@
           "icon": "💡",
           "articles": [
             {
-              "title": "Why a stronger yen could put pressure on Bitcoin",
-              "description": "A sharp yen rebound would raise the dollar cost of repaying unhedged yen debt and could push borrowers to sell assets for cash.\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-              "url": "https://cryptoslate.com/why-a-stronger-yen-could-put-pressure-on-bitcoin/",
-              "source": "CryptoSlate",
-              "published": "2026-12-03T13:10:03Z",
-              "image": "https://cryptoslate.com/wp-content/uploads/2026/12/yen-bitcoin-risk-tide-960x720.webp"
+              "title": "Why this venture capitalist is betting on a token for U.S. home prices",
+              "description": "MetaProp, a venture capital firm, is backing a startup called USHP which bills itself as \"the first tokenized liquid index product tracking U.S. home prices.\"",
+              "url": "https://www.cnbc.com/2026/12/04/why-this-venture-capitalist-is-betting-on-a-token-for-us-home-prices.html",
+              "source": "CNBC",
+              "published": "2026-12-04T13:01:08Z",
+              "image": "https://image.cnbcfm.com/api/v1/image/108561032-1796071652913-gettyimages-2301221761-yanow-housingm261021_npkJl.jpeg?v=1796071662&w=1200&h=675"
             },
             {
-              "title": "Exclusive: 0G Labs unveils 0GM-2.0 AI model with 120 times the memory of leading AI models",
-              "description": "Artificial intelligence lab and blockchain developer Zero Gravity Labs Inc. today unveiled 0GM-2.0, a 35 billion-parameter AI model that can draw on up to 120 million tokens of memory. That’s 120 times the 1 million-token context windows offered by today’s le…",
-              "url": "https://siliconangle.com/2026/12/03/exclusive-0g-labs-unveils-0gm-2-0-ai-model-with-120-times-the-memory-of-leading-ai-models/",
-              "source": "SiliconANGLE News",
-              "published": "2026-12-03T13:00:46Z",
-              "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/0GLabs-scaled.png"
+              "title": "Coinask – An AI crypto assistant that explains your portfolio and trades on approval",
+              "description": "An AI crypto assistant that explains your portfolio and trades on approval",
+              "url": "https://betalist.com/startups/coinask",
+              "source": "Betalist.com",
+              "published": "2026-12-04T11:40:00Z",
+              "image": "https://resize.imagekit.co/x0Lck6f4-wS1luitHGeantj6RbtlSyExPuA7j9yDUkw/plain/s3://betalist-production/k4prva9dj984r79jrimjpl7zbtoh"
+            },
+            {
+              "title": "Zcash’s grants program could survive another seven years after losing nearly $44 million from its treasury",
+              "description": "The remaining grants treasury could cover 5.7 to 7.4 years at the Dec. 2 ZEC price and two historical spending rates.\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+              "url": "https://cryptoslate.com/zcashs-grants-program-could-survive-another-seven-years-after-losing-nearly-44-million-from-its-treasury/",
+              "source": "CryptoSlate",
+              "published": "2026-12-04T07:10:15Z",
+              "image": "https://cryptoslate.com/wp-content/uploads/2026/12/zcash-privacy-funding-runway-960x720.webp"
+            },
+            {
+              "title": "Bitcoin Open Interest Jumped 12% Into a 10% Drop on Binance",
+              "description": "Bitcoin open interest on Binance rose 12,773 BTC as the price fell 10% on Dec. 3. We read the leverage, funding and account data behind the dip.",
+              "url": "https://www.dcforecasts.com/analysis/bitcoin-open-interest-rose-12-percent-dec-3-sell-off/",
+              "source": "Dcforecasts.com",
+              "published": "2026-12-04T06:47:12Z",
+              "image": "https://www.dcforecasts.com/wp-content/uploads/2026/12/bitcoin-open-interest-rose-12-percent-dec-3-sell-off.webp"
             }
           ]
         },
@@ -197,68 +229,68 @@
           "icon": "☁️",
           "articles": [
             {
-              "title": "Elon Musk Warns Older Encryption Is “No Longer Secure,” Then Jokes To Bitcoin Holders That “Ur BTC Is Safe (For Now)”",
-              "description": "There is turbulence in the matrix. A few days ago, Elon Musk flagged major risks to 2048-bit RSA encryption, only for Anthropic to release papers largely dismissed as a nothingburger. Then the NSA stepped in, urging a mass migration to the very NIST post-quan…",
-              "url": "https://wccftech.com/elon-musk-warns-older-encryption-is-no-longer-secure-then-jokes-to-bitcoin-holders-that-ur-btc-is-safe-for-now/",
-              "source": "Wccftech",
-              "published": "2026-12-03T13:50:27Z",
-              "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Elon-Musk-encryption.jpg"
+              "title": "This Week In Security: Air Force Cloud Breach, 1Password Hacked, usb2shell, Crypto Bombshells",
+              "description": "Last week we wrapped up a bad month for federal networks, and the holiday weekend didn’t slow things down. Reuters reports that attackers have breached Cloud One, the Air Force’s …read more",
+              "url": "https://hackaday.com/2026/12/04/this-week-in-security-air-force-cloud-breach-1password-hacked-usb2shell-crypto-bombshells/",
+              "source": "Hackaday",
+              "published": "2026-12-04T15:00:15Z",
+              "image": "https://hackaday.com/wp-content/uploads/2016/01/darkarts.jpg"
             },
             {
-              "title": "Bitcoin, crypto shares tumble after AI giants' encryption warning",
-              "description": "Investors rushed to offload cryptocurrency holdings as trading ramped up on Thursday. This followed an encryption standards warning first from US security services and later endorsed by tech giants in a joint statement. A sharp selloff hit bitcoin and other c…",
-              "url": "https://www.dw.com/en/bitcoin-crypto-shares-tumble-after-ai-giants-encryption-warning/a-80129587",
-              "source": "DW (English)",
-              "published": "2026-12-03T13:45:00Z",
-              "image": "https://static.dw.com/image/78172729_804.jpg"
+              "title": "AMD’s rebadged Steam Deck chip begins to appear in budget Chinese laptops",
+              "description": "As Valve struggles to stock its Steam Deck due to ongoing supply chain problems, AMD has rereleased its APU as the Ryzen 5 7525U for budget laptops.",
+              "url": "https://www.tomshardware.com/laptops/amds-rebadged-steam-deck-chip-begins-to-appear-in-budget-chinese-laptops-processor-resurfaces-as-ryzen-5-7525u-cpu-for-the-budget-market",
+              "source": "Tom's Hardware UK",
+              "published": "2026-12-04T14:45:00Z",
+              "image": "https://cdn.mos.cms.futurecdn.net/YZyzJanYmorEVRZ5yxqfwX-1200-80.jpg"
             },
             {
-              "title": "Morning Minute: Bitcoin Plummets as The NSA Warns Post-Quantum Crypto Needed Now",
-              "description": "Bitcoin has fallen 15% overnight to new multi-year lows in the wake of the latest warning about AI-powered threats to cryptography.",
-              "url": "https://decrypt.co/384468/morning-minute-bitcoin-plummets-as-the-nsa-warns-post-quantum-crypto-needed-now",
-              "source": "Decrypt",
-              "published": "2026-12-03T13:19:41Z",
-              "image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2026/02/bitcoin-down-crash-decrypt-style-1-gID_7.jpg"
+              "title": "AI is an 'existential threat' to Bitcoin and could kill the cryptocurrency completely, industry execs admit",
+              "description": "Bitcoin fell towards $50,000 on Friday for the first time since August 2024, wiping another $100billion off the global cryptocurrency market.",
+              "url": "https://www.dailymail.com/news/article-16344827/AI-existential-threat-Bitcoin-kill-cryptocurrency-completely-industry-execs-admit.html",
+              "source": "Dailymail.com",
+              "published": "2026-12-04T11:40:47Z",
+              "image": "https://i.dailymail.com/1s/2026/12/04/11/112900617-0-image-a-9_1796384437861.jpg"
             },
             {
-              "title": "Bitcoin plunges 12% on warnings of AI threatening encryption",
-              "description": "The price of Bitcoin fell as much as 12% on Thursday after the NSA and tech leaders called for a rapid switch to new encryption standards.",
-              "url": "https://www.businessinsider.com/bitcoin-price-crashes-ai-encryption-breakthrough-fears-crypto-2026-12",
+              "title": "AI’s encryption scare just gave investors a new way to play the boom",
+              "description": "Investors are weighing who stands to benefit from security upgrades — and what the encryption threat means for bitcoin.",
+              "url": "https://www.businessinsider.com/ai-encryption-scare-cybersecurity-stocks-investment-opportunity-bitcoin-market-boom-2026-12",
               "source": "Business Insider",
-              "published": "2026-12-03T11:54:52Z",
-              "image": "https://i.insider.com/6b114f419a499489f178c689?width=1200&format=jpeg"
+              "published": "2026-12-04T10:50:01Z",
+              "image": "https://i.insider.com/6b11f13e8af5445f55e0ea01?width=1200&format=jpeg"
             },
             {
-              "title": "Bitcoin slumps over 10% on US encryption alert",
-              "description": "After hitting its lowest level since May 2024, the world's most popular cryptocurrency pulled back slightly to trade at $53,017.54, down 10.3 percent.\nThe post Bitcoin slumps over 10% on US encryption alert appeared first on Digital Journal.",
-              "url": "https://www.digitaljournal.com/article/bitcoin-slumps-over-10-on-us-encryption-alert/",
-              "source": "Digital Journal",
-              "published": "2026-12-03T11:15:10Z",
-              "image": "https://www.digitaljournal.com/wp-content/uploads/2026/12/323cea3da2c667211b361b0a24f4f8c5e0f2908c.jpg"
-            },
-            {
-              "title": "Algorand Rallies Double-Digits as Fears of AI Threat to Encryption Rattle Crypto",
-              "description": "ALGO rallied against a falling market after U.S. agencies and tech giants urged a faster switch to quantum-resistant cryptography.",
-              "url": "https://decrypt.co/384463/algorand-rallies-double-digits-as-fears-of-ai-threat-to-encryption-rattle-crypto",
-              "source": "Decrypt",
-              "published": "2026-12-03T11:11:40Z",
-              "image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2026/04/algorand-decrypt-style-gID_7.jpg"
-            },
-            {
-              "title": "Washington’s Post-Quantum Encryption Alert Had a Line Bitcoin Sellers Skipped",
-              "description": "U.S. agencies urged a faster post-quantum shift on December 2 but said AI advances pose no immediate, widespread threat. Bitcoin fell to $52,859 anyway.",
-              "url": "https://www.dcforecasts.com/bitcoin-news/post-quantum-encryption-alert-bitcoin-nsa/",
-              "source": "Dcforecasts.com",
-              "published": "2026-12-03T10:46:13Z",
-              "image": "https://www.dcforecasts.com/wp-content/uploads/2026/12/post-quantum-encryption-alert-bitcoin-nsa.webp"
-            },
-            {
-              "title": "Bitcoin crashes 5%: Why is tech giants' warning about quantum computers spooking crypto investors?",
-              "description": "Bitcoin's value has dipped over 5% recently, approaching a two-year low amid fears around encryption vulnerabilities. Tech giants raised alarms regarding the threat posed by quantum computing to cryptocurrency security. While experts emphasize that current en…",
-              "url": "https://timesofindia.indiatimes.com/business/international-business/bitcoin-falls-over-5-as-tech-giants-warning-on-quantum-computers-sparks-crypto-fears/articleshow/136410059.cms",
+              "title": "After NSA warning to US companies, Coinbase CEO declares Code Red; tells employees: Time to speed up company’s work on ...",
+              "description": "In response to alarming warnings from US agencies regarding quantum computing and AI, Coinbase has declared a 'Code Red' to bolster its post-quantum security protocols. This announcement triggered a downturn in cryptocurrency markets, particularly impacting B…",
+              "url": "https://timesofindia.indiatimes.com/technology/tech-news/after-nsa-warning-to-us-companies-coinbase-ceo-declares-code-red-tells-employees-time-to-speed-up-companys-work-on-/articleshow/136443751.cms",
               "source": "The Times of India",
-              "published": "2026-12-03T09:33:41Z",
-              "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136410155/136410155.jpg"
+              "published": "2026-12-04T06:59:23Z",
+              "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136443792/136443792.jpg"
+            },
+            {
+              "title": "Bitcoin Falls 13% After U.S. Tech Giants Issue Encryption Warning",
+              "description": "Bitcoin fell just over 13% to $51,705 at one point on Thursday, leading a broad cryptocurrency selloff ahead of the New York open, according to Deutsche Welle. The decline came as investors moved to offload digital asset holdings early in the trading session,…",
+              "url": "https://www.naturalnews.com/2026-12-04-bitcoin-falls-tech-giants-issue-encryption-warning.html",
+              "source": "Naturalnews.com",
+              "published": "2026-12-04T06:00:00Z",
+              "image": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/12/bitcoin-cryptocurrency-selloff-post-quantum-cryptography-7711-47833ca7-original.jpg"
+            },
+            {
+              "title": "Bitcoin hits two-year low as AI, quantum concerns rattle crypto",
+              "description": "More than US$2.77 billion (S$3.5 billion) in bullish crypto bets were wiped out over the space of 12 hours. Read more at straitstimes.com.",
+              "url": "https://www.straitstimes.com/business/bitcoin-hits-two-year-low-as-ai-quantum-concerns-rattle-crypto",
+              "source": "The Straits Times",
+              "published": "2026-12-04T00:02:48Z",
+              "image": "https://cassette.sphdigital.com.sg/image/straitstimes/ba0e30a4a306c3c7dd4498d4d5b7c1ac570033db111c17d219fc2196fb7f7620"
+            },
+            {
+              "title": "Crypto market value plunges below US$2tril after big tech encryption warning",
+              "description": "A coordinated warning from major technology companies heightened fears that advances in quantum computing could eventually crack the cryptography protecting digital transactions.",
+              "url": "https://www.freemalaysiatoday.com/category/business/2026/12/04/crypto-market-value-plunges-below-us-2tril-after-big-tech-encryption-warning",
+              "source": "Free Malaysia Today",
+              "published": "2026-12-04T00:00:08Z",
+              "image": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=75,format=auto,fit=scale-down,dpr=1,width=1600,height=1000/https://media.freemalaysiatoday.com/wp-content/uploads/2025/01/b1b9ed45-bitcoin-crypto-coin-envato-040125.webp"
             }
           ]
         }
