@@ -1,11 +1,43 @@
 {
-  "date": "December 07, 2026",
+  "date": "December 08, 2026",
   "categories": {
     "zkp-finance": {
       "title": "ZKP in Finance",
       "icon": "🛡️",
       "color": "#ffb900",
       "articles": [
+        {
+          "title": "Upbit Fuels Quick Gains in Two Altcoins With Its Latest Listings",
+          "description": "South Korea's largest crypto exchange, Upbit, announced two new listings on Monday afternoon. Starknet (STRK) gained a Korean won trading pair, while Sapien (SAPIEN) joined the exchange's Bitcoin (BTC) and Tether (USDT) markets.\nBoth tokens climbed within a m…",
+          "url": "https://biztoc.com/x/c56d4cb3fcfaf631",
+          "source": "Biztoc.com",
+          "published": "2026-12-07T09:15:13Z",
+          "image": "https://cdn.biztoc.com/c56d4cb3fcfaf631_s.webp"
+        },
+        {
+          "title": "BN254 explained: What Ethereum’s warning means for crypto",
+          "description": "What is BN254, which crypto protocols rely on it and what would happen if it were broken? Here’s what you need to know.",
+          "url": "https://cointelegraph.com/news/bn254-explained-what-ethereums-warning-means-for-crypto",
+          "source": "Cointelegraph",
+          "published": "2026-12-07T06:00:11Z",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M954KMKS9XK886C4016VPJN1/16codemonitor2-1280x853.webp"
+        },
+        {
+          "title": "Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest",
+          "description": "The crypto industry is in the fight of its life as the race to PQAI begins. Some cryptographers and politicians believe AI may be uncovering attacks already known to the NSA.",
+          "url": "https://cointelegraph.com/magazine/crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodlers-digest",
+          "source": "Cointelegraph",
+          "published": "2026-12-06T23:18:18Z",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M96K0GYCS8MRXPFTPDS193Y4/screenshot-2026-12-07-080840.jpg"
+        },
+        {
+          "title": "Base’s quantum-security plan puts wallet signatures and Ethereum withdrawals on separate timelines",
+          "description": "Base targets early 2027 for new account signatures, while its standard bridge still relies on proofs and a separate payout on Ethereum.\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in you…",
+          "url": "https://cryptoslate.com/bases-quantum-security-plan-puts-wallet-signatures-and-ethereum-withdrawals-on-separate-timelines/",
+          "source": "CryptoSlate",
+          "published": "2026-12-06T21:10:09Z",
+          "image": "https://cryptoslate.com/wp-content/uploads/2026/12/quantum-upgrade-timelines-960x720.webp"
+        },
         {
           "title": "From Bitcoin to Zcash: How Crypto Projects Are Moving to Go Quantum-Safe",
           "description": "Developers are fast-tracking post-quantum upgrades after this week's warnings—but some smaller networks already offer protection.",
@@ -31,36 +63,12 @@
           "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/starknet-quantum-security-featured.jpg"
         },
         {
-          "title": "STRK jumps over 40% as Starknet unveils quantum-resistant L1 plans, adds Nikita Bier",
-          "description": "Former X product chief Nikita Bier joins Starknet as STRK rallies and crypto industry leaders request briefings on US cryptographic discoveries.",
-          "url": "https://cointelegraph.com/news/strk-jumps-starknet-quantum-resistant-l1-nikita-bier",
-          "source": "Cointelegraph",
-          "published": "2026-12-03T21:58:24Z",
-          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YT6VMM97TM8ZFBSC9ZNZSJ/hi-cryptocurrency-vs-quantum-computing.png"
-        },
-        {
           "title": "StarkWare pitches quantum-resistant ‘vault’ to replace Ethereum as Starknet’s settlement layer",
           "description": "Starknet would continue to run its apps, with STRK serving as the only token across both layers.",
           "url": "https://biztoc.com/x/f77335a42849dcc0",
           "source": "Biztoc.com",
           "published": "2026-12-03T17:27:33Z",
           "image": "https://cdn.biztoc.com/f77335a42849dcc0_s.webp"
-        },
-        {
-          "title": "ARB Price Prediction: Standard Chartered Targets $10 by 2030",
-          "description": "Standard Chartered forecasts ARB to hit $10 by 2030 if Bitcoin reaches $500K. See the full ARB price prediction, governance rights, and investment risks.\nThe post ARB Price Prediction: Standard Chartered Targets $10 by 2030 appeared first on Bitcoin Foundatio…",
-          "url": "https://bitcoinfoundation.org/news/altcoins/arb-price-prediction-standard-chartered-targets-10-by-2030/",
-          "source": "Bitcoinfoundation.org",
-          "published": "2026-12-02T08:49:32Z",
-          "image": "https://bitcoinfoundation.org/wp-content/uploads/2026/12/arb-price-prediction-standard-chartered-targets-10-by-2030.webp"
-        },
-        {
-          "title": "LayerZero builds a hash-based Jolt Pro prover as a second post-quantum path for Zero",
-          "description": "LayerZero's dual post-quantum paths enhance blockchain resilience, ensuring security against potential quantum threats and diversifying cryptographic foundations.\nThe post LayerZero builds a hash-based Jolt Pro prover as a second post-quantum path for Zero ap…",
-          "url": "https://cryptobriefing.com/layerzero-hash-based-jolt-pro-prover-zero/",
-          "source": "Crypto Briefing",
-          "published": "2026-11-30T06:31:54Z",
-          "image": "https://static.cryptobriefing.com/wp-content/uploads/2026/11/30013145/library-layerzero-builds-a-hash-based-jolt-pro-prover-as-a-secon-800x450.jpg"
         }
       ]
     },
@@ -69,6 +77,30 @@
       "icon": "🔐",
       "color": "#e6a200",
       "articles": [
+        {
+          "title": "Ethereum Foundation flags BN254 as insecure and urges Tornado Cash withdrawals",
+          "description": "Warning concerns forged proofs that could unlock fraudulent payments, ordinary wallets remain unaffected",
+          "url": "https://www.theregister.com/security/2026/12/07/ethereum-foundation-flags-bn254-as-insecure-and-urges-tornado-cash-withdrawals/5314941",
+          "source": "Theregister.com",
+          "published": "2026-12-07T16:15:00Z",
+          "image": "https://image.theregister.com/239887.webp?width=1200"
+        },
+        {
+          "title": "FIDO Alliance’s PNPV solution aims to make phone verification phishing-resistant",
+          "description": "The FIDO Alliance has announced a major new initiative to standardize a Phone Number Possession Verification (PNPV) solution that addresses security, reliability and user privacy concerns. It builds on pioneering cryptographic phone number verification concep…",
+          "url": "https://www.helpnetsecurity.com/2026/12/07/fido-alliance-pnpv-solution/",
+          "source": "Help Net Security",
+          "published": "2026-12-07T13:57:26Z",
+          "image": "https://img.helpnetsecurity.com/wp-content/uploads/2024/11/28150559/hns-large_logo.webp"
+        },
+        {
+          "title": "Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says",
+          "description": "The Ethereum Foundation has urged Tornado Cash users to withdraw funds over cryptography concerns, though there are questions about the practicality of an attack.",
+          "url": "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says",
+          "source": "Cointelegraph",
+          "published": "2026-12-06T23:49:31Z",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M96VXX2TNB9MNAN2GM37R951/hi-someone-drained-your-exchange-account-heres-the-emergency-playbook-1280x853.webp"
+        },
         {
           "title": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
           "description": "The Ethereum Foundation says a curve used by Tornado Cash and other privacy tools is insecure, even against non-quantum attackers.",
@@ -100,6 +132,14 @@
           "source": "ZyCrypto",
           "published": "2026-12-02T19:30:44Z",
           "image": "https://zycrypto.com/wp-content/uploads/2024/02/Charles-Hoskinson-Forecasts-Cardanos-Triumph-Over-Ethereum-with-Upcoming-Developments.jpg"
+        },
+        {
+          "title": "ARB Price Prediction: Standard Chartered Targets $10 by 2030",
+          "description": "Standard Chartered forecasts ARB to hit $10 by 2030 if Bitcoin reaches $500K. See the full ARB price prediction, governance rights, and investment risks.\nThe post ARB Price Prediction: Standard Chartered Targets $10 by 2030 appeared first on Bitcoin Foundatio…",
+          "url": "https://bitcoinfoundation.org/news/altcoins/arb-price-prediction-standard-chartered-targets-10-by-2030/",
+          "source": "Bitcoinfoundation.org",
+          "published": "2026-12-02T08:49:32Z",
+          "image": "https://bitcoinfoundation.org/wp-content/uploads/2026/12/arb-price-prediction-standard-chartered-targets-10-by-2030.webp"
         }
       ]
     },
@@ -109,68 +149,68 @@
       "color": "#00a4ef",
       "articles": [
         {
-          "title": "Kraken Bank Charter Wins an OCC Yes on Day 210 of a 16-Name Crypto Queue",
-          "description": "Payward, Kraken's parent, says the OCC conditionally approved its New York national trust company 210 days after filing, while OKX Trust Bank filed for its own charter on Dec. 1.",
-          "url": "https://www.dcforecasts.com/regulation/kraken-bank-charter-occ-conditional-approval-okx-trust-bank/",
-          "source": "Dcforecasts.com",
-          "published": "2026-12-06T16:42:40Z",
-          "image": "https://www.dcforecasts.com/wp-content/uploads/2026/12/kraken-bank-charter-occ-conditional-approval-okx-trust-bank.webp"
-        },
-        {
-          "title": "BlackRock praises Ethereum’s utility while questioning its token economics",
-          "description": "BlackRock's whitepaper praises Ethereum's dominance in stablecoins and tokenized assets while arguing its token captures too little of that growth.\nThe post BlackRock praises Ethereum’s utility while questioning its token economics appeared first on ValueWalk.",
-          "url": "https://www.valuewalk.com/blackrock-l2-fee-sharing-eth-value-accrual/",
-          "source": "ValueWalk",
-          "published": "2026-12-06T08:08:00Z",
-          "image": "https://www.valuewalk.com/wp-content/uploads/2026/12/blackrock-smart-contract-blockchains-whitepaper.jpg"
-        },
-        {
-          "title": "2026 in crypto: What changed, what held up, and the road ahead for India",
-          "description": "India's crypto debate must move beyond taxation and risk management to focus on building domestic digital asset businesses. Clear regulations, rationalised taxes and supervised blockchain experiments could help Indian founders retain more ownership, revenue a…",
-          "url": "https://m.economictimes.com/markets/cryptocurrency/crypto-news/2026-in-crypto-what-changed-what-held-up-and-the-road-ahead-for-india/articleshow/136495657.cms",
-          "source": "Economictimes.com",
-          "published": "2026-12-06T07:43:04Z",
-          "image": "https://img.etimg.com/thumb/msid-136495675,resizemode-4,width-1200,height-900,imgsize-241734,overlay-etmarkets/articleshow.jpg"
-        },
-        {
-          "title": "GENIUS Act Stablecoin Rules for Credit Unions Reach White House",
-          "description": "US credit unions are moving closer to a new stablecoin framework after the NCUA submitted its final rule for White House review. Questions remain over withdrawal times and consumer protection.",
-          "url": "https://www.newsbtc.com/regulation/genius-act-stablecoin-rules-white-house/",
+          "title": "Nasdaq, Morgan Stanley Back Blockchain Plan to Cut Settlement Costs by 90%",
+          "description": "Nine financial institutions are backing Seturion’s blockchain settlement plan. The platform aims to cut costs by up to 90% as Europe prepares for faster securities settlement.",
+          "url": "https://www.newsbtc.com/crypto-news/nasdaq-morgan-stanley-blockchain-settlement/",
           "source": "newsBTC",
-          "published": "2026-12-06T07:32:42Z",
-          "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/genius-act-stablecoin-white-house-featured.jpg"
+          "published": "2026-12-07T12:47:23Z",
+          "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/00-nasdaq-morgan-stanley-blockchain-settlement-featured.jpg"
         },
         {
-          "title": "Bitcoin plunges below $42,000 for the first time in 3 years on AI-driven encryption fears",
-          "description": "Bitcoin plunged below $42,000 amid a broader crypto selloff driven by concerns over AI and quantum computing threats to digital asset security. Weak risk appetite, heavy liquidations and declining ETF demand added to the pressure, while analysts warned of fur…",
-          "url": "https://m.economictimes.com/markets/cryptocurrency/bitcoin-tumbles-below-42000-on-ai-driven-encryption-fears/articleshow/136493011.cms",
-          "source": "Economictimes.com",
-          "published": "2026-12-06T04:40:14Z",
-          "image": "https://img.etimg.com/thumb/msid-136493031,resizemode-4,width-1200,height-900,imgsize-55818,overlay-etmarkets/articleshow.jpg"
+          "title": "Lloyds Lets Clients Explore Tokenization Via Digital Wallet",
+          "description": "British bank Lloyds has debuted a digital asset wallet for its corporate and institutional clients. The new offering is designed to give these customers access to tokenized deposits and digital assets via their relationship with the bank, Lloyds announced Mon…",
+          "url": "https://biztoc.com/x/5c08568eec289b42",
+          "source": "Biztoc.com",
+          "published": "2026-12-07T12:46:01Z",
+          "image": "https://biztoc.com/cdn/996/og.png"
         },
         {
-          "title": "Bybit CEO Ben Zhou Addresses What the Future Holds for Crypto Exchanges at Blockchain Life 2026 in Dubai",
-          "description": "Let's understand meditation and know the spiritual meditation benefits, types of meditation, meditation techniques, and meditation exercises.",
-          "url": "https://meditationaffinity.com/health/bybit-ceo-ben-zhou-addresses-what-the-future-holds-for-crypto-exchanges-at-blockchain-life-2026-in-dubai-4/",
-          "source": "Meditationaffinity.com",
-          "published": "2026-12-05T16:06:52Z",
-          "image": "https://mmx.prnewswire.com/media/MS2047870/20261204051249EST_image_3.jpg?id=OA3115067"
+          "title": "UK Regulators Target 2028 for Permanent Tokenized Securities Regime",
+          "description": "The FCA and the Bank of England have published 18 commitments to help firms issue, trade and settle tokenized assets in UK wholesale markets.",
+          "url": "https://decrypt.co/384672/uk-regulators-target-2028-for-permanent-tokenized-securities-regime",
+          "source": "Decrypt",
+          "published": "2026-12-07T11:40:49Z",
+          "image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/09/bank-of-england-decrypt-style-02-gID_7.jpg"
         },
         {
-          "title": "Metaplanet could sell thousands of Bitcoin just as it stops letting investors track its wallets",
-          "description": "Shareholders now see a company-reported total in place of the wallet addresses they used to check balances on-chain.\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-          "url": "https://cryptoslate.com/metaplanet-could-sell-thousands-of-bitcoin-just-as-it-stops-letting-investors-track-its-wallets/",
-          "source": "CryptoSlate",
-          "published": "2026-12-05T12:00:11Z",
-          "image": "https://cryptoslate.com/wp-content/uploads/2026/12/metaplanet-wallet-visibility-960x720.webp"
+          "title": "UK targets near-final tokenized securities framework by mid-2028",
+          "description": "The UK’s FCA and Bank of England plan to establish a regulatory framework for the issuance and settlement of tokenized securities by mid-2028, with final implementation planned for 2029.",
+          "url": "https://cointelegraph.com/news/uk-plans-tokenized-securities-framework-mid-2028",
+          "source": "Cointelegraph",
+          "published": "2026-12-07T10:08:30Z",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M1KWG2BF4FVCFASCKG2BAG5D/peace-and-friendship-uk-1-1280x853.webp"
         },
         {
-          "title": "Basel Committee Pushes Its Crypto Review to 2027, and the 1,250% Charge Stays",
-          "description": "The Basel Committee said on December 3 that its review of bank crypto rules will report in the first quarter of 2027, after promising an update by year-end.",
-          "url": "https://www.dcforecasts.com/regulation/basel-committee-crypto-review-2027/",
+          "title": "UK Tokenized Assets Roadmap Starts With a Digital Gilt Due by March",
+          "description": "The FCA and Bank of England published an 18-initiative Tokenisation Roadmap with a DIGIT digital gilt due by end Q1 2027, a permanent settlement regime targeted for mid-2028 and PRA crypto capital rules around end-2029.",
+          "url": "https://www.dcforecasts.com/regulation/tokenized-assets-uk-roadmap-digital-gilt/",
           "source": "Dcforecasts.com",
-          "published": "2026-12-05T04:40:26Z",
-          "image": "https://www.dcforecasts.com/wp-content/uploads/2026/12/basel-committee-crypto-review-2027.webp"
+          "published": "2026-12-07T09:41:59Z",
+          "image": "https://www.dcforecasts.com/wp-content/uploads/2026/12/tokenized-assets-uk-roadmap-digital-gilt.webp"
+        },
+        {
+          "title": "Bitcoin’s crash to $41,000 exposes the stakes of Tether’s latest investment",
+          "description": "Debifi requires three signatures to release collateral on fiat and stablecoin loans, including when the borrower never signs.\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+          "url": "https://cryptoslate.com/bitcoins-crash-to-41000-exposes-the-stakes-of-tethers-latest-investment/",
+          "source": "CryptoSlate",
+          "published": "2026-12-07T08:50:57Z",
+          "image": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-escrow-keyholders-960x720.webp"
+        },
+        {
+          "title": "Kraken clears a federal hurdle to offer fund managers a second US custody option",
+          "description": "Payward says it received conditional OCC approval for a trust company that would join Kraken’s Wyoming bank as a custody option for Prime clients.\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Cata…",
+          "url": "https://cryptoslate.com/kraken-clears-a-federal-hurdle-to-offer-fund-managers-a-second-us-custody-option/",
+          "source": "CryptoSlate",
+          "published": "2026-12-06T22:10:21Z",
+          "image": "https://cryptoslate.com/wp-content/uploads/2026/12/kraken-custody-blueprint-960x720.webp"
+        },
+        {
+          "title": "Bitcoin’s $50K Slide Doesn’t Shake Armstrong’s $400K+ 2030 Prediction as Four-Year Cycle Looms",
+          "description": "Despite Bitcoin’s ongoing pullback, Coinbase CEO Brian Armstrong has reiterated his confidence in the cryptocurrency.",
+          "url": "https://zycrypto.com/bitcoins-50k-slide-doesnt-shake-armstrongs-400k-2030-prediction-as-four-year-cycle-looms/",
+          "source": "ZyCrypto",
+          "published": "2026-12-06T20:55:00Z",
+          "image": "https://zycrypto.com/wp-content/uploads/2023/09/Bitcoin-Slides-Below-26000-As-Ether-DOGE-SHIB-Wipe-Weekly-Gains.jpg"
         }
       ]
     },
@@ -180,28 +220,36 @@
       "color": "#00cc88",
       "articles": [
         {
+          "title": "Britain steps up push to lead next generation of global financial markets",
+          "description": "City Minister Lucy Rigby unveils Project Athena at Bloomberg, setting out the UK’s ambition to lead on digital assets and next-generation financial markets.",
+          "url": "https://www.gov.uk/government/news/britain-steps-up-push-to-lead-next-generation-of-global-financial-marke",
+          "source": "Www.gov.uk",
+          "published": "2026-12-07T10:25:00Z",
+          "image": "https://assets.publishing.service.gov.uk/media/5a37db09e5274a7908e352b4/s960_HMT_buiding_plaque.jpg"
+        },
+        {
+          "title": "The Real Reason Bitcoin is Being Taken Down (And Who’s Behind It)",
+          "description": "Here, I’m explaining why the false “encryption has been broken” narrative targeting Bitcoin is actually being rolled out and combined with strategic selling from ancient wallets held by intelligence community players. Their goal, as I see it, is to accomplish…",
+          "url": "https://www.naturalnews.com/2026-12-07-the-real-reason-bitcoin-being-taken-down.html",
+          "source": "Naturalnews.com",
+          "published": "2026-12-07T06:00:00Z",
+          "image": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/12/bitcoin-mining-ai-data-centers-electricity-consumption-7818-c16338b4-original.jpg"
+        },
+        {
+          "title": "Between Buddhism and blockchain: What Israel can learn from Bhutan",
+          "description": "Without multinational corporations, Bhutan runs an economy based on community, sustainability and happiness, alongside digital assets. For Alex Cahana, an Israeli doctor and adviser to the king, Bhutan is a reminder of what Israel used to be",
+          "url": "https://www.haaretz.com/world-news/asia-and-australia/2026-12-06/ty-article-magazine/.premium/between-buddhism-and-blockchain-what-israel-can-learn-from-bhutan/000001a2-1881-d0a2-afb7-5a9b54700000",
+          "source": "Haaretz",
+          "published": "2026-12-06T21:01:43Z",
+          "image": "https://img.haarets.co.il/bs/000001a2-2d22-d839-a9bf-2f2a24de0000/32/a0/2b2e255c4109a0f4ba2f282d283b/005302-2.jpg?precrop=2400,1395,x0,y101"
+        },
+        {
           "title": "Bitcoin drops below $42,000 as two days of crypto liquidations top $7 billion",
           "description": "Bitcoin fell below $42,000 on Friday as crypto liquidations topped $7 billion over two days, according to Alphractal’s tally. Data from Alphractal showed that crypto exchanges liquidated more than 832,000 positions on Dec. 3 and 4, as investors rushed to redu…",
           "url": "https://cryptoslate.com/bitcoin-drops-below-42000-as-two-days-of-crypto-liquidations-top-7-billion/",
           "source": "CryptoSlate",
           "published": "2026-12-05T11:00:46Z",
           "image": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-liquidation-cascade-960x720.webp"
-        },
-        {
-          "title": "Crypto’s AI Security Threat Could Hit Prices Before It Hits Wallets",
-          "description": "The cryptocurrency industry has a growing cryptography problem. The National Security Agency and other United States government bodies warned Wednesday (Dec. 2) that artificial intelligence discoveries have implications for existing cryptographic systems. Tec…",
-          "url": "https://www.pymnts.com/cryptocurrency/2026/crypto-ai-security-threat-could-hit-prices-before-wallets/",
-          "source": "pymnts.com",
-          "published": "2026-12-04T22:52:51Z",
-          "image": "https://www.pymnts.com/wp-content/uploads/2026/12/bitcoin-cryptocurrency-blockchain-digital-assets.jpeg"
-        },
-        {
-          "title": "Unusual security alert sends crypto plunging; Did it trigger the movement of 17-year-old coins?",
-          "description": "Crypto market panic: An unusual warning from the US intelligence agency regarding artificial intelligence discoveries sent Bitcoin's price tumbling by more than 5.5% within four-and-a-half hours.",
-          "url": "https://www.jpost.com/business-and-innovation/all-news/article-917090",
-          "source": "The Jerusalem Post",
-          "published": "2026-12-04T06:50:40Z",
-          "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/749206"
         }
       ]
     },
@@ -215,36 +263,36 @@
           "icon": "💡",
           "articles": [
             {
-              "title": "Bitcoin Rally Hits 15.8% in 23 Hours, the Biggest Bounce Since February",
-              "description": "Bitcoin bounced from $40,810.66 to $47,267.54 between Dec. 5 and Dec. 6, the fourth-largest 24-hour rebound off a low since 2023, on weekend volume and with open interest falling.",
-              "url": "https://www.dcforecasts.com/bitcoin-news/bitcoin-rally-15-8-percent-23-hours-biggest-bounce-since-february/",
-              "source": "Dcforecasts.com",
-              "published": "2026-12-06T14:48:50Z",
-              "image": "https://www.dcforecasts.com/wp-content/uploads/2026/12/bitcoin-rally-15-8-percent-23-hours-biggest-bounce-since-feb.webp"
+              "title": "Chainalysis acquires AI-agent crypto payments startup Gen Labs in $100 million deal",
+              "description": "Vercel Security Checkpoint\ncle1::1796661216-nuYKouRbR7aOMwxX1ZxKCmsH21YBKFrY-b3ed62e0ffac",
+              "url": "https://biztoc.com/x/727ab85e538b25b6",
+              "source": "Biztoc.com",
+              "published": "2026-12-07T16:34:05Z",
+              "image": "https://cdn.biztoc.com/727ab85e538b25b6_s.webp"
             },
             {
-              "title": "Just 326 wallets accounted for 85% of the cbBTC seized in one Morpho market",
-              "description": "Morpho’s 86% threshold shows how little room borrowers at higher loan-to-value ratios have when the price of their collateral falls.\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your i…",
-              "url": "https://cryptoslate.com/just-326-wallets-accounted-for-85-of-the-cbbtc-seized-in-one-morpho-market/",
-              "source": "CryptoSlate",
-              "published": "2026-12-06T02:30:31Z",
-              "image": "https://cryptoslate.com/wp-content/uploads/2026/12/morpho-wallet-liquidations-960x720.webp"
-            },
-            {
-              "title": "Ethereum Hits Lowest Coinbase Price Since January 2023",
-              "description": "Ethereum price fell to $1,313 on Coinbase, its lowest since January 2023, as liquidations hit Aave borrowers and cut leveraged ETH positions on OKX.\nThe post Ethereum Hits Lowest Coinbase Price Since January 2023 appeared first on Bitcoin Foundation.",
-              "url": "https://bitcoinfoundation.org/news/ethereum/ethereum-hits-lowest-coinbase-price-since-january-2023/",
+              "title": "Strategy Buys 500 Bitcoin and Funds $293M STRC Buyback With Stock Sales",
+              "description": "Strategy bitcoin holdings reach 853,000 BTC after a 500 BTC purchase, as common-stock sales also fund a $293 million STRC buyback amid paper losses.\nThe post Strategy Buys 500 Bitcoin and Funds $293M STRC Buyback With Stock Sales appeared first on Bitcoin Fou…",
+              "url": "https://bitcoinfoundation.org/news/bitcoin/strategy-buys-500-bitcoin-and-funds-293m-strc-buyback-with-stock-sales/",
               "source": "Bitcoinfoundation.org",
-              "published": "2026-12-05T10:49:28Z",
-              "image": "https://bitcoinfoundation.org/wp-content/uploads/2026/12/ethereum-hits-lowest-coinbase-price-since-january-2023.webp"
+              "published": "2026-12-07T13:34:51Z",
+              "image": "https://bitcoinfoundation.org/wp-content/uploads/2026/12/strategy-buys-500-bitcoin-and-funds-293m-strc-buyback-with-stock-sales.webp"
             },
             {
-              "title": "Bitcoin Rebounds Above $44K After 15% Slide Breaks $42K",
-              "description": "Bitcoin market bottom analysis tracks a 15% drop below $42K and a rebound above $44K as leveraged traders and borrowers face fresh selling pressure.\nThe post Bitcoin Rebounds Above $44K After 15% Slide Breaks $42K appeared first on Bitcoin Foundation.",
-              "url": "https://bitcoinfoundation.org/news/analysis/bitcoin-rebounds-above-44k-after-15-slide-breaks-42k/",
-              "source": "Bitcoinfoundation.org",
-              "published": "2026-12-05T10:32:39Z",
-              "image": "https://bitcoinfoundation.org/wp-content/uploads/2026/12/bitcoin-rebounds-above-44k-after-15-slide-breaks-42k.webp"
+              "title": "Trump is embracing crypto – an industry that undermines America’s diplomatic prowess",
+              "description": "Cryptocurrencies have blunted the effectiveness of sanctions and could chip away at dollar dominance.",
+              "url": "https://theconversation.com/trump-is-embracing-crypto-an-industry-that-undermines-americas-diplomatic-prowess-291636",
+              "source": "The Conversation Africa",
+              "published": "2026-12-07T13:19:25Z",
+              "image": "https://images.theconversation.com/files/776336/original/file-20261204-62-tcyow8.jpg?ixlib=rb-4.1.1&rect=0%2C845%2C5361%2C2680&q=45&auto=format&w=1356&h=668&fit=crop"
+            },
+            {
+              "title": "Show HN: KeronisEngine – C++20 trading engine for equities, crypto, Polymarket",
+              "description": "Open-source C++20 trading stack for US equities, crypto, and Polymarket: unified bar/tick feature generation, backtesting, paper trading, ONNX inference, and live execution. - JNeuvonen/keronisengine",
+              "url": "https://github.com/JNeuvonen/keronisengine",
+              "source": "Github.com",
+              "published": "2026-12-07T11:03:04Z",
+              "image": "https://opengraph.githubassets.com/2b2b357f7630ad432280ae80f9b5e0cf033b742eaf512c50de63ff2f8873c394/JNeuvonen/keronisengine"
             }
           ]
         },
@@ -253,28 +301,44 @@
           "icon": "☁️",
           "articles": [
             {
-              "title": "AI, Quantum and the digital world’s fragility",
-              "description": "The need for resilient cryptographic systems cannot be exaggerated. India must strengthen its institutions in this field",
-              "url": "https://www.thehindubusinessline.com/opinion/ai-quantum-and-the-digital-worlds-fragility/article71784444.ece",
-              "source": "BusinessLine",
-              "published": "2026-12-06T15:30:24Z",
-              "image": "https://bl-i.thgim.com/public/incoming/gfail/article71784450.ece/alternates/LANDSCAPE_1200/Eight-web-securGDBGMLIKJ.3.jpg.jpg"
+              "title": "Bitcoin ETF IBIT slides below IPO close as crypto selloff weighs on fund - Seeking Alpha",
+              "description": "Bitcoin ETF IBIT slides below IPO close as crypto selloff weighs on fund  Seeking Alpha",
+              "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMirwFBVV95cUxNS0tPQTd0UXJ1ZVN6ekpScldtblVaRUtCdld6bmdEaFpUdmNFRWs4RFFFWkxsdmcxNzBGcFdSam5nalhaQTdVVXZDRnFCQ1RocEY4Zk00RlM3c3dnbGszNjN6NXlJUl9aX1NxQXhYMFJOU0pETld1V2lFaWlQM3k0ak9lLUYxS3pjWHhHOUN2aGktZ0FLX2xtQjNKOVJDam1JUjJzbmoySEtoYmh3VlhF?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jBBdcyRIpzXAjYkSyYl5SkDstT232dALfhIxbhfFeRoDo6YmlhcCxDeri7StAOjcvFIM2-_x6iYIdl46RkVQ8M2s9E7ecFG",
+              "source": "Google News",
+              "published": "2026-12-07T16:22:48Z",
+              "image": null
             },
             {
-              "title": "France’s DeFi liability proposal could leave platforms paying",
-              "description": "France’s proposed MiCA changes could expose licensed crypto platforms to liability for DeFi failures, potentially pushing users towards unregulated access.",
-              "url": "https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying",
-              "source": "Cointelegraph",
-              "published": "2026-12-06T14:00:00Z",
-              "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8BN3HMD2ZCX1QFS6EHB64FF/hi-setting-court-precedent-for-mica-1-1280x853.webp"
+              "title": "Editorial. Quantum challenge",
+              "description": "Quantum ethics: post-quantum cryptography is urgent as CERT-In and NSA warn of looming cyber threats; India must migrate securely now.",
+              "url": "https://www.thehindubusinessline.com/opinion/editorial/editorial-quantum-challenge/article71783611.ece",
+              "source": "BusinessLine",
+              "published": "2026-12-07T16:00:23Z",
+              "image": "https://bl-i.thgim.com/public/incoming/3k9rr1/article71788371.ece/alternates/LANDSCAPE_1200/IMG_Security_concept_2_1_BDC2QK5E.jpg"
             },
             {
-              "title": "Why AI has accelerated the race towards post-quantum cryptography",
-              "description": "US authorities have clarified that recent AI discoveries do not pose an immediate and widespread threat to existing cryptography and only stress the need for faster modernisation of digital infrastructure",
-              "url": "https://www.thehindubusinessline.com/blexplainer/why-ai-has-accelerated-the-race-towards-post-quantum-cryptography/article71783385.ece",
-              "source": "BusinessLine",
-              "published": "2026-12-06T08:53:48Z",
-              "image": "https://bl-i.thgim.com/public/incoming/3bp1yq/article71735954.ece/alternates/LANDSCAPE_1200/PO01_BS_AI.jpg"
+              "title": "Morning Minute: The NSA Wants Clearances for AI Cryptography Research",
+              "description": "Crypto prices fell off a cliff on Friday, largely due to the “cryptography is cracked” rumor mill. Now the NSA is stepping in...",
+              "url": "https://decrypt.co/384674/morning-minute-the-nsa-wants-clearances-for-ai-cryptography-research",
+              "source": "Decrypt",
+              "published": "2026-12-07T14:37:02Z",
+              "image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2026/12/nsa-decrypt-style-02-gID_7.jpg"
+            },
+            {
+              "title": "Crypto companies accelerate plans to tackle AI security threat - Financial Times",
+              "description": "<ol><li>Crypto companies accelerate plans to tackle AI security threat  Financial Times\r\n</li><li>The Walls Protecting Bitcoin Are Starting to Crumble  WSJ\r\n</li><li>Bitcoin briefly tops $48,000 as AI labs calm encryption panic, but choppy trading ahead  CNBC…",
+              "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMihAFBVV95cUxQZFEydE54YVdPZEljVF9keEVEWnE1cTFLbTdKSzNMY2g5QTZFZjlvRXZMOEdqVkFmM25fTWoyUzlTWk50d3pud3l2aHV3WWZibEduVWF6OGgzeUlYOGRHVVRPcU1wa1k5R211cHB2MzNjTzE1Tm52Y3o0ak1EVzlfQjhMclo?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jAgx4xa6rgHJgngnZwTHYyJJP2BPz_L7v4iJGqBbJl2ViNsseQrj3Zb7_JIeHn2e6GfOuRo791cpUNKn8nWopj3weLMcmT6",
+              "source": "Google News",
+              "published": "2026-12-07T13:21:48Z",
+              "image": null
+            },
+            {
+              "title": "Bitcoin Rebounds 9% Toward $48K as Spot Buyers Return",
+              "description": "For traders asking why is bitcoin going up, spot buying and easing security fears helped BTC rebound 9% toward $48K after heavy weekend selling.\nThe post Bitcoin Rebounds 9% Toward $48K as Spot Buyers Return appeared first on Bitcoin Foundation.",
+              "url": "https://bitcoinfoundation.org/news/bitcoin/bitcoin-rebounds-9-toward-48k-as-spot-buyers-return/",
+              "source": "Bitcoinfoundation.org",
+              "published": "2026-12-07T08:51:45Z",
+              "image": "https://bitcoinfoundation.org/wp-content/uploads/2026/12/bitcoin-rebounds-9-toward-48k-as-spot-buyers-return.webp"
             },
             {
               "title": "AI Cryptography Advances Prompt Bitcoin Encryption Concerns",
@@ -283,14 +347,6 @@
               "source": "Naturalnews.com",
               "published": "2026-12-06T06:00:00Z",
               "image": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/12/ai-cryptography-bitcoin-crypto-markets-7735-255c0891-original.jpg"
-            },
-            {
-              "title": "Aqua WebKit Gives 2013's Safari 7 a Modern Engine and Full uBlock Origin on OS X Mavericks",
-              "description": "The self-hosted backport stitches together upstream networking, media, and crypto libraries using language-model-generated polyfills, though compiling it requires a current macOS SDK and an overnight build.",
-              "url": "https://lockergnome.com/aqua-webkit-modern-safari-7-os-x-mavericks-ublock-origin/",
-              "source": "Lockergnome.com",
-              "published": "2026-12-06T01:51:51Z",
-              "image": "https://lockergnome.com/_astro/aqua-webkit-modern-safari-7-os-x-mavericks-ublock-origin.aGD2Mf7r_2vjGkk.jpg"
             },
             {
               "title": "In the wreckage of Crypto, a warning for Wall Street’s tech boom",
@@ -307,14 +363,6 @@
               "source": "CNN",
               "published": "2026-12-05T12:05:15Z",
               "image": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-1445262412.jpg?c=original"
-            },
-            {
-              "title": "Bitcoin Drops to Lowest Level in More Than Two Years as AI Encryption Fears Spread",
-              "description": "Bitcoin fell to roughly $51,000 on Thursday, its lowest level in more than two years, according to market data cited in reports. Other large cryptocurrencies, including Ethereum and Solana, also declined, according to the New York Post [1]. The drop followed …",
-              "url": "https://www.naturalnews.com/2026-12-05-bitcoin-drops-as-ai-encryption-fears-spread.html",
-              "source": "Naturalnews.com",
-              "published": "2026-12-05T06:00:00Z",
-              "image": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/12/bitcoin-price-decline-cryptocurrency-market-selloff-ai-encryption-fears-7718-a259c9e8-original.jpg"
             }
           ]
         }
