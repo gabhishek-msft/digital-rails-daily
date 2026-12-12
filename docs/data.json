@@ -1,11 +1,19 @@
 {
-  "date": "December 11, 2026",
+  "date": "December 12, 2026",
   "categories": {
     "zkp-finance": {
       "title": "ZKP in Finance",
       "icon": "🛡️",
       "color": "#ffb900",
       "articles": [
+        {
+          "title": "Hong Kong’s quantum warning, 7 blockchains already PQAI: Asia Express",
+          "description": "Hong Kong’s financial regulator urged banks and institutions to upgrade to post quantum by 2030, but seven blockchains are post quantum already, with six more on PQAI testnets.",
+          "url": "https://cointelegraph.com/magazine/hong-kongs-quantum-warning-wh-asia-express",
+          "source": "Cointelegraph",
+          "published": "2026-12-10T23:16:48Z",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GXB40S9RR65WKX7XN6S5HY/singapore-marina-bay-asia-1280x720.webp"
+        },
         {
           "title": "Starknet open-sources post-quantum Layer 1 code with plans for early 2027 launch",
           "description": "Starknet's quantum-resistant base layer is already running on a development network ahead of public testing.",
@@ -45,14 +53,6 @@
           "source": "Cointelegraph",
           "published": "2026-12-07T06:00:11Z",
           "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M954KMKS9XK886C4016VPJN1/16codemonitor2-1280x853.webp"
-        },
-        {
-          "title": "Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest",
-          "description": "The crypto industry is in the fight of its life as the race to PQAI begins. Some cryptographers and politicians believe AI may be uncovering attacks already known to the NSA.",
-          "url": "https://cointelegraph.com/magazine/crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodlers-digest",
-          "source": "Cointelegraph",
-          "published": "2026-12-06T23:18:18Z",
-          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M96K0GYCS8MRXPFTPDS193Y4/screenshot-2026-12-07-080840.jpg"
         },
         {
           "title": "Base’s quantum-security plan puts wallet signatures and Ethereum withdrawals on separate timelines",
@@ -132,14 +132,6 @@
           "source": "Github.io",
           "published": "2026-12-06T00:06:27Z",
           "image": "https://ghollbeck.github.io/claude-coke-blog/assets/social-preview.jpg?v=2"
-        },
-        {
-          "title": "It Can Still All Go To Zero",
-          "description": "Bitcoin fell to $50,000 on a quantum scare about math it doesn't use, right after we watched two FTX shows. I've made money on crypto and still have no idea.",
-          "url": "https://feld.com/archives/2026/12/it-can-still-all-go-to-zero/",
-          "source": "Feld.com",
-          "published": "2026-12-04T22:14:27Z",
-          "image": "https://feld.com/archives/2026/12/it-can-still-all-go-to-zero/hero.webp"
         }
       ]
     },
@@ -149,68 +141,68 @@
       "color": "#00a4ef",
       "articles": [
         {
-          "title": "SEC approves Nigeria’s first fully registered crypto exchange",
-          "description": "SEC grants full registration to Quidax, Nigeria’s first fully registered digital assets exchange, two years after its 2024 approval-in-principle.\n\nRead More: https://punchng.com/sec-approves-nigerias-first-fully-registered-crypto-exchange/",
-          "url": "https://punchng.com/sec-approves-nigerias-first-fully-registered-crypto-exchange/",
-          "source": "The Punch",
-          "published": "2026-12-10T18:35:38Z",
-          "image": "https://cdn.punchng.com/wp-content/uploads/2025/04/15040647/SEC.jpg"
+          "title": "Hyperliquid helped create a $1 trillion market that Binance is now dominating",
+          "description": "Glassnode’s November comparison shows a gap that also appeared in one-day snapshots of NVIDIA and SOXL perpetuals.\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+          "url": "https://cryptoslate.com/hyperliquid-helped-create-a-1-trillion-market-that-binance-is-now-dominating/",
+          "source": "CryptoSlate",
+          "published": "2026-12-11T18:20:07Z",
+          "image": "https://cryptoslate.com/wp-content/uploads/2026/12/hyperliquid-exposure-ticket-flow-1-960x720.webp"
         },
         {
-          "title": "Tokenized Treasuries Now Pay More Yield Than Aave",
-          "description": "The Tokenization Pipeline Didn’t Blink Bitcoin had its largest one-day drop since 2022 last week and dropped below $50K for the first time since 2024. In the same five days, a UK bank, a coalition of U.S. banks and Wall Street’s central securities depository …",
-          "url": "https://biztoc.com/x/dbff8d9c9b597b57",
-          "source": "Biztoc.com",
-          "published": "2026-12-10T17:10:04Z",
-          "image": "https://cdn.biztoc.com/dbff8d9c9b597b57_s.webp"
-        },
-        {
-          "title": "Société Générale Turns Its MiCA License Into 21shares Bitcoin Custody",
-          "description": "Société Générale's SG-FORGE uses its MiCA license to hold bitcoin for 21shares' ABTC and CBTC ETPs, worth $832.7M. Here is what changes for investors.",
-          "url": "https://www.dcforecasts.com/bitcoin-news/mica-license-societe-generale-21shares-bitcoin-custody/",
-          "source": "Dcforecasts.com",
-          "published": "2026-12-10T14:44:26Z",
-          "image": "https://www.dcforecasts.com/wp-content/uploads/2026/12/mica-license-societe-generale-21shares-bitcoin-custody.webp"
-        },
-        {
-          "title": "What bitcoin ETFs are signaling about crypto investors' pain tolerance",
-          "description": "Bitcoin was built on lack of trust in banks and faith in a new decentralized finance era. That's being tested by the crypto price decline, including in ETFs.",
-          "url": "https://www.cnbc.com/2026/12/10/bitcoin-price-cryptocurrency-investing.html",
-          "source": "CNBC",
-          "published": "2026-12-10T12:01:45Z",
-          "image": "https://image.cnbcfm.com/api/v1/image/108566636-1796756751813-gettyimages-2307678303-Bitcoin.jpeg?v=1796756790&w=1200&h=675"
-        },
-        {
-          "title": "Self-Custody Wallet or Broker? SEC Puts That Question First",
-          "description": "SEC Trading and Markets Director Jamie Selway said on Dec. 9 that a framework separating self-custodial wallet functions from brokerage activity is the first of five priorities for the next two years.",
-          "url": "https://www.dcforecasts.com/bitcoin-news/self-custody-wallet-sec-broker-framework-selway/",
-          "source": "Dcforecasts.com",
-          "published": "2026-12-10T10:39:35Z",
-          "image": "https://www.dcforecasts.com/wp-content/uploads/2026/12/self-custody-wallet-sec-broker-framework-selway.webp"
-        },
-        {
-          "title": "Your 401(k) is already an AI bet. In 2027, agents could start spending your money—and their mistakes could cost you",
-          "description": "Small-business savers are pouring into a market where 10 stocks hold 40% of the S&P 500, as AI shopping agents and stablecoins arrive with thinner protections",
-          "url": "https://fortune.com/2026/12/10/ai-401k-stablecoins-consumer-risks-2027/",
-          "source": "Fortune",
-          "published": "2026-12-10T09:51:00Z",
-          "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2155142467.jpg"
-        },
-        {
-          "title": "FIS Sees Digital Money Helping Banks Hold On to Customers",
-          "description": "Watch more: PYMNTS On Air With Jon Eisenstein of FIS When customers move money into stablecoins and make payments outside their bank, the bank stands to lose the deposit as well as the transaction. It also loses sight of what customers do with the money, info…",
-          "url": "https://www.pymnts.com/news/payments-innovation/2026/fis-sees-digital-money-helping-banks-hold-on-to-customers/",
+          "title": "FDIC Stablecoin Rule Clarifies the Scope of Deposit Insurance",
+          "description": "How much money should businesses leave in stablecoins between paying their suppliers and collecting from their customers? The Federal Deposit Insurance Corporation (FDIC) furnished corporate treasurers with some guidance Thursday (Dec. 10), approving its fina…",
+          "url": "https://www.pymnts.com/legal/2026/fdic-stablecoin-rule-clarifies-the-scope-of-deposit-insurance/",
           "source": "pymnts.com",
-          "published": "2026-12-10T09:03:48Z",
-          "image": "https://www.pymnts.com/wp-content/uploads/2026/12/SB1-Whats-Next-FIS-digital-money.png?quality=82"
+          "published": "2026-12-11T16:52:25Z",
+          "image": "https://www.pymnts.com/wp-content/uploads/2026/12/FDIC-stablecoin-rule.jpeg"
         },
         {
-          "title": "CCIL to integrate Canton Network for onchain settlement in financial mkts",
-          "description": "CCIL will integrate Digital Asset's Canton Network to enable on-chain settlement across institutional financial markets in India while maintaining privacy and regulatory controls",
-          "url": "https://www.business-standard.com/companies/news/ccil-canton-network-digital-asset-on-chain-settlement-indian-financial-markets-126121000546_1.html",
+          "title": "ECB considers 'cryptographic agility' to protect digital euro",
+          "description": "MILAN, Dec 11 : The European Central Bank hopes to design the IT infrastructure of its digital euro in a way that will make it easier to adapt its cryptographic algorithms to ever-changing cyber threats, a senior policymaker said on Friday.AI advances are for…",
+          "url": "https://www.channelnewsasia.com/business/ecb-considers-cryptographic-agility-protect-digital-euro-6710856",
+          "source": "CNA",
+          "published": "2026-12-11T14:32:31Z",
+          "image": "https://dam.mediacorp.sg/image/upload/s--6v0oCuuN--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-11T143231Z_1_LYNXMPEMBA1A7_RTROPTP_3_EUROPE-DIGITAL-EURO-ITALY.JPG?itok=E8C9ZN_b"
+        },
+        {
+          "title": "Morning Minute: Crypto’s Race to Post-Quantum Accelerates",
+          "description": "Coinbase shared new details on its post-quantum plans, and Ethereum devs are sacrificing roadmap features to push post-quantum faster.",
+          "url": "https://decrypt.co/385003/morning-minute-cryptos-race-to-post-quantum-accelerates",
+          "source": "Decrypt",
+          "published": "2026-12-11T13:33:44Z",
+          "image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2026/04/quantum-decrypt-style-gID_7.jpg"
+        },
+        {
+          "title": "Just in Case You Missed It: The European Parliament and EU Council Just Greenlit the Digital Euro",
+          "description": "As we warned in 2022, CBDCs have the potential to usher in a financial revolution that could radically change not just a country's payments system but the broader economy.",
+          "url": "https://www.nakedcapitalism.com/2026/12/the-european-parliament-and-eu-council-just-gave-green-light-to-digital-euro.html",
+          "source": "Nakedcapitalism.com",
+          "published": "2026-12-11T11:45:12Z",
+          "image": "https://www.nakedcapitalism.com/wp-content/uploads/2026/12/Captura-de-pantalla-2026-12-11-000538-300x148.png"
+        },
+        {
+          "title": "Washington Judge Rules Coinbase Staking Service Is Not A Security",
+          "description": "A Washington state judge has ruled that the staking services offered by Coinbase do not qualify as securities, ending a legal battle that lasted over three years.",
+          "url": "https://www.earthdailyrecord.com/business/washington-judge-rules-coinbase-staking-service-is-not-a-security-67c64e",
+          "source": "Earthdailyrecord.com",
+          "published": "2026-12-11T06:40:24Z",
+          "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1352237948-scaled.jpg"
+        },
+        {
+          "title": "Bitcoin in 2027: Experts predict price range, key triggers and risks",
+          "description": "Year-end review: Bitcoin's 2027 trajectory could hinge on institutional flows, US interest rates and regulatory clarity, say industry leaders",
+          "url": "https://www.business-standard.com/finance/personal-finance/bitcoin-in-2027-experts-predict-price-range-key-triggers-and-risks-126121100317_1.html",
           "source": "Business Standard",
-          "published": "2026-12-10T08:20:15Z",
-          "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/10/full/1796890778-7224.jpg"
+          "published": "2026-12-11T05:47:15Z",
+          "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2025-12/19/full/1766142448-6747.JPG"
+        },
+        {
+          "title": "FSOC Report Finds Crypto Transactions Rose While Bitcoin Retreated",
+          "description": "The Financial Stability Oversight Council's 2026 annual report says daily crypto transactions increased in the first half of 2026 even as Bitcoin, total crypto market value and DeFi deposits retreated.",
+          "url": "https://www.dcforecasts.com/bitcoin-news/fsoc-report-crypto-transactions-bitcoin-2026/",
+          "source": "Dcforecasts.com",
+          "published": "2026-12-11T04:42:31Z",
+          "image": "https://www.dcforecasts.com/wp-content/uploads/2026/12/fsoc-report-crypto-transactions-bitcoin-2026.webp"
         }
       ]
     },
@@ -220,20 +212,36 @@
       "color": "#00cc88",
       "articles": [
         {
+          "title": "Bitcoin-Backed Loans Join Argentina’s 1946 Pledge Law With a 24-Hour Clock",
+          "description": "Argentina's Financial Competitiveness Bill would add virtual assets to the country's 1946 pledge law and give exchanges 24 hours to freeze or transfer pledged crypto under court order.",
+          "url": "https://www.dcforecasts.com/bitcoin-news/bitcoin-backed-loans-argentina-pledge-law-24-hour-rule/",
+          "source": "Dcforecasts.com",
+          "published": "2026-12-11T17:00:08Z",
+          "image": "https://www.dcforecasts.com/wp-content/uploads/2026/12/bitcoin-backed-loans-argentina-pledge-law-24-hour-rule.webp"
+        },
+        {
+          "title": "New Basel Rules Leave Crypto’s Capital Question Unanswered",
+          "description": "Cryptocurrency was built around the proposition that financial markets could function without banks and intermediaries. That proposition may no longer hold. As digital assets move deeper into institutional finance, some of the industry’s most consequential bu…",
+          "url": "https://www.pymnts.com/blockchain/2026/new-basel-rules-leave-cryptos-capital-question-unanswered/",
+          "source": "pymnts.com",
+          "published": "2026-12-11T16:47:41Z",
+          "image": "https://www.pymnts.com/wp-content/uploads/2026/12/Crypto-stablecoins-tokenization-digital-assets.jpeg"
+        },
+        {
+          "title": "Gold hacked! The new-age threat making investors clutch the yellow metal in their hands",
+          "description": "The growing threat of AI-powered cyberattacks is driving investors towards physical gold as a hedge against vulnerabilities in stocks, bonds and cryptocurrencies. Rising demand is visible in record London vault inventories, higher gold imports by India and Ch…",
+          "url": "https://m.economictimes.com/industry/cons-products/fashion-/-cosmetics-/-jewellery/gold-hacked-the-new-age-threat-making-investors-clutch-the-yellow-metal-in-their-hands/articleshow/136650516.cms",
+          "source": "Economictimes.com",
+          "published": "2026-12-11T10:25:47Z",
+          "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-452032,resizemode-75,msid-136650516/industry/cons-products/fashion-/-cosmetics-/-jewellery/gold-hacked-the-new-age-threat-making-investors-clutch-the-yellow-metal-in-their-hands.jpg"
+        },
+        {
           "title": "Tokenisation could trigger finance’s next growth cycle",
           "description": "Tokenisation represents a significant shift in finance by converting real-world assets into digital formats for easier management. This change enhances liquidity and allows fractional ownership, opening markets to more investors. Regulatory bodies are activel…",
           "url": "https://timesofindia.indiatimes.com/technology/times-techies/tokenisation-could-trigger-finances-next-growth-cycle/articleshow/136609033.cms",
           "source": "The Times of India",
           "published": "2026-12-10T02:20:42Z",
           "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136609043/136609043.jpg"
-        },
-        {
-          "title": "Show HN: PureQoin – Post Quantum Cryptocurrency",
-          "description": "An idea that I've had for a long time, 3 pillar system:\n1) Cryptocurrency that evolves with cryptography.\n2) Mining has a purpose\n3) Transactions are up to par with bank speedsTestnet prototype, eager to make it a community.\n\nComments URL: https://news.ycombi…",
-          "url": "https://60devminutes.substack.com/p/can-ai-build-a-post-quantum-cryptocurrency",
-          "source": "Substack.com",
-          "published": "2026-12-09T22:28:30Z",
-          "image": "https://substackcdn.com/image/fetch/$s_!EO9N!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8a353bba-c34a-43b3-9105-40474b548967_1600x900.png"
         },
         {
           "title": "Nestlé Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero",
@@ -250,14 +258,6 @@
           "source": "Www.gov.uk",
           "published": "2026-12-07T10:25:00Z",
           "image": "https://assets.publishing.service.gov.uk/media/5a37db09e5274a7908e352b4/s960_HMT_buiding_plaque.jpg"
-        },
-        {
-          "title": "Bitcoin drops below $42,000 as two days of crypto liquidations top $7 billion",
-          "description": "Bitcoin fell below $42,000 on Friday as crypto liquidations topped $7 billion over two days, according to Alphractal’s tally. Data from Alphractal showed that crypto exchanges liquidated more than 832,000 positions on Dec. 3 and 4, as investors rushed to redu…",
-          "url": "https://cryptoslate.com/bitcoin-drops-below-42000-as-two-days-of-crypto-liquidations-top-7-billion/",
-          "source": "CryptoSlate",
-          "published": "2026-12-05T11:00:46Z",
-          "image": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-liquidation-cascade-960x720.webp"
         }
       ]
     },
@@ -271,28 +271,12 @@
           "icon": "💡",
           "articles": [
             {
-              "title": "Before approaching a bank or payment partner: the crypto evidence file",
-              "description": "By Mark Paat, Expert at Corporate Representation Ltd A bank, EMI or payment partner needs enough information to understand the applicant, the proposed account, the parties generating the flows and the controls around the activity. Founders, pre-incorporation …",
-              "url": "https://zycrypto.com/before-approaching-a-bank-or-payment-partner-the-crypto-evidence-file/",
-              "source": "ZyCrypto",
-              "published": "2026-12-10T15:20:25Z",
-              "image": "https://zycrypto.com/wp-content/uploads/2026/12/Before-approaching-a-bank-or-payment-partner_-the-crypto-evidence-file.jpg"
-            },
-            {
-              "title": "83 Firms Unite to Protect Crypto From Quantum Computing Threats",
-              "description": "Coinbase, PayPal and Ripple are among 83 organizations pledging to publish quantum security plans. The biggest challenge may be getting exchanges, wallets and blockchains ready to work together.",
-              "url": "https://www.newsbtc.com/crypto-news/coinbase-paypal-quantum-security/",
-              "source": "newsBTC",
-              "published": "2026-12-10T13:13:56Z",
-              "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/coinbase-paypal-quantum-security-featured.jpg"
-            },
-            {
-              "title": "Starknet Price Pulls Back 23%: The Quantum Bet Behind STRK",
-              "description": "STRK pulled back 23% from its displayed high after a sharp rally. Starknet’s quantum security ambitions, futures activity and adoption figures tell a more complicated story.",
-              "url": "https://www.newsbtc.com/altcoin-news/starknet-price-quantum-security/",
-              "source": "newsBTC",
-              "published": "2026-12-04T03:23:39Z",
-              "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/starknet-quantum-security-featured.jpg"
+              "title": "Tech executive plans lavish $680 million racetrack with giant pool, private club in America's 'sin city'",
+              "description": "Crypto ATM entrepreneur Chip Meyers has unveiled plans for Las Vegas Downs, a $680 million thoroughbred racetrack complex featuring a 20,000-seat grandstand, a giant beach club pool, and a private club charging $1 million for memberships. Backed by Hilt Ventu…",
+              "url": "https://timesofindia.indiatimes.com/technology/tech-news/tech-executive-plans-lavish-680-million-racetrack-with-giant-pool-private-club-in-americas-sin-city/articleshow/136660429.cms",
+              "source": "The Times of India",
+              "published": "2026-12-11T16:45:57Z",
+              "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136660471/136660471.jpg"
             }
           ]
         },
@@ -300,6 +284,30 @@
           "title": "Hyperscalers",
           "icon": "☁️",
           "articles": [
+            {
+              "title": "EU approves new sanctions on Russian athletes, ex-fighters, crypto - POLITICO.eu",
+              "description": "<ol><li>EU approves new sanctions on Russian athletes, ex-fighters, crypto  POLITICO.eu\r\n</li><li>EU sanctions Russian banks, soldiers and athletes as Bulgaria lifts veto  Euronews\r\n</li><li>Russian Tourist Visa Ban Is Floated by EU’s New Sanctions Chief  Blo…",
+              "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMingFBVV95cUxPREExaWx6dzVpRlNxSXNDeFdFNjNob3gwb3BqSTJCa09VSTVJVFVaRXRTSEVfVm42Y0NBd0Nac0pKTUVsSDh2VE0wdUlJa1pWdzB0Z3dBNXVETlBJNFJWdnhES3hsdTNsX25HXzN4WjZ0MnRBUjhteVhPTFVoczZvYXhNRVFIT1ZqRURLQU5rSFBxUTZEc0lPWW5icXUzdw?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jBVgmrkcw11MG_QbkCu8v-3bBBw3vczzDI4LElGLFPfGfPqpwyriHoMBBD9s-mruzav7LcEqpn3Gb034VwSJ2lp_8OJS2wi",
+              "source": "Google News",
+              "published": "2026-12-11T16:17:00Z",
+              "image": null
+            },
+            {
+              "title": "Google's New AI Image Tool Can Edit One Object at a Time",
+              "description": "Real Python's weekly AI news for December 5–11, 2026, explained in plain language: Precise Image Edits, a Booby-Trapped Add-On, and Crypto Cracks.",
+              "url": "https://realpython.com/ai-news-weekly-2026-12-11/",
+              "source": "Realpython.com",
+              "published": "2026-12-11T14:00:00Z",
+              "image": null
+            },
+            {
+              "title": "WazirX on Crypto Sliding After Fed Hike Despite ETF Inflows",
+              "description": "Mumbai (Maharashtra) [India], December 11: Bitcoin and Ethereum gave back some of their recent gains after the Federal Reserve raised interest rates, leaving both assets under pressure for the week. Bitcoin is at USD 46,621, down 7.63% in the last 7 days. Eth…",
+              "url": "https://www.business-standard.com/content/press-releases-ani/wazirx-on-crypto-sliding-after-fed-hike-despite-etf-inflows-126121101083_1.html",
+              "source": "Business Standard",
+              "published": "2026-12-11T13:35:16Z",
+              "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/11/full/20261211182638.jpg"
+            },
             {
               "title": "What Is NEURALESE Crypto? Arc Token Gains 131% on Trading Debut",
               "description": "NEURALESE crypto gained 131% on its Arc debut, sharing a name with an AI research term in Microsoft's safety debate but carrying no stated connection.\nThe post What Is NEURALESE Crypto? Arc Token Gains 131% on Trading Debut appeared first on Bitcoin Foundatio…",
@@ -309,12 +317,20 @@
               "image": "https://bitcoinfoundation.org/wp-content/uploads/2026/12/what-is-neuralese-crypto-arc-token-gains-131-on-trading-debut.webp"
             },
             {
-              "title": "Gold is back in the spotlight. Thank bitcoin.",
-              "description": "Gold has been coasting on the misfortunes rattling bitcoin lately. The metal's low-tech nature is now one of its distinct advantages, investors say.",
-              "url": "https://www.businessinsider.com/gold-vs-bitcoin-cryptography-ai-risks-encryption-2026-12",
-              "source": "Business Insider",
-              "published": "2026-12-10T17:31:42Z",
-              "image": "https://i.insider.com/6b19de74b54e5809c74e0925?width=1200&format=jpeg"
+              "title": "From 24/7 markets to AI agents: Key takeaways from Binance Blockchain Week 2026",
+              "description": "Binance Blockchain Week 2026 was a significant event in Bangkok, welcoming over 4,100 attendees from around the globe. Discussions highlighted the critical junction of digital assets and traditional finance, as well as the role of AI and evolving regulations.…",
+              "url": "https://timesofindia.indiatimes.com/business/cryptocurrency/from-24/7-markets-to-ai-agents-key-takeaways-from-binance-blockchain-week-2026/articleshow/136611260.cms",
+              "source": "The Times of India",
+              "published": "2026-12-10T05:09:58Z",
+              "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136611308/136611308.jpg"
+            },
+            {
+              "title": "Show HN: PureQoin – Post Quantum Cryptocurrency",
+              "description": "An idea that I've had for a long time, 3 pillar system:\n1) Cryptocurrency that evolves with cryptography.\n2) Mining has a purpose\n3) Transactions are up to par with bank speedsTestnet prototype, eager to make it a community.\n\nComments URL: https://news.ycombi…",
+              "url": "https://60devminutes.substack.com/p/can-ai-build-a-post-quantum-cryptocurrency",
+              "source": "Substack.com",
+              "published": "2026-12-09T22:28:30Z",
+              "image": "https://substackcdn.com/image/fetch/$s_!EO9N!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8a353bba-c34a-43b3-9105-40474b548967_1600x900.png"
             },
             {
               "title": "Fidelity Bitcoin ETF Sees $340M Inflows as BTC Holds $48K Ahead of Fed Decision",
@@ -331,38 +347,6 @@
               "source": "pymnts.com",
               "published": "2026-12-07T20:29:54Z",
               "image": "https://www.pymnts.com/wp-content/uploads/2023/08/chainalysis-4.jpg"
-            },
-            {
-              "title": "AI Cryptography Advances Prompt Bitcoin Encryption Concerns",
-              "description": "Bitcoin fell as much as about 15% to a level not seen for more than two years after the National Security Agency (NSA) warned Wednesday that operators of sensitive networks should accelerate their transition to stronger encryption standards, citing unnamed “r…",
-              "url": "https://www.naturalnews.com/2026-12-06-ai-cryptography-advances-prompt-bitcoin-encryption-concerns.html",
-              "source": "Naturalnews.com",
-              "published": "2026-12-06T06:00:00Z",
-              "image": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/12/ai-cryptography-bitcoin-crypto-markets-7735-255c0891-original.jpg"
-            },
-            {
-              "title": "In the wreckage of Crypto, a warning for Wall Street’s tech boom",
-              "description": "Bitcoin crash highlights crypto’s security risks and AI-fueled tech volatility impacting Wall Street’s fragile digital-economy outlook.",
-              "url": "https://www.bloomberg.com/news/articles/2026-12-04/in-the-wreckage-of-crypto-a-warning-for-wall-street-s-tech-boom",
-              "source": "Bloomberg",
-              "published": "2026-12-05T16:28:35Z",
-              "image": "https://bl-i.thgim.com/public/incoming/safg8v/article71781757.ece/alternates/LANDSCAPE_1200/2026-12-04T085335Z_1443423059_RC22PGAICIN4_RTRMADP_3_FINTECH-CRYPTO.JPG"
-            },
-            {
-              "title": "Inside the ‘horrible game of telephone’ that set off panic on AI encryption | CNN Business",
-              "description": "Last month, as 20 or so of the world’s leading cryptography experts prepared to gather at MIT for a two-day workshop, a bombshell landed in the group’s Slack channel.",
-              "url": "https://www.cnn.com/2026/12/05/business/ai-companies-doomsday-forecasts-blind-spot",
-              "source": "CNN",
-              "published": "2026-12-05T12:05:15Z",
-              "image": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-1445262412.jpg?c=original"
-            },
-            {
-              "title": "Bitcoin Drops to Lowest Level in More Than Two Years as AI Encryption Fears Spread",
-              "description": "Bitcoin fell to roughly $51,000 on Thursday, its lowest level in more than two years, according to market data cited in reports. Other large cryptocurrencies, including Ethereum and Solana, also declined, according to the New York Post [1]. The drop followed …",
-              "url": "https://www.naturalnews.com/2026-12-05-bitcoin-drops-as-ai-encryption-fears-spread.html",
-              "source": "Naturalnews.com",
-              "published": "2026-12-05T06:00:00Z",
-              "image": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/12/bitcoin-price-decline-cryptocurrency-market-selloff-ai-encryption-fears-7718-a259c9e8-original.jpg"
             }
           ]
         }
