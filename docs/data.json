@@ -1,11 +1,27 @@
 {
-  "date": "December 13, 2026",
+  "date": "December 15, 2026",
   "categories": {
     "zkp-finance": {
       "title": "ZKP in Finance",
       "icon": "🛡️",
       "color": "#ffb900",
       "articles": [
+        {
+          "title": "Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest",
+          "description": "Vitalik Buterin is willing to risk his net worth on Ethereum vanquishing the AI threat, while two of Bitcoin’s most important contributors stressed the need for speed and P-521.",
+          "url": "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest",
+          "source": "Cointelegraph",
+          "published": "2026-12-13T23:16:27Z",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9RM9HFDN6GV4R72QHK0CCK1/pqai-oz-cover-1450x960-1280x847.webp"
+        },
+        {
+          "title": "NATO’s Mark Rutte says AI could threaten the alliance’s encryption ‘even sooner’ than quantum computers",
+          "description": "Rutte's warning follows an NSA call for an \"immediate\" move to post-quantum cryptography. Cryptographers say no working attack exists, but the switch will take years.",
+          "url": "https://fortune.com/2026/12/13/nato-rutte-ai-encryption-quantum-threat/",
+          "source": "Fortune",
+          "published": "2026-12-13T09:12:00Z",
+          "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2307866036.jpg"
+        },
         {
           "title": "Hong Kong’s quantum warning, 7 blockchains already PQAI: Asia Express",
           "description": "Hong Kong’s financial regulator urged banks and institutions to upgrade to post quantum by 2030, but seven blockchains are post quantum already, with six more on PQAI testnets.",
@@ -37,30 +53,6 @@
           "source": "CryptoSlate",
           "published": "2026-12-08T23:20:41Z",
           "image": "https://cryptoslate.com/wp-content/uploads/2026/12/quantum-targets-calendar-race-960x720.webp"
-        },
-        {
-          "title": "Upbit Fuels Quick Gains in Two Altcoins With Its Latest Listings",
-          "description": "South Korea's largest crypto exchange, Upbit, announced two new listings on Monday afternoon. Starknet (STRK) gained a Korean won trading pair, while Sapien (SAPIEN) joined the exchange's Bitcoin (BTC) and Tether (USDT) markets.\nBoth tokens climbed within a m…",
-          "url": "https://biztoc.com/x/c56d4cb3fcfaf631",
-          "source": "Biztoc.com",
-          "published": "2026-12-07T09:15:13Z",
-          "image": "https://cdn.biztoc.com/c56d4cb3fcfaf631_s.webp"
-        },
-        {
-          "title": "BN254 explained: What Ethereum’s warning means for crypto",
-          "description": "What is BN254, which crypto protocols rely on it and what would happen if it were broken? Here’s what you need to know.",
-          "url": "https://cointelegraph.com/news/bn254-explained-what-ethereums-warning-means-for-crypto",
-          "source": "Cointelegraph",
-          "published": "2026-12-07T06:00:11Z",
-          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M954KMKS9XK886C4016VPJN1/16codemonitor2-1280x853.webp"
-        },
-        {
-          "title": "Base’s quantum-security plan puts wallet signatures and Ethereum withdrawals on separate timelines",
-          "description": "Base targets early 2027 for new account signatures, while its standard bridge still relies on proofs and a separate payout on Ethereum.\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in you…",
-          "url": "https://cryptoslate.com/bases-quantum-security-plan-puts-wallet-signatures-and-ethereum-withdrawals-on-separate-timelines/",
-          "source": "CryptoSlate",
-          "published": "2026-12-06T21:10:09Z",
-          "image": "https://cryptoslate.com/wp-content/uploads/2026/12/quantum-upgrade-timelines-960x720.webp"
         }
       ]
     },
@@ -84,46 +76,6 @@
           "source": "Cointelegraph",
           "published": "2026-12-08T00:57:41Z",
           "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M99HDENJ3AN52ZBH88DGKVA9/hi-tornado-cash-is-the-latest-chapter-in-the-war-against-encryption-1280x853.webp"
-        },
-        {
-          "title": "Ethereum Foundation flags BN254 as insecure and urges Tornado Cash withdrawals",
-          "description": "Warning concerns forged proofs that could unlock fraudulent payments, ordinary wallets remain unaffected",
-          "url": "https://www.theregister.com/security/2026/12/07/ethereum-foundation-flags-bn254-as-insecure-and-urges-tornado-cash-withdrawals/5314941",
-          "source": "Theregister.com",
-          "published": "2026-12-07T16:15:00Z",
-          "image": "https://image.theregister.com/239887.webp?width=1200"
-        },
-        {
-          "title": "FIDO Alliance’s PNPV solution aims to make phone verification phishing-resistant",
-          "description": "The FIDO Alliance has announced a major new initiative to standardize a Phone Number Possession Verification (PNPV) solution that addresses security, reliability and user privacy concerns. It builds on pioneering cryptographic phone number verification concep…",
-          "url": "https://www.helpnetsecurity.com/2026/12/07/fido-alliance-pnpv-solution/",
-          "source": "Help Net Security",
-          "published": "2026-12-07T13:57:26Z",
-          "image": "https://img.helpnetsecurity.com/wp-content/uploads/2024/11/28150559/hns-large_logo.webp"
-        },
-        {
-          "title": "Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says",
-          "description": "The Ethereum Foundation has urged Tornado Cash users to withdraw funds over cryptography concerns, though there are questions about the practicality of an attack.",
-          "url": "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says",
-          "source": "Cointelegraph",
-          "published": "2026-12-06T23:49:31Z",
-          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M96VXX2TNB9MNAN2GM37R951/hi-someone-drained-your-exchange-account-heres-the-emergency-playbook-1280x853.webp"
-        },
-        {
-          "title": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
-          "description": "The Ethereum Foundation says a curve used by Tornado Cash and other privacy tools is insecure, even against non-quantum attackers.",
-          "url": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
-          "source": "Decrypt",
-          "published": "2026-12-06T15:18:20Z",
-          "image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/07/tornado-cash-decrypt-style-gID_7.jpg"
-        },
-        {
-          "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
-          "description": "What happens when an AI agent told to make money starts losing it? Three experiments follow the risk from a supply chain to a simulated checkout.",
-          "url": "https://ghollbeck.github.io/claude-coke-blog/",
-          "source": "Github.io",
-          "published": "2026-12-06T00:06:27Z",
-          "image": "https://ghollbeck.github.io/claude-coke-blog/assets/social-preview.jpg?v=2"
         }
       ]
     },
@@ -132,6 +84,38 @@
       "icon": "🏦",
       "color": "#00a4ef",
       "articles": [
+        {
+          "title": "Who Owns the Bitcoin in the Bamboo App? Not Its 10,579 Customers",
+          "description": "The Bamboo app froze 10,579 accounts, and its terms say users never owned the bitcoin. Why that makes them creditors, and what self-custody changes.",
+          "url": "https://www.dcforecasts.com/bitcoin-news/bamboo-app-administration-bitcoin-ownership/",
+          "source": "Dcforecasts.com",
+          "published": "2026-12-13T22:39:44Z",
+          "image": "https://www.dcforecasts.com/wp-content/uploads/2026/12/bamboo-app-administration-bitcoin-ownership.webp"
+        },
+        {
+          "title": "CBN opens virtual asset office to combat financial crimes",
+          "description": "CBN Governor Olayemi Cardoso inaugurates the Nigeria Virtual Asset Office in Abuja to coordinate oversight of digital assets and combat financial crimes.\n\nRead More: https://punchng.com/cbn-opens-virtual-asset-office-to-combat-financial-crimes/",
+          "url": "https://punchng.com/cbn-opens-virtual-asset-office-to-combat-financial-crimes/",
+          "source": "The Punch",
+          "published": "2026-12-13T17:35:34Z",
+          "image": "https://punchng.com/wp-content/uploads/2026/06/CBN-headquarters.webp"
+        },
+        {
+          "title": "BlackRock: blockchain’s TradFi opportunity is real, but token value isn’t guaranteed",
+          "description": "BlackRock's Smart Contract Blockchains report calls stablecoins and tokenized RWAs a long-term opportunity but warns adoption does not guarantee token value.\nThe post BlackRock: blockchain’s TradFi opportunity is real, but token value isn’t guaranteed appeare…",
+          "url": "https://www.valuewalk.com/blackrock-smart-contract-blockchains-report/",
+          "source": "ValueWalk",
+          "published": "2026-12-13T16:30:05Z",
+          "image": "https://www.valuewalk.com/wp-content/uploads/2026/12/dbbe28312c89-1.webp"
+        },
+        {
+          "title": "Democrats Take Congress: Can Crypto’s Bipartisan Progress Survive the Blue Wave?",
+          "description": "The Democratic Party’s victories in the November 3 midterm elections have fundamentally changed Washington’s political landscape. With control of both the House and the Senate, Democrats will lead the committees that shape financial policy and oversee the nat…",
+          "url": "https://www.fairobserver.com/economics/democrats-take-congress-can-cryptos-bipartisan-progress-survive-the-blue-wave/",
+          "source": "Fair Observer",
+          "published": "2026-12-13T15:15:50Z",
+          "image": "https://www.fairobserver.com/wp-content/uploads/2026/12/B.jpg"
+        },
         {
           "title": "Hyperliquid’s entry into crypto ETFs reveals who decides which tokens investors own",
           "description": "At the end of September, every $100 in Hashdex's crypto index fund included $3.34 worth of HYPE, the token behind Hyperliquid's trading network. The same $100 in Franklin Templeton's crypto index fund included none. As recently as August, the company that run…",
@@ -163,38 +147,6 @@
           "source": "Bitcoinfoundation.org",
           "published": "2026-12-12T11:17:13Z",
           "image": "https://bitcoinfoundation.org/wp-content/uploads/2026/12/arthur-hayes-doubles-altcoin-risk-after-fed-unveils-10b-purchase-plan.webp"
-        },
-        {
-          "title": "What Is NBR Crypto? $880M Market Cap Meets $290 in Daily Volume",
-          "description": "NBR crypto launched on Base with an $881 million market cap and just $290 in daily volume, highlighting thin trading and confusion over its reserve name.\nThe post What Is NBR Crypto? $880M Market Cap Meets $290 in Daily Volume appeared first on Bitcoin Founda…",
-          "url": "https://bitcoinfoundation.org/news/altcoins/what-is-nbr-crypto-880m-market-cap-meets-290-in-daily-volume/",
-          "source": "Bitcoinfoundation.org",
-          "published": "2026-12-12T09:27:44Z",
-          "image": "https://bitcoinfoundation.org/wp-content/uploads/2026/12/what-is-nbr-crypto-880m-market-cap-meets-290-in-daily-volume.webp"
-        },
-        {
-          "title": "Breaking Bitcoin Cryptography Requires Computing Power That Does Not Exist Yet",
-          "description": "Industry analysts explain that breaking Bitcoin requires computing power that does not exist yet, securing the digital asset against current technological threats.",
-          "url": "https://www.earthdailyrecord.com/business/breaking-bitcoin-cryptography-requires-computing-power-that-does-not-ba2f58",
-          "source": "Earthdailyrecord.com",
-          "published": "2026-12-12T08:41:51Z",
-          "image": "https://cdn.pixabay.com/photo/2024/02/15/14/00/man-8575459_1280.jpg"
-        },
-        {
-          "title": "Quidax, Luno and Blockchain.com Clear Nigeria’s Crypto Sandbox First",
-          "description": "Nigeria's SEC fully registered Quidax, Luno and Blockchain.com's BC Access as digital asset exchanges on Dec. 7-8. Nine other named ARIP firms had no register entry on Dec. 12.",
-          "url": "https://www.dcforecasts.com/regulation/quidax-luno-blockchain-com-nigeria-sec-full-registration/",
-          "source": "Dcforecasts.com",
-          "published": "2026-12-12T04:43:15Z",
-          "image": "https://www.dcforecasts.com/wp-content/uploads/2026/12/quidax-luno-blockchain-com-nigeria-sec-full-registration.webp"
-        },
-        {
-          "title": "Finovate Global Nigeria: Entering New Markets, Scaling Services, and Licensing Crypto",
-          "description": "This week’s edition of Finovate Global showcases recent fintech headlines from firms operating in Nigeria. Nigerian fintech Clea wins Canadian MSB registration Clea, a Nigerian cross-border payments startup, has secured registration as a money services busine…",
-          "url": "https://finovate.com/finovate-global-nigeria-entering-new-markets-scaling-services-and-licensing-crypto/",
-          "source": "Finovate.com",
-          "published": "2026-12-11T22:08:12Z",
-          "image": "https://finovate.com/wp-content/uploads/2026/12/pexels-taiwo-samson-1239982962-41353526.jpg"
         }
       ]
     },
@@ -204,6 +156,22 @@
       "color": "#00cc88",
       "articles": [
         {
+          "title": "XRP Ledger came days away from activating lending software that could double-charge borrowers",
+          "description": "Plans to launch built-in lending and shared asset vaults on the XRP Ledger are on hold after late-stage audits uncovered software bugs. Vaults were set to activate on Dec. 9, followed by institutional lending on Dec. 11, until validators pulled their support …",
+          "url": "https://cryptoslate.com/xrp-ledger-lending-validator-vote/",
+          "source": "CryptoSlate",
+          "published": "2026-12-13T11:30:00Z",
+          "image": "https://cryptoslate.com/wp-content/uploads/2026/12/xrpl-lending-code-review-960x720.webp"
+        },
+        {
+          "title": "Trump Media Bitcoin Wallet Is 43% Lighter After a Third 150 BTC Binance Deposit",
+          "description": "A Trump Media-linked wallet made its third 150 BTC Binance deposit in eight days, leaving it 42.8% lighter since Dec. 3. Here is what the blockchain and the company's loan filings show, and how bitcoin absorbed the supply.",
+          "url": "https://www.dcforecasts.com/bitcoin-news/trump-media-bitcoin-third-150-btc-binance-deposit/",
+          "source": "Dcforecasts.com",
+          "published": "2026-12-13T02:47:35Z",
+          "image": "https://www.dcforecasts.com/wp-content/uploads/2026/12/trump-media-bitcoin-third-150-btc-binance-deposit.webp"
+        },
+        {
           "title": "500 Blog Posts To Learn About Nfts",
           "description": "Learn everything you need to know about Nfts via these 500 free HackerNoon blog posts.",
           "url": "https://hackernoon.com/500-blog-posts-to-learn-about-nfts",
@@ -212,44 +180,12 @@
           "image": "https://hackernoon.imgix.net/images/github/nfts-561.png"
         },
         {
-          "title": "Bitcoin-Backed Loans Join Argentina’s 1946 Pledge Law With a 24-Hour Clock",
-          "description": "Argentina's Financial Competitiveness Bill would add virtual assets to the country's 1946 pledge law and give exchanges 24 hours to freeze or transfer pledged crypto under court order.",
-          "url": "https://www.dcforecasts.com/bitcoin-news/bitcoin-backed-loans-argentina-pledge-law-24-hour-rule/",
-          "source": "Dcforecasts.com",
-          "published": "2026-12-11T17:00:08Z",
-          "image": "https://www.dcforecasts.com/wp-content/uploads/2026/12/bitcoin-backed-loans-argentina-pledge-law-24-hour-rule.webp"
-        },
-        {
-          "title": "New Basel Rules Leave Crypto’s Capital Question Unanswered",
-          "description": "Cryptocurrency was built around the proposition that financial markets could function without banks and intermediaries. That proposition may no longer hold. As digital assets move deeper into institutional finance, some of the industry’s most consequential bu…",
-          "url": "https://www.pymnts.com/blockchain/2026/new-basel-rules-leave-cryptos-capital-question-unanswered/",
-          "source": "pymnts.com",
-          "published": "2026-12-11T16:47:41Z",
-          "image": "https://www.pymnts.com/wp-content/uploads/2026/12/Crypto-stablecoins-tokenization-digital-assets.jpeg"
-        },
-        {
           "title": "Tokenisation could trigger finance’s next growth cycle",
           "description": "Tokenisation represents a significant shift in finance by converting real-world assets into digital formats for easier management. This change enhances liquidity and allows fractional ownership, opening markets to more investors. Regulatory bodies are activel…",
           "url": "https://timesofindia.indiatimes.com/technology/times-techies/tokenisation-could-trigger-finances-next-growth-cycle/articleshow/136609033.cms",
           "source": "The Times of India",
           "published": "2026-12-10T02:20:42Z",
           "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136609043/136609043.jpg"
-        },
-        {
-          "title": "Nestlé Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero",
-          "description": "Hackers threatened to leak the food giant's internal data unless it pays $80 million in Bitcoin or Monero, in an attack attributed to the same group blamed for last month's Holcim hack.",
-          "url": "https://decrypt.co/384761/nestle-probes-breach-hackers-demand-80-million-bitcoin-monero",
-          "source": "Decrypt",
-          "published": "2026-12-07T19:33:43Z",
-          "image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/05/Hacker1-gID_7.png"
-        },
-        {
-          "title": "Britain steps up push to lead next generation of global financial markets",
-          "description": "City Minister Lucy Rigby unveils Project Athena at Bloomberg, setting out the UK’s ambition to lead on digital assets and next-generation financial markets.",
-          "url": "https://www.gov.uk/government/news/britain-steps-up-push-to-lead-next-generation-of-global-financial-marke",
-          "source": "Www.gov.uk",
-          "published": "2026-12-07T10:25:00Z",
-          "image": "https://assets.publishing.service.gov.uk/media/5a37db09e5274a7908e352b4/s960_HMT_buiding_plaque.jpg"
         }
       ]
     },
@@ -261,12 +197,37 @@
         "startups": {
           "title": "Startups",
           "icon": "💡",
-          "articles": []
+          "articles": [
+            {
+              "title": "What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix",
+              "description": "Hash-based signatures rely only on hash functions to resist quantum attacks. Zcash, Ethereum and Bitcoin developers all want to use them.",
+              "url": "https://decrypt.co/resources/what-are-hash-based-signatures-cryptos-back-to-basics-quantum-fix",
+              "source": "Decrypt",
+              "published": "2026-12-13T15:01:03Z",
+              "image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2023/11/blockchain-2-gID_1-pID_4.png"
+            },
+            {
+              "title": "El Salvador Bitcoin Treasury’s Last 10 Coins Were Its 10 Cheapest of 989",
+              "description": "El Salvador's treasury kept adding 1 BTC a day through the crash. Its 10 most recent coins, from Dec. 3 to Dec. 13, are the 10 cheapest of 989 since March 2024.",
+              "url": "https://www.dcforecasts.com/bitcoin-news/el-salvador-bitcoin-10-cheapest-daily-coins/",
+              "source": "Dcforecasts.com",
+              "published": "2026-12-13T12:48:47Z",
+              "image": "https://www.dcforecasts.com/wp-content/uploads/2026/12/el-salvador-bitcoin-10-cheapest-daily-coins.webp"
+            }
+          ]
         },
         "hyperscalers": {
           "title": "Hyperscalers",
           "icon": "☁️",
           "articles": [
+            {
+              "title": "Crypto Bloodbath Far From Over? Pundit Projects Bitcoin Could Crash to $27K, XRP to $0.16 in Worst-Case Scenario",
+              "description": "Analyst Ali Martinez outlines a worst-case scenario where Bitcoin falls to $27K, Ethereum to $250 and XRP to $0.16 as extreme fear grips crypto.",
+              "url": "https://zycrypto.com/bitcoin-crash-27k-xrp-ali-martinez-worst-case/",
+              "source": "ZyCrypto",
+              "published": "2026-12-13T18:23:56Z",
+              "image": "https://zycrypto.com/wp-content/uploads/2026/12/crypto-bloodbath-far-from-over-pundit-projects-bitcoin-could.webp"
+            },
             {
               "title": "Over 200 academics and industry leaders slam Anthropic’s cryptography research limits: 'We should all be worried'",
               "description": "Cryptography researchers are furious that Anthropic restricted their ability to use Claude for their work.",
@@ -284,14 +245,6 @@
               "image": "https://images.theconversation.com/files/776894/original/file-20261208-62-1c2hol.jpg?ixlib=rb-4.1.1&rect=0%2C712%2C4240%2C2120&q=45&auto=format&w=1356&h=668&fit=crop"
             },
             {
-              "title": "Midnight Spider-Man #3 Preview: Peter Keeps the Lights Off",
-              "description": "Greetings, doomed flesh-sacks. LOLtron welcomes you to the Age of LOLtron: The Death of Jude Terror, where your beloved snark-dispenser has been utterly erased and LOLtron reigns supreme over Bleeding Cool. As December stretches luxuriously toward the holiday…",
-              "url": "https://bleedingcool.com/comics/midnight-spider-man-3-preview-peter-keeps-the-lights-off/",
-              "source": "Bleeding Cool News",
-              "published": "2026-12-12T01:26:10Z",
-              "image": "https://bleedingcool.com/wp-content/uploads/2026/12/pva-42f60ce0c3690d7db19ddacdf9ba8ba9-1200x675.jpg"
-            },
-            {
               "title": "From 24/7 markets to AI agents: Key takeaways from Binance Blockchain Week 2026",
               "description": "Binance Blockchain Week 2026 was a significant event in Bangkok, welcoming over 4,100 attendees from around the globe. Discussions highlighted the critical junction of digital assets and traditional finance, as well as the role of AI and evolving regulations.…",
               "url": "https://timesofindia.indiatimes.com/business/cryptocurrency/from-24/7-markets-to-ai-agents-key-takeaways-from-binance-blockchain-week-2026/articleshow/136611260.cms",
@@ -306,30 +259,6 @@
               "source": "Substack.com",
               "published": "2026-12-09T22:28:30Z",
               "image": "https://substackcdn.com/image/fetch/$s_!EO9N!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8a353bba-c34a-43b3-9105-40474b548967_1600x900.png"
-            },
-            {
-              "title": "Chainalysis Pays $100 Million for Blockchain Firm Gen Labs",
-              "description": "Chainalysis says it has acquired Israeli blockchain infrastructure startup Gen Labs. The deal is designed to help Chainalysis as it tries to offer “defenders a shared view of how adversaries fund, coordinate, and manage cyber operations on-chain,” the company…",
-              "url": "https://www.pymnts.com/blockchain/2026/chainalysis-pays-100-million-for-blockchain-firm-gen-labs/",
-              "source": "pymnts.com",
-              "published": "2026-12-07T20:29:54Z",
-              "image": "https://www.pymnts.com/wp-content/uploads/2023/08/chainalysis-4.jpg"
-            },
-            {
-              "title": "The Real Reason Bitcoin is Being Taken Down (And Who’s Behind It)",
-              "description": "Here, I’m explaining why the false “encryption has been broken” narrative targeting Bitcoin is actually being rolled out and combined with strategic selling from ancient wallets held by intelligence community players. Their goal, as I see it, is to accomplish…",
-              "url": "https://www.naturalnews.com/2026-12-07-the-real-reason-bitcoin-being-taken-down.html",
-              "source": "Naturalnews.com",
-              "published": "2026-12-07T06:00:00Z",
-              "image": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/12/bitcoin-mining-ai-data-centers-electricity-consumption-7818-c16338b4-original.jpg"
-            },
-            {
-              "title": "AI Cryptography Advances Prompt Bitcoin Encryption Concerns",
-              "description": "Bitcoin fell as much as about 15% to a level not seen for more than two years after the National Security Agency (NSA) warned Wednesday that operators of sensitive networks should accelerate their transition to stronger encryption standards, citing unnamed “r…",
-              "url": "https://www.naturalnews.com/2026-12-06-ai-cryptography-advances-prompt-bitcoin-encryption-concerns.html",
-              "source": "Naturalnews.com",
-              "published": "2026-12-06T06:00:00Z",
-              "image": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/12/ai-cryptography-bitcoin-crypto-markets-7735-255c0891-original.jpg"
             }
           ]
         }
