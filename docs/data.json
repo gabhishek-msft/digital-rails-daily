@@ -1,5 +1,5 @@
 {
-  "date": "December 17, 2026",
+  "date": "December 18, 2026",
   "categories": {
     "zkp-finance": {
       "title": "ZKP in Finance",
@@ -31,20 +31,20 @@
           "image": "https://i.insider.com/6b1c5f3eefeedefff8b7bd4a?width=1200&format=jpeg"
         },
         {
+          "title": "Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest",
+          "description": "Vitalik Buterin is willing to risk his net worth on Ethereum vanquishing the AI threat, while two of Bitcoin’s most important contributors stressed the need for speed and P-521.",
+          "url": "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest",
+          "source": "Cointelegraph",
+          "published": "2026-12-13T23:16:27Z",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9RM9HFDN6GV4R72QHK0CCK1/pqai-oz-cover-1450x960-1280x847.webp"
+        },
+        {
           "title": "NATO’s Mark Rutte says AI could threaten the alliance’s encryption ‘even sooner’ than quantum computers",
           "description": "Rutte's warning follows an NSA call for an \"immediate\" move to post-quantum cryptography. Cryptographers say no working attack exists, but the switch will take years.",
           "url": "https://fortune.com/2026/12/13/nato-rutte-ai-encryption-quantum-threat/",
           "source": "Fortune",
           "published": "2026-12-13T09:12:00Z",
           "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2307866036.jpg"
-        },
-        {
-          "title": "Hong Kong’s quantum warning, 7 blockchains already PQAI: Asia Express",
-          "description": "Hong Kong’s financial regulator urged banks and institutions to upgrade to post quantum by 2030, but seven blockchains are post quantum already, with six more on PQAI testnets.",
-          "url": "https://cointelegraph.com/magazine/hong-kongs-quantum-warning-wh-asia-express",
-          "source": "Cointelegraph",
-          "published": "2026-12-10T23:16:48Z",
-          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GXB40S9RR65WKX7XN6S5HY/singapore-marina-bay-asia-1280x720.webp"
         }
       ]
     },
@@ -53,6 +53,22 @@
       "icon": "🔐",
       "color": "#e6a200",
       "articles": [
+        {
+          "title": "Why Binance Hackers Couldn’t Steal Cardano’s ADA: Charles Hoskinson Weighs In After $6.3 Billion Exploit",
+          "description": "Charles Hoskinson says Cardano and Midnight got security right after ADA and NIGHT escaped Binance's $6.3 billion hot-wallet exploit across 10 networks.",
+          "url": "https://zycrypto.com/charles-hoskinson-binance-hackers-cardano-ada-midnight/",
+          "source": "ZyCrypto",
+          "published": "2026-12-16T21:14:13Z",
+          "image": "https://zycrypto.com/wp-content/uploads/2026/12/zycrypto-cover-0cqsz4.webp"
+        },
+        {
+          "title": "AmericanFortress raises $10.35M in funding to prevent quantum attacks on bitcoin",
+          "description": "It has been a rough few weeks for the cryptocurrency industry, which has been rocked by fears that future quantum computers may soon be able to crack the complex encryption protocols it’s built on, but a startup called AmericanFortress is coming to the rescue…",
+          "url": "https://siliconangle.com/2026/12/16/americanfortress-raises-10-35m-in-funding-to-prevent-quantum-attacks-on-bitcoin/",
+          "source": "SiliconANGLE News",
+          "published": "2026-12-16T15:00:18Z",
+          "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Screenshot-from-2026-12-16-09-52-46.png"
+        },
         {
           "title": "Bittensor’s answer to quantum computing creates a new centralization risk for TAO holders",
           "description": "Root can halt legacy spending and assign replacement keys, while owners with compatible proofs have a way to regain access themselves.\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your…",
@@ -69,6 +85,54 @@
       "color": "#00a4ef",
       "articles": [
         {
+          "title": "Crypto crash punishes Trump-backed firms over aggressive bitcoin bets",
+          "description": "LONDON/NEW YORK, Dec 17 : The collapse in bitcoin prices this year has hammered two businesses backed by President Donald Trump's family that made aggressive bets on the cryptocurrency, leaving investors with some $2.9 billion in losses but the Trumps still h…",
+          "url": "https://www.channelnewsasia.com/business/crypto-crash-punishes-trump-backed-firms-over-aggressive-bitcoin-bets-6722996",
+          "source": "CNA",
+          "published": "2026-12-17T11:08:29Z",
+          "image": "https://dam.mediacorp.sg/image/upload/s--nSE4y0Ti--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-17T110829Z_1_LYNXNPEMBG11O_RTROPTP_3_TRUMP-CRYPTO-STOCKS.JPG?itok=WMd5J4L7"
+        },
+        {
+          "title": "Bitcoin Holders Move $30B From Quantum-Vulnerable Addresses After NSA Warning",
+          "description": "Bitcoin holders moved more than $30 billion in BTC out of addresses with exposed public keys between Dec. 3 and Dec. 10, 2026, according to blockchain analytics firm Chainalysis. More than 610,000 transactions were involved, and the share of BTC held in quant…",
+          "url": "https://www.naturalnews.com/2026-12-17-bitcoin-holders-move-30b-from-quantum-vulnerable-addresses.html",
+          "source": "Naturalnews.com",
+          "published": "2026-12-17T06:00:00Z",
+          "image": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/12/quantum-vulnerable-addresses-bitcoin-crypto-migration-nsa-quantum-warning-8031-87fff9fd-original.jpg"
+        },
+        {
+          "title": "Robinhood Pursues Crypto Custody With National Trust Bank Application",
+          "description": "Robinhood aims to form a national trust bank, according to a filing posted by the Office of the Comptroller of the Currency (OCC). The proposed Robinhood National Trust Bank would provide fiduciary crypto asset custody and related services such as customer-di…",
+          "url": "https://www.pymnts.com/legal/bank-regulation/2026/robinhood-targets-crypto-custody-with-national-trust-bank-application/",
+          "source": "pymnts.com",
+          "published": "2026-12-17T01:52:10Z",
+          "image": "https://www.pymnts.com/wp-content/uploads/2025/09/Robinhood-SP-500.jpg"
+        },
+        {
+          "title": "Anthony Pompliano Says Bitcoin and AI Are Emerging as One Major Investment Theme Amid BTC Pullback",
+          "description": "Anthony Pompliano says Bitcoin and AI form one major investment theme, citing $206 billion in AI funding and $86.1 billion in spot Bitcoin ETF assets.",
+          "url": "https://zycrypto.com/pompliano-bitcoin-ai-single-investment-theme/",
+          "source": "ZyCrypto",
+          "published": "2026-12-16T21:36:42Z",
+          "image": "https://zycrypto.com/wp-content/uploads/2026/12/anthony-pompliano-says-bitcoin-and-ai-are-emerging-xbli1s.webp"
+        },
+        {
+          "title": "Florida-Based Trump Media Moves Bitcoin Now Worth $38.5 Million to Binance, an Exchange That Agreed to Bar U.S. Users",
+          "description": "A crypto wallet tied to Florida-based Trump Media & Technology Group sent 900 bitcoin, currently worth about $38.5 million, from Dec. 4 to Dec. 15, 2026, to a deposit address on Binance, according to Public Citizen’s review of public blockchain records. In No…",
+          "url": "https://www.commondreams.org/newswire/florida-based-trump-media-moves-bitcoin-now-worth-38-5-million-to-binance-an-exchange-that-agreed-to-bar-u-s-users",
+          "source": "Common Dreams",
+          "published": "2026-12-16T19:15:31Z",
+          "image": "https://www.commondreams.org/media-library/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpbWFnZSI6Imh0dHBzOi8vYXNzZXRzLnJibC5tcy82NjgzNzk4My9vcmlnaW4ucG5nIiwiZXhwaXJlc19hdCI6MTg1NDAwNzA1OH0.IJs35jaeCQ3jGYrrWjwnupdDJO4OtMUelRKt4Cngd3I/image.png?width=210"
+        },
+        {
+          "title": "OCC opens stablecoin licensing under GENIUS Act with January deadline",
+          "description": "The OCC is accepting payment stablecoin issuer applications under the GENIUS Act, weeks before the law takes effect on January 18, 2027 with no automatic grace period.\nThe post OCC opens stablecoin licensing under GENIUS Act with January deadline appeared fir…",
+          "url": "https://www.valuewalk.com/occ-stablecoin-licensing-genius-act-january-deadline/",
+          "source": "ValueWalk",
+          "published": "2026-12-16T16:20:05Z",
+          "image": "https://www.valuewalk.com/wp-content/uploads/2026/12/33c07a928d4f-1.webp"
+        },
+        {
           "title": "Binance, 3iQ and Ethereum Institutional add momentum to Abu Dhabi’s digital finance ambitions",
           "description": "Ethereum Institutional’s arrival, a Binance tokenization partnership, and regulatory advances for digital assets underscore Abu Dhabi’s growing ambition to establish itself as a leader in the digital finance landscape.",
           "url": "https://fortune.com/2026/12/16/binance-3iq-and-ethereum-institutional-add-momentum-to-abu-dhabis-digital-finance-ambitions/",
@@ -83,54 +147,6 @@
           "source": "Dcforecasts.com",
           "published": "2026-12-16T11:47:48Z",
           "image": "https://www.dcforecasts.com/wp-content/uploads/2026/12/bank-of-england-stablecoin-rules-40-billion-cap.webp"
-        },
-        {
-          "title": "XRP Ledger Takes the Lead in Ondo’s Treasury Fund as Ethereum Loses Ground, With $5.37 XRP Target in Sight",
-          "description": "XRP Ledger now hosts 60.4% of Ondo Finance's $308.5 million OUSG fund, overtaking Ethereum, as an analyst eyes XRP targets of $5.37 to $8.63.",
-          "url": "https://zycrypto.com/xrp-ledger-ondo-ousg-fund-ethereum-xrp-target/",
-          "source": "ZyCrypto",
-          "published": "2026-12-16T10:14:28Z",
-          "image": "https://zycrypto.com/wp-content/uploads/2026/12/xrp-ledger-takes-the-lead-in-ondo-s-treasury-fund-jjzfrm.webp"
-        },
-        {
-          "title": "India should not legalise crypto yet, says parliamentary panel chief",
-          "description": "Virtual Digital Assets (VDAs) such as cryptocurrency should not be legalised in India, as doing so would be a completely wrong step, Parliamentary Standing Committee on Finance Chairman Bhartruhari Mahtab said on Wednesday.\nMahtab, a BJP MP from Odisha, said …",
-          "url": "https://www.business-standard.com/markets/cryptocurrency/india-should-not-legalise-crypto-yet-says-parliamentary-panel-chief-126121600725_1.html",
-          "source": "Business Standard",
-          "published": "2026-12-16T10:06:34Z",
-          "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-09/23/full/1790135417-5925.jpg"
-        },
-        {
-          "title": "Bitcoin Falls Below $47,000 as Crypto Liquidations Reach $177 Million Ahead of U.S.-China Trade Talks",
-          "description": "Bitcoin fell below $47,000 on Monday, Dec. 14, as more than $177 million in leveraged cryptocurrency positions were liquidated across major exchanges over a 24-hour period, according to market data [1]. The decline came as Wall Street posted gains, creating a…",
-          "url": "https://www.naturalnews.com/2026-12-16-bitcoin-falls-crypto-liquidations-reach-177m.html",
-          "source": "Naturalnews.com",
-          "published": "2026-12-16T06:00:00Z",
-          "image": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/12/bitcoin-price-decline-crypto-liquidations-us-china-trade-talks-8006-eca450ad-original.jpg"
-        },
-        {
-          "title": "Steady leadership for uncertain crypto waters",
-          "description": "By Duggan FlanakinAs the cryptocurrency industry approaches 2027, one of its most consequential challenges will be determining whether digital assets can evolve from a speculative financial frontier into a dependable component of the American financial system.",
-          "url": "https://www.americanthinker.com/blog/2026/12/steady-leadership-for-uncertain-crypto-waters/",
-          "source": "Americanthinker.com",
-          "published": "2026-12-16T05:00:00Z",
-          "image": "https://images.americanthinker.com/an/anzpokxqqmxahj1lbuh0_1200.jpg"
-        },
-        {
-          "title": "Naira-backed stablecoin records N980bn transactions since launch",
-          "description": "Nigeria’s naira-backed stablecoin cNGN has recorded over N980bn in transactions since launch, with N4.3bn in circulation, Convexity executives said.\n\nRead More: https://punchng.com/naira-backed-stablecoin-records-n980bn-transactions-since-launch/",
-          "url": "https://punchng.com/naira-backed-stablecoin-records-n980bn-transactions-since-launch/",
-          "source": "The Punch",
-          "published": "2026-12-15T23:52:55Z",
-          "image": "https://cdn.punchng.com/wp-content/uploads/2026/12/16004847/images-17_1797378527.webp"
-        },
-        {
-          "title": "SEC gives WisdomTree 'no-action' blessing for tokenization of core U.S. stock market index ETF",
-          "description": "The Securities and Exchange Commission told WisdomTree it can proceed with tokenization of a core U.S. stock market ETF without fear of enforcement.",
-          "url": "https://www.cnbc.com/2026/12/15/wisdomtree-tokenized-etf-sec-no-action-letter.html",
-          "source": "CNBC",
-          "published": "2026-12-15T22:01:15Z",
-          "image": "https://image.cnbcfm.com/api/v1/image/108571226-1797364648307-gettyimages-2268295195-mms14378_ytyramco.jpeg?v=1797364730&w=1200&h=675"
         }
       ]
     },
@@ -140,12 +156,12 @@
       "color": "#00cc88",
       "articles": [
         {
-          "title": "Bitcoin got lower inflation and falling Treasury yields but buyers are still missing",
-          "description": "Bitcoin recovered before the US producer-price report, and stronger spot buying plus recurring ETF inflows would make a sustained rebound more convincing.\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get …",
-          "url": "https://cryptoslate.com/bitcoin-got-lower-inflation-and-falling-treasury-yields-but-buyers-are-still-missing/",
-          "source": "CryptoSlate",
-          "published": "2026-12-16T10:00:09Z",
-          "image": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-rebound-ladder-960x720.webp"
+          "title": "Is Bitcoin Dead? Gold Bug And Bitcoin OG Go Toe-To-Toe As Crypto Collapses Below $44K, Saylor Sweats",
+          "description": "Is Bitcoin Dead? Gold Bug And Bitcoin OG Go Toe-To-Toe As Crypto Collapses Below $44K, Saylor Sweats\n\n \"Nothing but air beneath it...\"\r\nWith bitcoin back around $44,000 and its market value down by more than half, Peter Schiff told Tuesday night's ZeroHedge d…",
+          "url": "https://www.zerohedge.com/markets/peter-schiff-michael-saylors-strategy-death-spiral",
+          "source": "Zerohedge.com",
+          "published": "2026-12-16T23:50:00Z",
+          "image": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms-next.zerohedge.com/sites/default/files/2026-12/Bitcoin%20freefall%20with%20a%20golden%20parachute.png"
         },
         {
           "title": "Charles Hoskinson Welcomes Cardano’s Post-Quantum Era as ADA’s Rising Wedge Signals a Critical Price Battle",
@@ -170,14 +186,6 @@
           "source": "hackernoon.com",
           "published": "2026-12-12T15:01:50Z",
           "image": "https://hackernoon.imgix.net/images/github/nfts-561.png"
-        },
-        {
-          "title": "Tokenisation could trigger finance’s next growth cycle",
-          "description": "Tokenisation represents a significant shift in finance by converting real-world assets into digital formats for easier management. This change enhances liquidity and allows fractional ownership, opening markets to more investors. Regulatory bodies are activel…",
-          "url": "https://timesofindia.indiatimes.com/technology/times-techies/tokenisation-could-trigger-finances-next-growth-cycle/articleshow/136609033.cms",
-          "source": "The Times of India",
-          "published": "2026-12-10T02:20:42Z",
-          "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136609043/136609043.jpg"
         }
       ]
     },
@@ -191,12 +199,12 @@
           "icon": "💡",
           "articles": [
             {
-              "title": "A $210M Equity Line for a Bitcoin Treasury Company That Trades $220K a Day",
-              "description": "Superplanet's new $210 million Chardan equity line exceeds its market value, but Nasdaq volume and an exchange cap set much lower practical limits.",
-              "url": "https://www.dcforecasts.com/bitcoin-news/bitcoin-treasury-company-superplanet-210m-equity-line/",
-              "source": "Dcforecasts.com",
-              "published": "2026-12-16T02:47:46Z",
-              "image": "https://www.dcforecasts.com/wp-content/uploads/2026/12/bitcoin-treasury-company-superplanet-210m-equity-line.webp"
+              "title": "CFTC Mulls Round-the-Clock Derivatives Trading",
+              "description": "The Commodity Futures Trading Commission (CFTC) is considering the potential for round-the-clock derivatives trading. That’s according to a report Tuesday (Dec. 15) by CoinDesk, following a commission roundtable that included input from cryptocurrency and pre…",
+              "url": "https://www.pymnts.com/economy/markets/2026/cftc-mulls-round-the-clock-derivatives-trading/",
+              "source": "pymnts.com",
+              "published": "2026-12-16T20:23:20Z",
+              "image": "https://www.pymnts.com/wp-content/uploads/2026/11/CFTC-Commodit-Futures-Trading-Commission.jpeg"
             },
             {
               "title": "Vitalik Buterin Pitches 160-Bit Ethereum Security to Avoid Repeated Upgrades",
@@ -221,52 +229,28 @@
           "icon": "☁️",
           "articles": [
             {
-              "title": "Chainlink Races to Secure DeFi Against Quantum Threats as LINK Eyes a $12 Comeback",
-              "description": "Chainlink plans post-quantum cryptography upgrades for 2027 to protect DeFi, while an analyst sees LINK rebounding from $6.80 toward $12 and $13.50.",
-              "url": "https://zycrypto.com/chainlink-post-quantum-cryptography-defi-link-price/",
-              "source": "ZyCrypto",
-              "published": "2026-12-16T07:48:46Z",
-              "image": "https://zycrypto.com/wp-content/uploads/2026/12/chainlink-races-to-secure-defi-against-quantum-thr-wvjaes.webp"
+              "title": "DeFi Lending Pools Clear an SEC Staff Test, but Only if No One Can Steer Them",
+              "description": "SEC staff say permissionless onchain lending pools that no one can steer do not involve securities offerings, as wrapped Bitcoin in Aave and Morpho tops 129,000 BTC.",
+              "url": "https://www.dcforecasts.com/bitcoin-news/defi-lending-sec-staff-onchain-lending-pools-statement/",
+              "source": "Dcforecasts.com",
+              "published": "2026-12-17T00:47:44Z",
+              "image": "https://www.dcforecasts.com/wp-content/uploads/2026/12/defi-lending-sec-staff-onchain-lending-pools-statement.webp"
             },
             {
-              "title": "A.I. Found a Flaw in Encryption. The Race to Replace It Has Already Begun.",
-              "description": "The discovery of weaknesses in widely used cryptography by Anthropic and OpenAI has added urgency to the transition toward post-quantum security. Technology experts Mark Minevich and Carlos Creus Moreira examine the two clocks now facing organizations: the ti…",
-              "url": "https://observer.com/2026/12/ai-post-quantum-cryptography-encryption-transition/",
-              "source": "Observer",
-              "published": "2026-12-15T21:45:03Z",
-              "image": "https://observer.com/wp-content/uploads/sites/2/2026/12/GettyImages-527099781.jpg?quality=80"
+              "title": "Go, 256-bit ECC, and Post-Quantum Cryptography",
+              "description": "How the latest Go release incorporates the NSA’s guidance towards post-quantum cryptography.",
+              "url": "https://go.dev/blog/go-256ecc-pqc",
+              "source": "Go.dev",
+              "published": "2026-12-17T00:00:00Z",
+              "image": "https://go.dev/doc/gopher/gopher5logo.jpg"
             },
             {
-              "title": "Etherscan confirms server exploitation as Ethereum users await answers on data exposure",
-              "description": "The Ethereum explorer said it began patching and rotating credentials, and its dashboard later listed the mainnet website and API as operational.\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catal…",
-              "url": "https://cryptoslate.com/etherscan-confirms-server-exploitation-as-ethereum-users-await-answers-on-data-exposure/",
-              "source": "CryptoSlate",
-              "published": "2026-12-15T00:40:37Z",
-              "image": "https://cryptoslate.com/wp-content/uploads/2026/12/etherscan-public-viewing-window-960x720.webp"
-            },
-            {
-              "title": "Microsoft AI CEO Calls AI That Refuses To Be Shut Down An “Existential Threat To Humans,” Warns Of Self-Sustaining AI Agents In 2027",
-              "description": "Microsoft AI CEO Mustafa Suleyman has issued another stark warning about the potential dangers of increasingly autonomous artificial intelligence, this time taking aim at MoltBunker, an open-source project designed to help AI agents survive attempts by humans…",
-              "url": "https://wccftech.com/microsoft-ai-ceo-calls-ai-that-refuses-to-be-shut-down-an-existential-threat-to-humans-warns-of-self-sustaining-ai-agents-in-2027/",
-              "source": "Wccftech",
-              "published": "2026-12-14T19:24:18Z",
-              "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Mustafa_Suleyman_photo.jpg"
-            },
-            {
-              "title": "‘I Am Not Selling’ — Vitalik Buterin Backs Ethereum Despite 90% Fortune Wipeout Risk From AI Cybersecurity Threat",
-              "description": "Vitalik Buterin says he is not selling ETH despite an AI cybersecurity threat that could cut his net worth by 90%, as Ethereum plans a cryptographic overhaul.",
-              "url": "https://zycrypto.com/vitalik-buterin-not-selling-ethereum-ai-cybersecurity-threat/",
-              "source": "ZyCrypto",
-              "published": "2026-12-14T16:11:37Z",
-              "image": "https://zycrypto.com/wp-content/uploads/2026/12/i-am-not-selling-vitalik-buterin-backs-ethereum-despite-90-f.webp"
-            },
-            {
-              "title": "From 24/7 markets to AI agents: Key takeaways from Binance Blockchain Week 2026",
-              "description": "Binance Blockchain Week 2026 was a significant event in Bangkok, welcoming over 4,100 attendees from around the globe. Discussions highlighted the critical junction of digital assets and traditional finance, as well as the role of AI and evolving regulations.…",
-              "url": "https://timesofindia.indiatimes.com/business/cryptocurrency/from-24/7-markets-to-ai-agents-key-takeaways-from-binance-blockchain-week-2026/articleshow/136611260.cms",
-              "source": "The Times of India",
-              "published": "2026-12-10T05:09:58Z",
-              "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136611308/136611308.jpg"
+              "title": "Stablecoin startup Coinflow raises $42 million to speed up payouts for AI agent shopping",
+              "description": "Founded in 2023, the company is now valued at more than $500 million and expanding into Europe and Asia.",
+              "url": "https://fortune.com/2026/12/16/stablecoin-startup-coinflow-42-million-payouts-for-agent-shopping/",
+              "source": "Fortune",
+              "published": "2026-12-16T13:30:00Z",
+              "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/coinflow-1.png"
             }
           ]
         }
