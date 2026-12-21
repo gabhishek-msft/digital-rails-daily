@@ -1,5 +1,5 @@
 {
-  "date": "December 20, 2026",
+  "date": "December 21, 2026",
   "categories": {
     "zkp-finance": {
       "title": "ZKP in Finance",
@@ -37,22 +37,6 @@
           "source": "Business Insider",
           "published": "2026-12-14T10:01:01Z",
           "image": "https://i.insider.com/6b1c5f3eefeedefff8b7bd4a?width=1200&format=jpeg"
-        },
-        {
-          "title": "Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest",
-          "description": "Vitalik Buterin is willing to risk his net worth on Ethereum vanquishing the AI threat, while two of Bitcoin’s most important contributors stressed the need for speed and P-521.",
-          "url": "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest",
-          "source": "Cointelegraph",
-          "published": "2026-12-13T23:16:27Z",
-          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9RM9HFDN6GV4R72QHK0CCK1/pqai-oz-cover-1450x960-1280x847.webp"
-        },
-        {
-          "title": "NATO’s Mark Rutte says AI could threaten the alliance’s encryption ‘even sooner’ than quantum computers",
-          "description": "Rutte's warning follows an NSA call for an \"immediate\" move to post-quantum cryptography. Cryptographers say no working attack exists, but the switch will take years.",
-          "url": "https://fortune.com/2026/12/13/nato-rutte-ai-encryption-quantum-threat/",
-          "source": "Fortune",
-          "published": "2026-12-13T09:12:00Z",
-          "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2307866036.jpg"
         }
       ]
     },
@@ -93,6 +77,22 @@
       "color": "#00a4ef",
       "articles": [
         {
+          "title": "XRP to $27? Trader Sets Sights on Stunning Target as David Schwartz Warns Freezing XRP Could Destroy Its Value",
+          "description": "EGRAG Crypto maps an XRP price path to $27 while David Schwartz warns that making XRP freezeable would destroy value, pointing to RLUSD instead.",
+          "url": "https://zycrypto.com/xrp-27-target-david-schwartz-freezeable/",
+          "source": "ZyCrypto",
+          "published": "2026-12-20T07:06:30Z",
+          "image": "https://zycrypto.com/wp-content/uploads/2026/12/xrp-to-27-trader-sets-sights-on-stunning-target-as-zhxq2l.webp"
+        },
+        {
+          "title": "Crypto outlook 2027: Four structural shifts that could redefine the digital asset ecosystem",
+          "description": "<i>The digital asset market is gradually moving beyond price-driven speculation towards broader financial adoption. In 2026, growing institutional participation, spot Bitcoin ETFs, expanding stablecoin applications, blockchain-based financial infrastructure a…",
+          "url": "https://m.economictimes.com/markets/cryptocurrency/crypto-news/crypto-outlook-2027-four-structural-shifts-that-could-redefine-the-digital-asset-ecosystem/articleshow/136890438.cms",
+          "source": "Economictimes.com",
+          "published": "2026-12-20T05:58:53Z",
+          "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-155796,resizemode-75,msid-136890438/markets/cryptocurrency/crypto-news/crypto-outlook-2027-four-structural-shifts-that-could-redefine-the-digital-asset-ecosystem.jpg"
+        },
+        {
           "title": "Bitcoin’s world of peril deepens as safe bonds offer nearly 5%",
           "description": "Bitcoin faces mounting pressure as rising US Treasury yields and a stronger dollar make safer investments increasingly attractive. With government bonds offering nearly 5% returns, the cryptocurrency’s lack of income, declining prices and weakening investor d…",
           "url": "https://m.economictimes.com/markets/cryptocurrency/crypto-news/bitcoins-world-of-peril-deepens-as-safe-bonds-offer-nearly-5/articleshow/136873197.cms",
@@ -125,22 +125,6 @@
           "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/forward-industries-solana-treasury-featured-ed01c5a6d052.jpg"
         },
         {
-          "title": "Binance Blockchain Week 2026: Industry leaders chart course for digital finance's next chapter in Bangkok",
-          "description": "<i>With more than 4,100 attendees from 110 countries, Binance Blockchain Week 2026 in Bangkok brought together leaders from crypto, traditional finance, technology and government to address trust, regulation, tokenisation and AI-driven security challenges sha…",
-          "url": "https://m.economictimes.com/tech/internet/binance-blockchain-week-2026-industry-leaders-chart-course-for-digital-finances-next-chapter-in-bangkok/articleshow/136850984.cms",
-          "source": "Economictimes.com",
-          "published": "2026-12-18T11:54:52Z",
-          "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-83960,resizemode-75,msid-136850984/tech/internet/binance-blockchain-week-2026-industry-leaders-chart-course-for-digital-finances-next-chapter-in-bangkok.jpg"
-        },
-        {
-          "title": "New GTFS Uniswap Pair Records Just $0.16 in Daily Trading Volume",
-          "description": "GTFS crypto has a new Ethereum Uniswap pair with just $0.16 in daily volume, while separate Solana and Base listings make token identity essential.\nThe post New GTFS Uniswap Pair Records Just $0.16 in Daily Trading Volume appeared first on Bitcoin Foundation.",
-          "url": "https://bitcoinfoundation.org/news/altcoins/new-gtfs-uniswap-pair-records-just-0-16-in-daily-trading-volume/",
-          "source": "Bitcoinfoundation.org",
-          "published": "2026-12-18T11:09:32Z",
-          "image": "https://bitcoinfoundation.org/wp-content/uploads/2026/12/new-gtfs-uniswap-pair-records-just-0-16-in-daily-trading-volume.webp"
-        },
-        {
           "title": "OKX credits regulated derivatives for its European volume surge",
           "description": "OKX attributed a 22-fold increase in European trading volume to regulated derivatives as Coinbase and Kraken expanded their offerings in the region.",
           "url": "https://cointelegraph.com/news/perps-okx-22x-surge-europe-2026",
@@ -164,6 +148,14 @@
       "color": "#00cc88",
       "articles": [
         {
+          "title": "How the fight against financial crime is helping criminals",
+          "description": "A leaked address and a Bitcoin balance can make someone a target for violent crime, and UK tax officials should explain how they’re addressing that risk.",
+          "url": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals",
+          "source": "Cointelegraph",
+          "published": "2026-12-20T14:00:00Z",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2EP9WWPA3TQ0VSDG71BW9GG/data-leak-1280x853.webp"
+        },
+        {
           "title": "Fake startup CITA Lab linked to record $6.3 billion Binance crypto heist",
           "description": "The FBI identified CITA Lab as a front for North Korea's TraderTraitor hacking group, which allegedly tricked a Binance engineer into downloading malware through a fake job interview",
           "url": "https://www.business-standard.com/markets/cryptocurrency/fake-startup-cita-lab-linked-to-record-6-3-billion-binance-crypto-heist-126121900091_1.html",
@@ -178,14 +170,6 @@
           "source": "Yahoo Entertainment",
           "published": "2026-12-18T14:58:44Z",
           "image": "https://s.yimg.com/lo/mysterio/api/769fae3518ca996333b62d0eac9d45e0150a45340c72c22f3e7db6b3433142c5/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Faccesswire.ca%2Fdc2ff1403d630a7ef4814c3bbeacc3bb.png"
-        },
-        {
-          "title": "Ethereum Beats Solana and Base in S&P’s Risk Test, Scoring 12 Out of 12",
-          "description": "Ethereum received the best overall blockchain risk score among four networks assessed by S&P Global. All 12 areas were classified as low risk, ahead of Solana, Arbitrum and Base.",
-          "url": "https://www.newsbtc.com/altcoin-news/ethereum-sp-global-blockchain-risk-assessment/",
-          "source": "newsBTC",
-          "published": "2026-12-17T14:04:36Z",
-          "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/ethereum-sp-global-risk-assessment-featured-8416a8ddcee8.jpg"
         },
         {
           "title": "Stablecoins Tried to Shrink the Corporate Balance Sheet This Week",
@@ -223,36 +207,28 @@
           "icon": "💡",
           "articles": [
             {
+              "title": "CoinPriceAlert – Price alerts for crypto, stocks, metals, and forex via push and Telegram",
+              "description": "Price alerts for crypto, stocks, metals, and forex via push and Telegram",
+              "url": "https://betalist.com/startups/coinpricealert",
+              "source": "Betalist.com",
+              "published": "2026-12-20T12:00:00Z",
+              "image": "https://resize.imagekit.co/b0p1cUA7wiIxRgUBe517WYdtJAiWvWTRA1JHTtUqsqk/plain/s3://betalist-production/gryu8oifcek7t2j348ssjk0kitha"
+            },
+            {
+              "title": "Binance Flows and BNB Hit Their Strongest Correlation Since 2019",
+              "description": "BNB price prediction centers on a record 0.81 correlation with Binance flows as the token slips 1%, with $380 and $500 framing December’s outlook.\nThe post Binance Flows and BNB Hit Their Strongest Correlation Since 2019 appeared first on Bitcoin Foundation.",
+              "url": "https://bitcoinfoundation.org/news/altcoins/binance-flows-and-bnb-hit-their-strongest-correlation-since-2019/",
+              "source": "Bitcoinfoundation.org",
+              "published": "2026-12-20T11:23:58Z",
+              "image": "https://bitcoinfoundation.org/wp-content/uploads/2026/12/binance-flows-and-bnb-hit-their-strongest-correlation-since-2019.webp"
+            },
+            {
               "title": "Will Crypto Go Back Up in 2027? What Wall Street Expects After the Crash",
               "description": "Bitcoin rose 5.5% to about $47,300, adding $2,450 in a day. Its recovery now depends on whether institutional demand and buying can sustain further gains.\nThe post Will Crypto Go Back Up in 2027? What Wall Street Expects After the Crash appeared first on Bitc…",
               "url": "https://bitcoinfoundation.org/news/analysis/will-crypto-go-back-up-in-2027-what-wall-street-expects-after-the-crash/",
               "source": "Bitcoinfoundation.org",
               "published": "2026-12-19T09:48:19Z",
               "image": "https://bitcoinfoundation.org/wp-content/uploads/2026/12/will-crypto-go-back-up-in-2027-what-wall-street-expects-after-the-crash.webp"
-            },
-            {
-              "title": "The mystery firm behind a record $6.3 billion heist at Binance",
-              "description": "North Korean hackers used a fake Singapore startup, CITA Lab, to trick a Binance software engineer into downloading malware before stealing $6.3 billion in the biggest cryptocurrency heist on record. The elaborate recruitment scam involved fake job interviews…",
-              "url": "https://m.economictimes.com/news/international/business/binance-crypto-heist-how-a-fake-company-helped-north-korean-hackers-steal-6-3-billion-worlds-largest-crypto-exchange/articleshow/136867440.cms",
-              "source": "Economictimes.com",
-              "published": "2026-12-19T05:21:08Z",
-              "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-153290,resizemode-75,msid-136867440/news/international/business/binance-crypto-heist-how-a-fake-company-helped-north-korean-hackers-steal-6-3-billion-worlds-largest-crypto-exchange.jpg"
-            },
-            {
-              "title": "Binance hack: How the biggest crypto heist unfolded — the mystery firm, North Korea links behind $6.3 billion theft",
-              "description": "Binance earlier disclosed that hackers lured a software engineer into downloading malware during a fake job interview conducted by a “fictitious company.”",
-              "url": "https://www.livemint.com/companies/news/binance-hack-how-the-biggest-crypto-heist-unfolded-the-mystery-firm-north-korea-links-behind-6-3-billion-theft-11797650110252.html",
-              "source": "Livemint",
-              "published": "2026-12-19T03:25:43Z",
-              "image": "https://www.livemint.com/lm-img/img/2026/12/19/1600x900/logo/BINANCE-SECURITY--0_1797650172389_F3Rq_1797650234287_9APy_5d66f9e1-3de8-4ae1-846a-13dd40116bdd_JaOw.JPG"
-            },
-            {
-              "title": "What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix",
-              "description": "Hash-based signatures rely only on hash functions to resist quantum attacks. Zcash, Ethereum and Bitcoin developers all want to use them.",
-              "url": "https://decrypt.co/resources/what-are-hash-based-signatures-cryptos-back-to-basics-quantum-fix",
-              "source": "Decrypt",
-              "published": "2026-12-13T15:01:03Z",
-              "image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2023/11/blockchain-2-gID_1-pID_4.png"
             }
           ]
         },
@@ -261,36 +237,28 @@
           "icon": "☁️",
           "articles": [
             {
-              "title": "Re: [Golang] crypto/tls: ECH HRR acceptance state not rolled back on final ServerHello rejection (RFC 9849 §6.1.5 MUST terminate)",
-              "description": "Posted by Coia Prant on Dec 18Coia Prant 于2026年12月19日周六 05:44写道：\n\nUpdate:\nPoC: https://go.dev/play/p/e_1-ZV1kfWl\nNote: Add ECHConfig fetch since Cloudflare static key rotation too quick\n\nAlso attach as plaintext:\n```go\npackage main\n\nimport (\n\"crypto/tls\"\n\"enc…",
-              "url": "https://seclists.org/oss-sec/2026/q4/1253",
-              "source": "Seclists.org",
-              "published": "2026-12-19T02:25:10Z",
-              "image": "https://seclists.org/images/oss-sec-img.png"
+              "title": "A TV-star-turned-crypto skeptic is waging a new battle against prediction markets",
+              "description": "Ben McKenzie has been a vocal crypto critic. He's launched a nonprofit organization that's taking aim at problems he sees with prediction markets.",
+              "url": "https://www.businessinsider.com/ben-mckenzie-actor-crypto-prediction-markets-kalshi-polymarket-2026-12",
+              "source": "Business Insider",
+              "published": "2026-12-20T10:50:01Z",
+              "image": "https://i.insider.com/6b257c7255deaf2aeb0a89df?width=1200&format=jpeg"
             },
             {
-              "title": "[Golang] crypto/tls: ECH HRR acceptance state not rolled back on final ServerHello rejection (RFC 9849 §6.1.5 MUST terminate)",
-              "description": "Posted by Coia Prant on Dec 18Man-in-the-middle is harming the Internet again. But let's backtrack a\nbit first.\n\nThere are two pieces of ECH acceptance state in this path:\n\n1. `processHelloRetryRequest` sets `c.echAccepted = true` when the HRR\ncarries a valid…",
-              "url": "https://seclists.org/oss-sec/2026/q4/1248",
-              "source": "Seclists.org",
-              "published": "2026-12-18T23:59:46Z",
-              "image": "https://seclists.org/images/oss-sec-img.png"
+              "title": "Crypto founder and market expert reveals “Quantum-resistant Bitcoin is coming.”",
+              "description": "CryptoQuant's Ki Young Ju says quantum-resistant Bitcoin is coming, with BIP-360 progress expected in 2027 that could turn fear into a bullish catalyst.",
+              "url": "https://zycrypto.com/quantum-resistant-bitcoin-coming-ki-young-ju-cryptoquant/",
+              "source": "ZyCrypto",
+              "published": "2026-12-19T15:16:01Z",
+              "image": "https://zycrypto.com/wp-content/uploads/2026/12/zycrypto-cover-foikbz.webp"
             },
             {
-              "title": "Accelerating the transition to stronger cryptography",
-              "description": "The move to post-quantum cryptography will be one of the most consequential security transitions our industry has faced.\nThe post Accelerating the transition to stronger cryptography appeared first on Microsoft Security Blog.",
-              "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/",
-              "source": "Microsoft.com",
-              "published": "2026-12-18T17:00:00Z",
-              "image": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/MS_Actional-Insights_Access.png"
-            },
-            {
-              "title": "Show HN: Sniperp – 7venue perp microstructure terminal and MCP server",
-              "description": "Crypto perpetuals on 7 exchanges, live: volatility, volume surge, order-book depth and the true cost of a trade, on one screen.",
-              "url": "https://sniperp.com/",
-              "source": "Sniperp.com",
-              "published": "2026-12-18T16:34:53Z",
-              "image": "https://sniperp.com/og.png?v=2"
+              "title": "Ondo Adopts Chainlink Data Streams Across 16 Perpetual Markets",
+              "description": "LINK price prediction centers on an $8 breakout as Ondo adopts Chainlink across 16 markets, AWS publishes a guide and Curve proposes network changes.\nThe post Ondo Adopts Chainlink Data Streams Across 16 Perpetual Markets appeared first on Bitcoin Foundation.",
+              "url": "https://bitcoinfoundation.org/news/altcoins/ondo-adopts-chainlink-data-streams-across-16-perpetual-markets/",
+              "source": "Bitcoinfoundation.org",
+              "published": "2026-12-18T17:42:39Z",
+              "image": "https://bitcoinfoundation.org/wp-content/uploads/2026/12/ondo-adopts-chainlink-data-streams-across-16-perpetual-markets.webp"
             },
             {
               "title": "Indian crypto exchanges remain positive even as Bitcoin falls 50% this year",
@@ -323,6 +291,14 @@
               "source": "Decrypt",
               "published": "2026-12-17T18:46:03Z",
               "image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/06/SecuritiesExchange_logo-gID_7.png"
+            },
+            {
+              "title": "Bitcoin Holders Move $30B From Quantum-Vulnerable Addresses After NSA Warning",
+              "description": "Bitcoin holders moved more than $30 billion in BTC out of addresses with exposed public keys between Dec. 3 and Dec. 10, 2026, according to blockchain analytics firm Chainalysis. More than 610,000 transactions were involved, and the share of BTC held in quant…",
+              "url": "https://www.naturalnews.com/2026-12-17-bitcoin-holders-move-30b-from-quantum-vulnerable-addresses.html",
+              "source": "Naturalnews.com",
+              "published": "2026-12-17T06:00:00Z",
+              "image": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/12/quantum-vulnerable-addresses-bitcoin-crypto-migration-nsa-quantum-warning-8031-87fff9fd-original.jpg"
             }
           ]
         }
