@@ -1,5 +1,5 @@
 {
-  "date": "December 24, 2026",
+  "date": "December 25, 2026",
   "categories": {
     "zkp-finance": {
       "title": "ZKP in Finance",
@@ -30,6 +30,14 @@
       "color": "#e6a200",
       "articles": [
         {
+          "title": "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats",
+          "description": "Ethereum's developers spent 2026 planning to rebuild almost the entire protocol, as quantum computing and AI jumped up the threat list.",
+          "url": "https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats",
+          "source": "Decrypt",
+          "published": "2026-12-23T21:01:03Z",
+          "image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/05/Ethereum-decrypt-style-04-gID_7.jpg"
+        },
+        {
           "title": "Ethereum 3.0: Vitalik Buterin’s Biggest Blockchain Overhaul Since the Merge",
           "description": "Ethereum may change par with the Merge in 2022, when the network switched to proof-of-stake. Vitalik Buterin has used the term Ethereum 3.0 in relation...\nThe post Ethereum 3.0: Vitalik Buterin’s Biggest Blockchain Overhaul Since the Merge appeared first on B…",
           "url": "https://bitcoinfoundation.org/news/ethereum/ethereum-3-0-vitalik-buterins-biggest-blockchain-overhaul-since-the-merge/",
@@ -53,68 +61,68 @@
       "color": "#00a4ef",
       "articles": [
         {
-          "title": "Alan Duffy new chair of Digital Assets Industry Group",
-          "description": "Financial services executive Alan Duffy has been named as chair of the Digital Assets Industry Group (DAIG).",
-          "url": "https://www.rte.ie/news/business/2026/1223/1603910-alan-duffy-new-chair-of-digital-assets-industry-group/",
-          "source": "RTE",
-          "published": "2026-12-23T11:47:46Z",
-          "image": "https://www.rte.ie/images/00257a1a-1600.jpg"
+          "title": "Bitcoin's slide: Should investors hold, buy more or stay away now?",
+          "description": "Stick to your planned allocation, stagger purchases and avoid selling merely to save tax",
+          "url": "https://www.business-standard.com/finance/personal-finance/bitcoin-s-slide-should-investors-hold-buy-more-or-stay-away-now-126122400831_1.html",
+          "source": "Business Standard",
+          "published": "2026-12-24T11:56:51Z",
+          "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-07/01/full/1782900732-188.JPG"
         },
         {
-          "title": "US Crypto Sales Could Face 24% Withholding as IRS Reprieve Ends",
-          "description": "US crypto tax withholding rules tighten in 2027 as a broad IRS reprieve ends, exposing some covered cash sales to 24% withholding even at a loss.\nThe post US Crypto Sales Could Face 24% Withholding as IRS Reprieve Ends appeared first on Bitcoin Foundation.",
-          "url": "https://bitcoinfoundation.org/news/regulation/us-crypto-sales-could-face-24-withholding-as-irs-reprieve-ends/",
+          "title": "EU announces digital euro deal, lays groundwork for future offline payments",
+          "description": "Paying for groceries or a morning coffee across Europe using a free, official digital wallet that requires no transaction fees and no internet connection is moving closer to reality. On Thursday, European Union lawmakers announced a landmark political agreeme…",
+          "url": "https://activistpost.com/eu-announces-digital-euro-deal-lays-groundwork-for-future-offline-payments/",
+          "source": "Activistpost.com",
+          "published": "2026-12-24T10:53:00Z",
+          "image": "https://activistpost.com/wp-content/uploads/2026/12/DOJ-Targets-800-Defendants-in-Largest-Ever-Scam-Crackdown-Including-Crypto-Fraud-1024x576.jpg"
+        },
+        {
+          "title": "Zelenskyy Signs Ukraine Crypto Law With 23% Tax and 2027 Start Date",
+          "description": "Ukraine crypto law signed by Zelenskyy sets licensing rules and a 23% tax on profits from July 2027, bringing the market under formal oversight.\nThe post Zelenskyy Signs Ukraine Crypto Law With 23% Tax and 2027 Start Date appeared first on Bitcoin Foundation.",
+          "url": "https://bitcoinfoundation.org/news/regulation/zelenskyy-signs-ukraine-crypto-law-with-23-tax-and-2027-start-date/",
           "source": "Bitcoinfoundation.org",
-          "published": "2026-12-23T10:58:50Z",
-          "image": "https://bitcoinfoundation.org/wp-content/uploads/2026/12/us-crypto-sales-could-face-24-withholding-as-irs-reprieve-ends.webp"
+          "published": "2026-12-24T07:34:20Z",
+          "image": "https://bitcoinfoundation.org/wp-content/uploads/2026/12/zelenskyy-signs-ukraine-crypto-law-with-23-tax-and-2027-start-date.webp"
         },
         {
-          "title": "SEC Clears Equiniti to Bypass 5-Day DTC Delays on Tokenized Securities",
-          "description": "The SEC's Division of Corporation Finance granted Equiniti no-action relief to convert traditional equities into tokenized securities 24/7 via an omnibus DTC custody account, replacing 3-to-5-day DRS waits under a 20% cap.",
-          "url": "https://www.dcforecasts.com/regulation/sec-equiniti-tokenized-securities-no-action-relief/",
+          "title": "Ukraine’s Crypto Regulation Becomes Law With Two Tax Paths for Holders",
+          "description": "Ukraine’s long-awaited crypto regulation crossed its final legislative hurdle on December 23, 2026, when President Volodymyr Zelenskyy signed Law No. 5085-IX into force. Originally introduced as Bill No. 10225-d, the statute establishes a formal legal and tax…",
+          "url": "https://www.dcforecasts.com/regulation/ukraine-crypto-regulation-signed-law-5085-ix-tax/",
           "source": "Dcforecasts.com",
-          "published": "2026-12-23T10:46:49Z",
-          "image": "https://www.dcforecasts.com/wp-content/uploads/2026/12/sec-equiniti-tokenized-securities-no-action-relief.webp"
+          "published": "2026-12-24T06:45:45Z",
+          "image": "https://www.dcforecasts.com/wp-content/uploads/2026/12/ukraine-crypto-regulation-signed-law-5085-ix-tax.webp"
         },
         {
-          "title": "Malaysian crypto exchange Hata takes legal action after RM14.37 million goes missing from trust account",
-          "description": "Malaysian cryptocurrency exchange Hata Digital has announced that it is taking legal action against its former trustee, Universal Trustee (Malaysia) Berhad (UTMB), to recover RM14.37 million following unauthorised withdrawals from a trust account meant to saf…",
-          "url": "https://soyacincau.com/2026/12/23/malaysian-crypto-exchange-hata-takes-legal-action-after-rm14-37-million-goes-missing-from-trust-account/",
-          "source": "SoyaCincau.com",
-          "published": "2026-12-23T10:13:19Z",
-          "image": "https://soyacincau.com/wp-content/uploads/2026/12/261223-hata-malaysia-dax.jpg.jpeg"
+          "title": "Japan moving to new phase in digital finance, BOJ executive says",
+          "description": "TOKYO, Dec 24 : The Bank of Japan is stepping up efforts to enable transactions using central bank money on blockchain-based platforms, joining other major central banks in modernising payments without undermining financial stability, a senior BOJ official sa…",
+          "url": "https://www.channelnewsasia.com/business/japan-moving-new-phase-in-digital-finance-boj-executive-says-6735341",
+          "source": "CNA",
+          "published": "2026-12-24T02:53:32Z",
+          "image": "https://dam.mediacorp.sg/image/upload/s--BDgFZ68h--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-24T025157Z_1_LYNXMPEMBN052_RTROPTP_3_JAPAN-BOJ.JPG?itok=-nJ-Zf2l"
         },
         {
-          "title": "SEBI eyes mid-2027 for completing corporate bond tokenisation pilot",
-          "description": "Secondary market trading infrastructure targeted by March; regulator in talks with RBI to enable retail participation through digital rupee wallets",
-          "url": "https://www.thehindubusinessline.com/markets/sebi-eyes-mid-2027-for-completing-corporate-bond-tokenisation-pilot/article71848151.ece",
-          "source": "BusinessLine",
-          "published": "2026-12-23T08:50:34Z",
-          "image": "https://bl-i.thgim.com/public/incoming/s57hd/article71821804.ece/alternates/LANDSCAPE_1200/2026-12-15T122801Z_177714210_RC2LJDAZOXHE_RTRMADP_3_SEBI-EXECUTIVE-PAY.JPG"
+          "title": "EU Crypto Sanctions Will Hit Exchanges Brussels Never Named",
+          "description": "EU crypto sanctions will cover unnamed exchanges in Kyrgyzstan from January 7. Find out who qualifies for an exception and which firms already face a ban.",
+          "url": "https://www.newsbtc.com/crypto-news/eu-crypto-sanctions-kyrgyzstan/",
+          "source": "newsBTC",
+          "published": "2026-12-23T21:09:50Z",
+          "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/eu-crypto-sanctions-6df7dd55881f.jpg"
         },
         {
-          "title": "Scam Center Strike Force Seizes 48 Domains Tied to Vantapeak Crypto Ponzi",
-          "description": "The U.S. Department of Justice’s Scam Center Strike Force seized 48 web domains on December 21, 2026, dismantling the primary online infrastructure behind a multi-year crypto Ponzi scheme operating as PO Wealth Sharing and Vantapeak. Spearheaded by the U.S. A…",
-          "url": "https://www.dcforecasts.com/bitcoin-scams/scam-center-strike-force-seizes-48-vantapeak-ponzi-domains/",
-          "source": "Dcforecasts.com",
-          "published": "2026-12-23T08:43:44Z",
-          "image": "https://www.dcforecasts.com/wp-content/uploads/2026/12/scam-center-strike-force-seizes-48-vantapeak-ponzi-domains.webp"
+          "title": "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors",
+          "description": "Bitcoin tumbled over the course of the year after war, rising rates, and AI-driven cryptography fears rattled investors.",
+          "url": "https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors",
+          "source": "Decrypt",
+          "published": "2026-12-23T20:01:02Z",
+          "image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/07/Bitcoin-chart-decrypt-style-01-gID_7.png"
         },
         {
-          "title": "Bitcoin bears see more pain even after a 65% plunge from peak",
-          "description": "Bitcoin has lost nearly two-thirds of its value since October 2025, amid weakening crypto sentiment. Investors withdrew $8.5 billion from funds across 33 trading days, while options activity and market mood pointed to caution. Bearish analyst Mike McGlone war…",
-          "url": "https://m.economictimes.com/markets/cryptocurrency/bitcoin-could-see-more-pain-even-after-a-65-plunge/articleshow/136966270.cms",
-          "source": "Economictimes.com",
-          "published": "2026-12-23T01:11:52Z",
-          "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-147768,resizemode-75,msid-136966270/markets/cryptocurrency/bitcoin-could-see-more-pain-even-after-a-65-plunge.jpg"
-        },
-        {
-          "title": "Bitcoin Jumps to $50k as Anthropic’s Claude Notes Fuel Rally Narrative",
-          "description": "Bitcoin jumped 7.3% as Anthropic’s Claude notes on post-quantum defenses fueled a rally and short liquidations added buying pressure; no upgrade was announced.\nThe post Bitcoin Jumps to $50k as Anthropic’s Claude Notes Fuel Rally Narrative appeared first on B…",
-          "url": "https://bitcoinfoundation.org/news/bitcoin/bitcoin-jumps-to-50k-as-anthropics-claude-notes-fuel-rally-narrative/",
-          "source": "Bitcoinfoundation.org",
-          "published": "2026-12-22T23:00:36Z",
-          "image": "https://bitcoinfoundation.org/wp-content/uploads/2026/12/bitcoin-jumps-to-50k-as-anthropics-claude-notes-fuel-rally-narrative.webp"
+          "title": "Ethereum Rallies 10% in a Week as 3 Major Catalysts Align for 2027",
+          "description": "Ethereum’s 2027 institutional adoption could accelerate via quantum readiness, tokenization growth and stablecoin regulation, says David Duong.",
+          "url": "https://biztoc.com/x/a634fc59d4cc829b",
+          "source": "Biztoc.com",
+          "published": "2026-12-23T19:26:10Z",
+          "image": "https://cdn.biztoc.com/a634fc59d4cc829b_s.webp"
         }
       ]
     },
@@ -123,6 +131,14 @@
       "icon": "🏥",
       "color": "#00cc88",
       "articles": [
+        {
+          "title": "Cosmos Health Granted Amazon U.K. Reseller Role for Leading Blood Glucose Monitoring Brands, Including Roche's Accu-Chek, Menarini's GlucoMen and Ascensia's Contour",
+          "description": "Cosmos Health Granted Amazon U.K. Reseller Role for Leading Blood Glucose Monitoring Brands, Including Roche's Accu-Chek, Menarini's GlucoMen and Ascensia's Contouryahoo.com",
+          "url": "https://finance.yahoo.com/healthcare/articles/cosmos-health-granted-amazon-u-142500076.html",
+          "source": "Yahoo Entertainment",
+          "published": "2026-12-23T16:15:53Z",
+          "image": "https://s.yimg.com/lo/mysterio/api/769fae3518ca996333b62d0eac9d45e0150a45340c72c22f3e7db6b3433142c5/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Faccesswire.ca%2Fdc2ff1403d630a7ef4814c3bbeacc3bb.png"
+        },
         {
           "title": "House Leaders Put Crypto Firms Inside the Quantum Warning",
           "description": "Bipartisan House leaders urged urgent post-quantum cryptography adoption December 22, warning the quantum threat reaches crypto and blockchain firms too.\nThe post House Leaders Put Crypto Firms Inside the Quantum Warning appeared first on Techreport.",
@@ -148,19 +164,11 @@
           "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAF9461BR7RFR54V2WEQ58VS/hi-true-or-false-about-bitcoin-and-crypto-are-totally-wrong-2-1280x853.webp"
         },
         {
-          "title": "Bitcoin Demand Turns Green. Did Buyers Really Pick Up 600,000 BTC?",
-          "description": "The annual Bitcoin demand deficit shrank 60%. A look at who moved old coins helps explain why a green demand chart can appear even when buying is weak.",
-          "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-demand-600000-btc/",
-          "source": "newsBTC",
-          "published": "2026-12-22T12:08:55Z",
-          "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-demand-60c1a80c1029.jpg"
-        },
-        {
-          "title": "Cosmos Health Provides U.S. E-Commerce Update: Sales Surpass $5.3 Million from October 1 to December 18",
-          "description": "e-commerce total sales from approximately 63,900 orders between October 1 and December 18, 2026, of which more than $4 million, or approximately 76%, came fr...",
-          "url": "https://finance.yahoo.com/healthcare/articles/cosmos-health-provides-u-e-143000259.html",
+          "title": "Cosmos Health Outlines Direct Registration Services Through Its Transfer Agent, Giving All Shareholders the Option to Hold Their Shares Directly in Their Own Names",
+          "description": "Cosmos Health Outlines Direct Registration Services Through Its Transfer Agent, Giving All Shareholders the Option to Hold Their Shares Directly in Their Own Namesyahoo.com",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/cosmos-health-outlines-direct-registration-143000829.html",
           "source": "Yahoo Entertainment",
-          "published": "2026-12-18T14:58:44Z",
+          "published": "2026-12-22T16:40:54Z",
           "image": "https://s.yimg.com/lo/mysterio/api/769fae3518ca996333b62d0eac9d45e0150a45340c72c22f3e7db6b3433142c5/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Faccesswire.ca%2Fdc2ff1403d630a7ef4814c3bbeacc3bb.png"
         }
       ]
@@ -175,28 +183,36 @@
           "icon": "💡",
           "articles": [
             {
+              "title": "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
+              "description": "Multichain crypto wallet tracking platform Cielo is shutting down, giving users until Jan. 20, 2027, to withdraw funds and export their wallet data.",
+              "url": "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition",
+              "source": "Cointelegraph",
+              "published": "2026-12-23T19:00:13Z",
+              "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAJ1EAV9XZDRVHSKFM1785MA/frustrated-expression-1280x854.webp"
+            },
+            {
+              "title": "Anthropic Crashed Bitcoin With What It Wouldn't Say. It Then Sparked A Rally With 222 Notes That Still Don't Say It",
+              "description": "Anthropic Crashed Bitcoin With What It Wouldn't Say. It Then Sparked A Rally With 222 Notes That Still Don't Say It\n\n Three weeks ago, Anthropic helped knock almost a third off the price of bitcoin, wiping out hundreds of billions in market cap, by hinting th…",
+              "url": "https://www.zerohedge.com/crypto/anthropic-crashed-bitcoin-what-it-wouldnt-say-it-then-sparked-rally-222-notes-still-dont-say",
+              "source": "Zerohedge.com",
+              "published": "2026-12-23T14:55:00Z",
+              "image": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/BBG%20-%20BTC%20ETH%20SOL%20intraday%20on%20Anthropic%20notes%20-%202026-12-22.png"
+            },
+            {
+              "title": "The job interview that led to Binance’s $6.3 billion crypto heist",
+              "description": "A software engineer at Binance thought he was interviewing for a new job. In fact, the company was a front for North Korean hackers - and its coding test helped them steal US $6.3 billion.\n\nRead more in my article on the Hot for Security blog.",
+              "url": "https://www.bitdefender.com/en-us/blog/hotforsecurity/job-interview-binances-6-3-billion-crypto-heist",
+              "source": "Bitdefender.com",
+              "published": "2026-12-23T13:33:10Z",
+              "image": "https://blogapp.bitdefender.com/hotforsecurity/content/images/2026/12/binance-interview-1.jpg"
+            },
+            {
               "title": "Strategy Bitcoin Holdings Reach 855,000 BTC as Weekly Buying Triples",
               "description": "Strategy Bitcoin holdings climbed to 855,000 BTC after the company tripled its weekly acquisition pace, buying 1,500 BTC for $68.3 million between December 14 and December 20, 2026, according to a Form 8-K filing with the U.S. Securities and Exchange Commissi…",
               "url": "https://www.dcforecasts.com/bitcoin-news/strategy-bitcoin-holdings-855000-btc-weekly-buying-triples/",
               "source": "Dcforecasts.com",
               "published": "2026-12-23T02:41:14Z",
               "image": "https://www.dcforecasts.com/wp-content/uploads/2026/12/strategy-bitcoin-holdings-855000-btc-weekly-buying-triples.webp"
-            },
-            {
-              "title": "$9.1B Christmas Bitcoin Options Expiry Leaves 48% of Puts Out of the Money",
-              "description": "Deribit is heading into a $9.12 billion Christmas Day Bitcoin options settlement with nearly half of its downside protection already bleeding out of the money. Public exchange data retrieved on Dec. 22 shows 196,659 BTC in contracts scheduled to expire on Dec…",
-              "url": "https://www.dcforecasts.com/analysis/christmas-bitcoin-options-expiry-puts-out-of-the-money/",
-              "source": "Dcforecasts.com",
-              "published": "2026-12-22T20:40:02Z",
-              "image": "https://www.dcforecasts.com/wp-content/uploads/2026/12/christmas-bitcoin-options-expiry-puts-out-of-the-money.webp"
-            },
-            {
-              "title": "Rungwise – A crypto grid bot that pauses on rough market days",
-              "description": null,
-              "url": "https://betalist.com/startups/rungwise?utm_campaign=startup-205881&utm_medium=atom&utm_source=newsfeed",
-              "source": "Betalist.com",
-              "published": "2026-12-22T17:20:00Z",
-              "image": null
             }
           ]
         },
@@ -205,28 +221,36 @@
           "icon": "☁️",
           "articles": [
             {
-              "title": "Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts",
-              "description": "Privacy coin Zcash jumped double digits as the AI firm singled out its cryptography as \"perhaps the most sophisticated\" deployed.",
-              "url": "https://decrypt.co/385624/zcash-bitcoin-surge-as-anthropic-highlights-post-quantum-cryptography-efforts",
-              "source": "Decrypt",
-              "published": "2026-12-23T10:43:50Z",
-              "image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/10/zcash-decrypt-style-03-gID_7.jpg"
-            },
-            {
-              "title": "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
-              "description": "Findings from the company behind Claude appeared to ease investor fears that advances in AI could leave the Bitcoin network vulnerable to hacking.",
-              "url": "https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html",
-              "source": "CNBC",
-              "published": "2026-12-22T23:20:25Z",
-              "image": "https://image.cnbcfm.com/api/v1/image/108358532-1788457222211-gettyimages-2291772878-Bitcoin.jpeg?v=1788457238&w=1200&h=675"
-            },
-            {
-              "title": "Cardano targets AI payments with tools for agents to pay in ADA",
-              "description": "Cardano has integrated the x402 software development kit, allowing autonomous AI agents to pay for data, APIs and computing with ADA and native tokens.",
-              "url": "https://zycrypto.com/cardano-x402-ai-agents-pay-ada-native-tokens/",
+              "title": "Brale Announces Nx, a Post-Quantum Protocol for Stablecoin Clearing and Settlement",
+              "description": "Brale has launched Nx, a protocol that clears stablecoin transfers in real time with post-quantum signatures, at no extra cost to its API clients.",
+              "url": "https://zycrypto.com/press-release/brale-nx-post-quantum-stablecoin-protocol/",
               "source": "ZyCrypto",
-              "published": "2026-12-22T22:13:38Z",
-              "image": "https://zycrypto.com/wp-content/uploads/2026/12/cardano-targets-ai-payments-with-tools-for-agents-dx1j4x.webp"
+              "published": "2026-12-24T12:31:56Z",
+              "image": "https://zycrypto.com/wp-content/uploads/2026/12/Brale-Announces-Nx-a-Post-Quantum-Protocol-for-Stablecoin-Clearing-and-Settlement.webp"
+            },
+            {
+              "title": "Google Search Can Now See Your Crypto If You Link Coinbase",
+              "description": "Link Coinbase to Google AI Mode to check crypto balances and preview trades. See what Search can access and why a separate wallet can change the answer.",
+              "url": "https://www.newsbtc.com/news/coinbase-google-ai-mode/",
+              "source": "newsBTC",
+              "published": "2026-12-24T05:25:53Z",
+              "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/coinbase-google-search-8846a507c6d9.jpg"
+            },
+            {
+              "title": "Santa Claus Rally Chatter Jumps 140% as Bitcoin Tests a 50-50 Holiday Record",
+              "description": "Social media chatter around a Bitcoin Santa Claus rally jumped 139.7% between Dec. 17 and Dec. 22, even as BTC enters Christmas Eve down 20.9% for the month. Bitcoin closed Dec. 23 at $47,122 on Coinbase Exchange after opening December at $59,540, leaving tra…",
+              "url": "https://www.dcforecasts.com/bitcoin-news/bitcoin-santa-claus-rally-chatter-jumps-50-percent-record/",
+              "source": "Dcforecasts.com",
+              "published": "2026-12-23T22:37:57Z",
+              "image": "https://www.dcforecasts.com/wp-content/uploads/2026/12/bitcoin-santa-claus-rally-chatter-jumps-50-percent-record.webp"
+            },
+            {
+              "title": "Everyone Who Bought Bitcoin in the Last 3 Years Is Underwater",
+              "description": "Glassnode says Bitcoin bought in the last three years is being sold at a loss as the extended bear market drags on and quantum computing fears grow.",
+              "url": "https://zycrypto.com/bitcoin-bought-last-3-years-underwater-glassnode/",
+              "source": "ZyCrypto",
+              "published": "2026-12-23T19:39:12Z",
+              "image": "https://zycrypto.com/wp-content/uploads/2026/12/everyone-who-bought-bitcoin-in-the-last-3-years-is-jpb8q9.webp"
             },
             {
               "title": "Show HN: Verified Compilation of SBPF to GPU (and CPU)",
@@ -235,38 +259,6 @@
               "source": "Github.com",
               "published": "2026-12-20T15:25:36Z",
               "image": "https://opengraph.githubassets.com/ffd96d996e0abb0f30836cb8889036bc3a7874c3d35dbf0adfd8dcc2eafbb1a8/emberian/trjitt"
-            },
-            {
-              "title": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
-              "description": "Texas approved new electricity transmission rules that could make it harder for Bitcoin miners to lower their power bills by temporarily shutting down operations.",
-              "url": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers",
-              "source": "Cointelegraph",
-              "published": "2026-12-18T21:09:22Z",
-              "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7JEWHRV64CGR31PRV4XXWS7/hi-the-power-in-energy-and-how-new-technologies-can-shift-bitcoin-ai-1280x853.webp"
-            },
-            {
-              "title": "The SEC Just Blessed DeFi Lending—Without Writing a Rule",
-              "description": "A Division of Corporation Finance statement says lending non-security crypto into permissionless pools isn't a securities transaction—the newest in a string of SEC staff memos reshaping crypto rules without binding force.",
-              "url": "https://decrypt.co/385310/sec-just-blessed-defi-lending-without-writing-rule",
-              "source": "Decrypt",
-              "published": "2026-12-17T18:46:03Z",
-              "image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/06/SecuritiesExchange_logo-gID_7.png"
-            },
-            {
-              "title": "Trading in trouble: GhostBroker roots Android devices while DarkSwordBroker targets iOS",
-              "description": "ESET researchers have discovered Android malware that bundles 133 exploit profiles to root devices, live-stream victim’s screens, and enable remote control, alongside iOS malware that targets keychain and cryptocurrency wallet data.",
-              "url": "https://www.eset.com/blog/en/research/trading-trouble-ghostbroker-roots-android-devices-darkswordbroker-targets-ios/",
-              "source": "Eset.com",
-              "published": "2026-12-17T09:45:00Z",
-              "image": "https://web-assets.esetstatic.com/blog/2026/12-26/ghostbroker/ghostbroker-darkswordbroker-android-ios-rooting.png"
-            },
-            {
-              "title": "Bitcoin Holders Move $30B From Quantum-Vulnerable Addresses After NSA Warning",
-              "description": "Bitcoin holders moved more than $30 billion in BTC out of addresses with exposed public keys between Dec. 3 and Dec. 10, 2026, according to blockchain analytics firm Chainalysis. More than 610,000 transactions were involved, and the share of BTC held in quant…",
-              "url": "https://www.naturalnews.com/2026-12-17-bitcoin-holders-move-30b-from-quantum-vulnerable-addresses.html",
-              "source": "Naturalnews.com",
-              "published": "2026-12-17T06:00:00Z",
-              "image": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/12/quantum-vulnerable-addresses-bitcoin-crypto-migration-nsa-quantum-warning-8031-87fff9fd-original.jpg"
             }
           ]
         }
