@@ -1,5 +1,5 @@
 {
-  "date": "December 26, 2026",
+  "date": "December 27, 2026",
   "categories": {
     "zkp-finance": {
       "title": "ZKP in Finance",
@@ -61,12 +61,36 @@
       "color": "#00a4ef",
       "articles": [
         {
-          "title": "Stablecoin Issuers Get Case-by-Case Relief Path on OCC’s $1.3B Buffer",
-          "description": "Federal banking regulators are giving prospective stablecoin issuers a last-minute escape valve on one of the costliest capital hurdles in U.S. crypto law. Less than four weeks before the GENIUS Act takes effect on January 18, 2027, the Office of the Comptrol…",
-          "url": "https://www.dcforecasts.com/regulation/stablecoin-issuers-occ-1-3b-operational-backstop-review/",
+          "title": "USDT Market Cap Breaks Below $170B While USDe, USDS, and RLUSD Expand",
+          "description": "The USDT market cap has slipped below the $170 billion mark for the first time since late November, capping a month-long contraction that shaved $4.42 billion off Tether’s circulating supply. Yet live on-chain data shows dollar liquidity is not leaving the cr…",
+          "url": "https://www.dcforecasts.com/tether-news/usdt-market-cap-breaks-below-170b-usde-usds-rlusd/",
           "source": "Dcforecasts.com",
-          "published": "2026-12-24T22:45:05Z",
-          "image": "https://www.dcforecasts.com/wp-content/uploads/2026/12/stablecoin-issuers-occ-1-3b-operational-backstop-review.webp"
+          "published": "2026-12-26T06:39:50Z",
+          "image": "https://www.dcforecasts.com/wp-content/uploads/2026/12/usdt-market-cap-breaks-below-170b-usde-usds-rlusd.webp"
+        },
+        {
+          "title": "UAE Investors Exit 49% Stake in USD1 Stablecoin Bank Before Senate Deadline",
+          "description": "Emirati investors backed by United Arab Emirates National Security Advisor Sheikh Tahnoon bin Zayed Al Nahyan have relinquished their 49% stake in the holding company behind the Trump family’s proposed USD1 stablecoin bank, according to a December 24 CNBC rep…",
+          "url": "https://www.dcforecasts.com/regulation/uae-investors-exit-usd1-stablecoin-bank-senate-deadline/",
+          "source": "Dcforecasts.com",
+          "published": "2026-12-25T22:41:14Z",
+          "image": "https://www.dcforecasts.com/wp-content/uploads/2026/12/uae-investors-exit-usd1-stablecoin-bank-senate-deadline.webp"
+        },
+        {
+          "title": "Outgoing Sen. Lummis Introduces HOLD Act Requiring Spot ETFs to Hold Forked Assets for 180 Days",
+          "description": "Outgoing Sen. Cynthia Lummis (R-Wyo.) introduced the Hard Fork Oversight and Limited Disposition Act, or HOLD Act, on Wednesday, a bill that would require single-asset spot crypto exchange-traded products to hold forked assets for shareholders, according to a…",
+          "url": "https://activistpost.com/outgoing-sen-lummis-introduces-hold-act-requiring-spot-etfs-to-hold-forked-assets-for-180-days/",
+          "source": "Activistpost.com",
+          "published": "2026-12-25T19:56:00Z",
+          "image": "https://activistpost.com/wp-content/uploads/2026/12/hi-dr-reichentals-digital-future-quantum-computing-1024x687.jpg"
+        },
+        {
+          "title": "BlackRock’s IBIT Adds $59M as Bitcoin ETFs Face Record November Outflows",
+          "description": "Why is bitcoin going up? Bitcoin gained 4.3% even as US spot ETFs recorded a record $6.5B in November outflows, pointing to a fragile demand rebound.\nThe post BlackRock’s IBIT Adds $59M as Bitcoin ETFs Face Record November Outflows appeared first on Bitcoin F…",
+          "url": "https://bitcoinfoundation.org/news/bitcoin/blackrocks-ibit-adds-59m-as-bitcoin-etfs-face-record-november-outflows/",
+          "source": "Bitcoinfoundation.org",
+          "published": "2026-12-25T17:50:17Z",
+          "image": "https://bitcoinfoundation.org/wp-content/uploads/2026/12/blackrocks-ibit-adds-59m-as-bitcoin-etfs-face-record-november-outflows.webp"
         },
         {
           "title": "Can Stellar Succeed as a Payments Network While XLM’s Price Stays Low?",
@@ -99,30 +123,6 @@
           "source": "Dailymail.com",
           "published": "2026-12-24T19:04:59Z",
           "image": "https://i.dailymail.com/1s/2026/12/24/19/113271801-0-image-m-42_1798139020545.jpg"
-        },
-        {
-          "title": "Ethereum ETFs Finally Flip Green After $3.4 Billion in Outflows as Institutional Demand Shows Signs of Life",
-          "description": "U.S. spot Ethereum ETFs drew $47.83 million last week, ending 11 weeks of outflows worth $3.40 billion as ETH faces resistance at $1,600 to $1,730.",
-          "url": "https://zycrypto.com/ethereum-etfs-weekly-inflows-end-outflow-streak/",
-          "source": "ZyCrypto",
-          "published": "2026-12-24T19:04:06Z",
-          "image": "https://zycrypto.com/wp-content/uploads/2026/12/ethereum-etfs-finally-flip-green-after-3-4-billion-a10pil.webp"
-        },
-        {
-          "title": "Bank of Korea Finds 71% of Lenders Eye Stablecoins While Only 14.3% Plan for Risks",
-          "description": "A Bank of Korea survey of 18 banks and 13 securities firms shows 71% plan stablecoin partnerships or investments, while only 14.3% have added crypto risks to contingency plans.",
-          "url": "https://www.dcforecasts.com/regulation/bank-of-korea-survey-71-percent-lenders-eye-stablecoins/",
-          "source": "Dcforecasts.com",
-          "published": "2026-12-24T16:41:59Z",
-          "image": "https://www.dcforecasts.com/wp-content/uploads/2026/12/bank-of-korea-survey-71-percent-lenders-eye-stablecoins.webp"
-        },
-        {
-          "title": "Bitcoin's slide: Should investors hold, buy more or stay away now?",
-          "description": "Stick to your planned allocation, stagger purchases and avoid selling merely to save tax",
-          "url": "https://www.business-standard.com/finance/personal-finance/bitcoin-s-slide-should-investors-hold-buy-more-or-stay-away-now-126122400831_1.html",
-          "source": "Business Standard",
-          "published": "2026-12-24T11:56:51Z",
-          "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-07/01/full/1782900732-188.JPG"
         }
       ]
     },
@@ -131,6 +131,14 @@
       "icon": "🏥",
       "color": "#00cc88",
       "articles": [
+        {
+          "title": "Blockchain, Digital Payments, and the Search for Greater Transparency",
+          "description": "Blockchain, Digital Payments, and the Search for Greater Transparency. Today, digital payments are common practice in Turkey. One can pay for food, cover home",
+          "url": "https://improvephotography.com/74727/blockchain-digital-payments-and-the-search-for-greater-transparency/",
+          "source": "Improvephotography.com",
+          "published": "2026-12-25T19:29:45Z",
+          "image": "https://improvephotography.com/wp-content/uploads/2026/12/blockchain-digital-payments-turkey.jpg"
+        },
         {
           "title": "DataMEDS AI's Corexa Health to Offer Cold Chain 3PL Services to Peptide ...",
           "description": "DataMEDS AI's Corexa Health to Offer Cold Chain 3PL Services to Peptide ...pr-inside.com",
@@ -191,12 +199,28 @@
           "icon": "💡",
           "articles": [
             {
-              "title": "Bitcoin Realized Price Sits $233 Above Close After 21 Negative MVRV Days",
-              "description": "Bitcoin closed Christmas Eve at $49,215, sitting just $233 below the aggregate Bitcoin realized price of $49,448 after spending 21 consecutive days in negative MVRV Z-Score territory. That 21-day stretch is one of the rarest valuation resets of the past year,…",
-              "url": "https://www.dcforecasts.com/bitcoin-news/bitcoin-realized-price-21-negative-mvrv-days/",
+              "title": "Bitcoin Volatility Hits 90%: Have the Sharpest Swings Already Cooled?",
+              "description": "Bitcoin volatility on a 30-day basis closed December 25 at 90.18% annualized, the highest reading in nearly two years of Kraken daily closes. The figure covers every 30-day window since February 4, 2025, and it sits well above the 39.76% median for that span.…",
+              "url": "https://www.dcforecasts.com/analysis/bitcoin-volatility-30-day-high-shorter-windows-cool/",
               "source": "Dcforecasts.com",
-              "published": "2026-12-25T10:44:20Z",
-              "image": "https://www.dcforecasts.com/wp-content/uploads/2026/12/bitcoin-realized-price-21-negative-mvrv-days.webp"
+              "published": "2026-12-26T08:41:09Z",
+              "image": "https://www.dcforecasts.com/wp-content/uploads/2026/12/bitcoin-volatility-30-day-high-shorter-windows-cool.webp"
+            },
+            {
+              "title": "Bitcoin Monthly Returns End 2026 Down 43%, Yet BTC Reclaims $1 Trillion",
+              "description": "Bitcoin monthly returns tell a blunt story as 2026 enters its final five days: seven of the twelve calendar months finished in the red, pulling spot BTC down 42.96% year to date from its December 31, 2025 close of $87,498 to $49,913 on December 26. Yet beneat…",
+              "url": "https://www.dcforecasts.com/analysis/bitcoin-monthly-returns-2026-reclaims-1-trillion-cap/",
+              "source": "Dcforecasts.com",
+              "published": "2026-12-26T00:41:05Z",
+              "image": "https://www.dcforecasts.com/wp-content/uploads/2026/12/bitcoin-monthly-returns-2026-reclaims-1-trillion-cap.webp"
+            },
+            {
+              "title": "Why Blockchain Users Switch Wallets and How Data Shows What Brings Them Back",
+              "description": "An exchange can send money back to a wallet while its owner still has the app closed.",
+              "url": "https://www.smartdatacollective.com/crypto-users-leave-app-brings-them-back/",
+              "source": "Smartdatacollective.com",
+              "published": "2026-12-25T18:48:32Z",
+              "image": "https://www.smartdatacollective.com/wp-content/uploads/2026/12/crypto-wallet-retention-hero.webp"
             },
             {
               "title": "’Twas the Night Before Christmas at PYMNTS",
@@ -205,30 +229,6 @@
               "source": "pymnts.com",
               "published": "2026-12-25T09:00:05Z",
               "image": "https://www.pymnts.com/wp-content/uploads/2026/12/PYMNTS-Christmas-poem.jpg"
-            },
-            {
-              "title": "If an AI-built portfolio falls 40%, who is responsible? Coinbase, Robinhood, and Ulys differ",
-              "description": "Coinbase uses an SEC-registered adviser, Robinhood relies on a disclaimer, and startup Ulys calls it \"shared.\" An SEC staff carve-out excludes apps that give advice.",
-              "url": "https://fortune.com/2026/12/25/ai-investing-apps-losses-coinbase-robinhood-ulys/",
-              "source": "Fortune",
-              "published": "2026-12-25T08:46:00Z",
-              "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2222819201.jpg"
-            },
-            {
-              "title": "BTCWire – Distribute crypto press releases across 150+ top blockchain outlets",
-              "description": "Distribute crypto press releases across 150+ top blockchain outlets",
-              "url": "https://betalist.com/startups/btcwire",
-              "source": "Betalist.com",
-              "published": "2026-12-25T08:20:00Z",
-              "image": "https://resize.imagekit.co/OxOz27qSg1sgRdQtAS2btIGId0kceDFY9SjLJEyThD8/plain/s3://betalist-production/ichrktwvz707jamj2slxjb44qemh"
-            },
-            {
-              "title": "Crypto Safety in India: 7 Things Every Investor Should Check Before Trading in 2027",
-              "description": "For first-time Indian crypto investors, choosing a trading platform involves more than comparing fees and app ratings. Who holds your assets? How can you withdraw your money? What happens if your acco",
-              "url": "https://www.business-standard.com/content/specials/crypto-safety-in-india-7-things-every-investor-should-check-before-trading-in-2027-126122400791_1.html",
-              "source": "Business Standard",
-              "published": "2026-12-24T14:51:06Z",
-              "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/24/full/1798111702-171.jpg"
             }
           ]
         },
@@ -237,36 +237,28 @@
           "icon": "☁️",
           "articles": [
             {
-              "title": "QIE Blockchain Launches DevStation for AI-Assisted Blockchain Application Development",
-              "description": "QIE Blockchain has announced DevStation, a single environment for building, testing, deploying and hosting blockchain applications with AI-assisted tools.",
-              "url": "https://zycrypto.com/press-release/qie-blockchain-devstation-ai-assisted-app-development/",
+              "title": "Show HN: Xrpc.sh – Zero-KYC multi-chain RPC with MCP (21 tools), L402, and x402",
+              "description": "Zero-KYC bare-metal blockchain RPC across 15 networks with native MCP server (21 tools), Smart Gas Oracle, Multi-Chain Anti-MEV execution, Multi-Tx Bundle Simulator, Anti-Honeypot Token Scanner, Anti-Drainer Pre-Sign Checks, ERC-20 Webhooks, Lightning L402, B…",
+              "url": "https://xrpc.sh/",
+              "source": "Xrpc.sh",
+              "published": "2026-12-25T23:06:17Z",
+              "image": "https://xrpc.sh/assets/og-image.png"
+            },
+            {
+              "title": "Crypto Santa rally more myth than trend, analyst says as BTC hits $50K",
+              "description": "Analyst DarkFost calls the crypto Santa rally a myth as Bitcoin tests $50,000, citing a 57% historical chance of a bearish Christmas week.",
+              "url": "https://zycrypto.com/bitcoin-santa-rally-myth-analyst-btc-50k/",
               "source": "ZyCrypto",
-              "published": "2026-12-25T08:49:18Z",
-              "image": "https://zycrypto.com/wp-content/uploads/2026/12/QIE-Blockchain-Launches-DevStation-for-AI-Assisted-Blockchain-Application-Development.webp"
+              "published": "2026-12-25T21:38:55Z",
+              "image": "https://zycrypto.com/wp-content/uploads/2026/12/crypto-santa-rally-more-myth-than-trend-analyst-sa-lbwwv5.webp"
             },
             {
-              "title": "6 of the biggest crypto security questions this year",
-              "description": "After nearly $9 billion in crypto was stolen in 2026, experts explain where to store your funds and what to watch for as AI and quantum computing advance.",
-              "url": "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year",
-              "source": "Cointelegraph",
-              "published": "2026-12-25T01:49:00Z",
-              "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9W0QDTN1QHQPDM9HFNBKK8T/hi-quadrigacx-ceo-died-what-next-1280x853.webp"
-            },
-            {
-              "title": "Show HN: Free API and MCP server for crypto exchange listings and delistings",
-              "description": "Listing, delisting and warning notices announced by crypto exchanges (Binance, OKX, Bybit, Bitget, MEXC, KuCoin, Upbit, Bithumb, Gate, XT.COM, BingX, Crypto.com, GOPAX, Bitunix, CoinSpot, WazirX, WOO X, DigiFinex, Tokocrypto, Coinbase, Kraken, Robinhood, Bitf…",
-              "url": "https://cryptomarkets.cc/developers",
-              "source": "Cryptomarkets.cc",
-              "published": "2026-12-24T23:03:53Z",
-              "image": "https://cryptomarkets.cc/og/home.png"
-            },
-            {
-              "title": "XRP Whales Scoop Up Coins Worth $76M as Price Shows Signs of Smashing an 8-Year Resistance",
-              "description": "XRP whales have bought more than 97 million coins worth about $76 million since December 18, as analysts watch a resistance level dating back to 2018.",
-              "url": "https://zycrypto.com/xrp-whales-buy-76m-8-year-resistance/",
+              "title": "Six Days Left: Can Bitcoin Still Hit Bernstein’s $125,000 Target?",
+              "description": "Bitcoin needs a gain of roughly 178% to reach Bernstein's $125,000 target by the end of 2026, as ETF outflows and a $10 billion options expiry weigh.",
+              "url": "https://zycrypto.com/bitcoin-far-from-bernstein-125000-target/",
               "source": "ZyCrypto",
-              "published": "2026-12-24T19:16:50Z",
-              "image": "https://zycrypto.com/wp-content/uploads/2026/12/xrp-whales-scoop-up-coins-worth-76m-as-price-shows-1wbtfo.webp"
+              "published": "2026-12-25T19:53:34Z",
+              "image": "https://zycrypto.com/wp-content/uploads/2026/12/bitcoin-still-far-from-bernstein-s-125-000-target-4xh0ma.webp"
             },
             {
               "title": "AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan",
@@ -277,28 +269,20 @@
               "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9CKDZFKFTPRRF7T3QNW3X8M/hi-will-quantum-safe-crypto-slow-ethereum-down-the-performance-tradeoff-explained-1280x853.webp"
             },
             {
-              "title": "Show HN: EdgeForager is a free open-source AI agent for market research",
-              "description": "Self-hosted AI market research with OpenClaw and NVIDIA OpenShell. Monitor Polymarket, Kalshi, stocks and crypto. Local models, independent verification and Telegram alerts. Research only, no trade...",
-              "url": "https://github.com/weijianzhg/edgeforager",
-              "source": "Github.com",
-              "published": "2026-12-24T15:29:18Z",
-              "image": "https://repository-images.githubusercontent.com/1503627805/a16e89d1-3a83-4e67-b7b1-eaca44078efe"
-            },
-            {
-              "title": "DigiCert website hit in supply chain attack — hackers use credit card skimmer to plant malicious code which stole payment card data",
-              "description": "No confirmation on the number of victims yet.",
-              "url": "https://www.techradar.com/pro/security/digicert-website-hit-in-supply-chain-attack-hackers-use-credit-card-skimmer-to-plant-malicious-code-which-stole-payment-card-data",
-              "source": "TechRadar",
-              "published": "2026-12-24T15:20:00Z",
-              "image": "https://cdn.mos.cms.futurecdn.net/J3fmnuXg4EhfMfqppxXGod-1920-80.jpg"
-            },
-            {
               "title": "What Is DIA Crypto? Upbit Listing and Its 175% Pre-Launch Rally",
               "description": "The DIA Upbit listing followed a 175% pre-trading rally across KRW, BTC and USDT markets, while conflicting price feeds made the token’s move harder to track.\nThe post What Is DIA Crypto? Upbit Listing and Its 175% Pre-Launch Rally appeared first on Bitcoin F…",
               "url": "https://bitcoinfoundation.org/news/altcoins/what-is-dia-crypto-upbit-listing-and-its-175-pre-launch-rally/",
               "source": "Bitcoinfoundation.org",
               "published": "2026-12-23T09:38:05Z",
               "image": "https://bitcoinfoundation.org/wp-content/uploads/2026/12/what-is-dia-crypto-upbit-listing-and-its-175-pre-launch-rally.webp"
+            },
+            {
+              "title": "Show HN: Verified Compilation of SBPF to GPU (and CPU)",
+              "description": "I built this as a christmas gift to x:@toly, as a form of appreciation (despite me hating shitcoins and managing to block them out of my experience for the entirety of the blockchain boom and burst, someone launched one at one of my github projects earlier th…",
+              "url": "https://github.com/emberian/trjitt",
+              "source": "Github.com",
+              "published": "2026-12-20T15:25:36Z",
+              "image": "https://opengraph.githubassets.com/ffd96d996e0abb0f30836cb8889036bc3a7874c3d35dbf0adfd8dcc2eafbb1a8/emberian/trjitt"
             }
           ]
         }
