@@ -1,5 +1,5 @@
 {
-  "date": "December 27, 2026",
+  "date": "December 28, 2026",
   "categories": {
     "zkp-finance": {
       "title": "ZKP in Finance",
@@ -61,20 +61,52 @@
       "color": "#00a4ef",
       "articles": [
         {
-          "title": "USDT Market Cap Breaks Below $170B While USDe, USDS, and RLUSD Expand",
-          "description": "The USDT market cap has slipped below the $170 billion mark for the first time since late November, capping a month-long contraction that shaved $4.42 billion off Tether’s circulating supply. Yet live on-chain data shows dollar liquidity is not leaving the cr…",
-          "url": "https://www.dcforecasts.com/tether-news/usdt-market-cap-breaks-below-170b-usde-usds-rlusd/",
-          "source": "Dcforecasts.com",
-          "published": "2026-12-26T06:39:50Z",
-          "image": "https://www.dcforecasts.com/wp-content/uploads/2026/12/usdt-market-cap-breaks-below-170b-usde-usds-rlusd.webp"
+          "title": "Bitcoin’s government adoption came with a hefty price tag in 2026",
+          "description": "Sovereign Bitcoin holdings went from a symbol of mainstream adoption to a source of market anxiety as threats of government sales held traders hostage.",
+          "url": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026",
+          "source": "Cointelegraph",
+          "published": "2026-12-27T12:00:00Z",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9Z9RBKX779M9EB4DXS5R6Y6/christmas-winter-capitol-1280x853.webp"
         },
         {
-          "title": "UAE Investors Exit 49% Stake in USD1 Stablecoin Bank Before Senate Deadline",
-          "description": "Emirati investors backed by United Arab Emirates National Security Advisor Sheikh Tahnoon bin Zayed Al Nahyan have relinquished their 49% stake in the holding company behind the Trump family’s proposed USD1 stablecoin bank, according to a December 24 CNBC rep…",
-          "url": "https://www.dcforecasts.com/regulation/uae-investors-exit-usd1-stablecoin-bank-senate-deadline/",
+          "title": "SEC Rule 611 Ends June 21, 2027, Lifting a Constraint on Tokenized Securities",
+          "description": "The rule that crypto firms said stood in the way of on-chain stock trading now has an end date. Tokenized securities venues will no longer have to design around Rule 611 of Regulation NMS once the Securities and Exchange Commission’s rescission takes effect o…",
+          "url": "https://www.dcforecasts.com/regulation/tokenized-securities-sec-rule-611-ends-june-21-2027/",
           "source": "Dcforecasts.com",
-          "published": "2026-12-25T22:41:14Z",
-          "image": "https://www.dcforecasts.com/wp-content/uploads/2026/12/uae-investors-exit-usd1-stablecoin-bank-senate-deadline.webp"
+          "published": "2026-12-27T00:48:04Z",
+          "image": "https://www.dcforecasts.com/wp-content/uploads/2026/12/tokenized-securities-sec-rule-611-ends-june-21-2027.webp"
+        },
+        {
+          "title": "Hyperliquid Token Rallies as New Pre-IPO Futures Drive Volume Toward 2027 — Earth Daily Record",
+          "description": "Discover how Hyperliquid defied the broader crypto market downturn with new OpenAI perpetual futures, major ETF inflows, and an aggressive token buyback program.",
+          "url": "https://www.earthdailyrecord.com/business/hyperliquid-token-rallies-as-new-pre-ipo-futures-drive-volume-toward-3cd29d",
+          "source": "Earthdailyrecord.com",
+          "published": "2026-12-26T19:23:18Z",
+          "image": "https://assets.beincrypto.com/img/go3bHrSeXNa6g4WGQRosFy6fnpw=/smart/8fbc6cd4a7d84ce8a5b7d3b22e0c6d9f"
+        },
+        {
+          "title": "US crypto regulation: The year in review and what’s at stake in 2027",
+          "description": "US regulators advanced rules for stablecoins, crypto custody and trading in 2026, but a shift in congressional power leaves the future of broader reforms uncertain.",
+          "url": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027",
+          "source": "Cointelegraph",
+          "published": "2026-12-26T18:00:00Z",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFW54F3P41FZX37JCD783N5/trump-hearing-congress-1280x853.webp"
+        },
+        {
+          "title": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
+          "description": "Ripple won a federal bank charter, a Moody's rating and Robinhood's business. XRP holders got a 79% drawdown.",
+          "url": "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below",
+          "source": "Decrypt",
+          "published": "2026-12-26T17:01:03Z",
+          "image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/07/brad-garlinghouse-xrp-ripple-decrypt-style-2-scaled-gID_7.jpg"
+        },
+        {
+          "title": "Two-Thirds of U.S. Crypto ETFs Earn Under $300K as IBIT and GBTC Take Half",
+          "description": "Roughly two-thirds of active U.S. crypto ETFs generate less than $300,000 a year in estimated management fees, according to a December 2026 Bloomberg Intelligence study. Across roughly 170 active digital asset exchange-traded funds holding about $75 billion i…",
+          "url": "https://www.dcforecasts.com/bitcoin-news/us-crypto-etfs-under-300k-fees-ibit-gbtc-lead/",
+          "source": "Dcforecasts.com",
+          "published": "2026-12-26T16:43:38Z",
+          "image": "https://www.dcforecasts.com/wp-content/uploads/2026/12/us-crypto-etfs-under-300k-fees-ibit-gbtc-lead.webp"
         },
         {
           "title": "Outgoing Sen. Lummis Introduces HOLD Act Requiring Spot ETFs to Hold Forked Assets for 180 Days",
@@ -91,38 +123,6 @@
           "source": "Bitcoinfoundation.org",
           "published": "2026-12-25T17:50:17Z",
           "image": "https://bitcoinfoundation.org/wp-content/uploads/2026/12/blackrocks-ibit-adds-59m-as-bitcoin-etfs-face-record-november-outflows.webp"
-        },
-        {
-          "title": "Can Stellar Succeed as a Payments Network While XLM’s Price Stays Low?",
-          "description": "Can Stellar Succeed as a Payments Network While XLM’s Price Stays Low?\nThe U.S. Treasury released a final rule under the GENIUS Act on December 23, 2026, establishing the federal framework for stablecoins. A stablecoin is a cryptocurrency pegged to a stable a…",
-          "url": "https://biztoc.com/x/f4822e256ffcd4c1",
-          "source": "Biztoc.com",
-          "published": "2026-12-24T21:43:49Z",
-          "image": "https://cdn.biztoc.com/f4822e256ffcd4c1_s.webp"
-        },
-        {
-          "title": "Can XLM Pull Off Another 468% Rally and Break $0.64?",
-          "description": "More XLM changed hands on Binance in a single day of the 2024 rally than in the first 23 days of this December combined.",
-          "url": "https://www.newsbtc.com/news/stellar-xlm/xlm-price-stellar-064-rally/",
-          "source": "newsBTC",
-          "published": "2026-12-24T19:57:44Z",
-          "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/stellar-xlm-2c670234b8f1.jpg"
-        },
-        {
-          "title": "Treasury Establishes Principles for State Stablecoin Rules Under GENIUS Act",
-          "description": "The Department of the Treasury published a final rule that provides clarity for state-level regulatory regimes under the GENIUS Act and furthers that law’s goal of enabling stablecoin issuers to pursue a federal or state regulatory pathway, the department sai…",
-          "url": "https://www.pymnts.com/cryptocurrency/2026/treasury-establishes-principles-state-stablecoin-rules-under-genius-act/",
-          "source": "pymnts.com",
-          "published": "2026-12-24T19:17:58Z",
-          "image": "https://www.pymnts.com/wp-content/uploads/2026/12/Treasury-Department.jpeg"
-        },
-        {
-          "title": "Abu Dhabi 'spy sheikh' ditches $500M stake in Trump crypto firm as its coin craters and Democrats circle",
-          "description": "Democrats are preparing to use the full investigative power of Congress to hold President Donald Trump's crypto empire accountable.",
-          "url": "https://www.dailymail.com/news/article-16380233/Abu-Dhabi-spy-sheikh-Trump-Democrats-circle.html",
-          "source": "Dailymail.com",
-          "published": "2026-12-24T19:04:59Z",
-          "image": "https://i.dailymail.com/1s/2026/12/24/19/113271801-0-image-m-42_1798139020545.jpg"
         }
       ]
     },
@@ -199,36 +199,44 @@
           "icon": "💡",
           "articles": [
             {
+              "title": "Could Record IBIT ETF Short Interest of 79.4 Million Shares Fuel Bitcoin’s Next Squeeze?",
+              "description": "Short interest in the IBIT ETF, BlackRock’s iShares Bitcoin Trust, reached a record 79,445,403 shares at the Dec. 15, 2026 settlement, according to FINRA consolidated short interest data retrieved on Dec. 27. That is a 54.9% jump from 51,303,332 shares two we…",
+              "url": "https://www.dcforecasts.com/bitcoin-news/ibit-etf-short-interest-record-bitcoin-squeeze/",
+              "source": "Dcforecasts.com",
+              "published": "2026-12-27T12:47:47Z",
+              "image": "https://www.dcforecasts.com/wp-content/uploads/2026/12/ibit-etf-short-interest-record-bitcoin-squeeze.webp"
+            },
+            {
+              "title": "Crypto founder tells former Meta chief AI scientist Yann LeCun that his successor Alexandr Wang is 'winning'; LeCun replies: You are probably too stupid to understand, but...",
+              "description": "Former Meta chief AI scientist Yann LeCun has hit back at crypto founder Alex Masmej, who claimed on X that LeCun's successor Alexandr Wang is \"winning\". LeCun called him \"probably too stupid to understand\" and said his criticism of auto-regressive LLMs was c…",
+              "url": "https://timesofindia.indiatimes.com/technology/tech-news/crypto-founder-tells-former-meta-chief-ai-scientist-yann-lecun-that-his-successor-alexandr-wang-is-winning-lecun-replies-you-are-probably-too-stupid-to-understand-but-/articleshow/137078086.cms",
+              "source": "The Times of India",
+              "published": "2026-12-27T08:26:09Z",
+              "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-137078159/137078159.jpg"
+            },
+            {
+              "title": "Compute on Demand – P2P GPU Compute Marketplace and MCP Server on Base",
+              "description": "Decentralized peer-to-peer GPU compute marketplace on Base, with an MCP server for AI agents to buy and sell local LLM inference and image generation, paid in USDC. - Pinchloaf/compute-on-demand-ma...",
+              "url": "https://github.com/Pinchloaf/compute-on-demand-mainnet",
+              "source": "Github.com",
+              "published": "2026-12-27T02:19:58Z",
+              "image": "https://opengraph.githubassets.com/6fd2f95b81eedf0e639df2748f3b195afc687c417100a188d002b8422a57e599/Pinchloaf/compute-on-demand-mainnet"
+            },
+            {
+              "title": "Coinbase CEO Brian Armstrong Takes On Stock Exchanges With Trades That Stay Open Overnight",
+              "description": "Coinbase co-founder Brian Armstrong, who controls nearly half the company's votes, is pushing it beyond crypto and onto Wall Street's turf.",
+              "url": "https://observer.com/2026/12/coinbase-ceo-brian-armstrong-takes-on-stock-exchanges-with-trades-that-stay-open-overnight/",
+              "source": "Observer",
+              "published": "2026-12-26T19:54:34Z",
+              "image": "https://observer.com/wp-content/uploads/sites/2/2026/12/GettyImages-2293376411_597be8.jpg?quality=80"
+            },
+            {
               "title": "Bitcoin Volatility Hits 90%: Have the Sharpest Swings Already Cooled?",
               "description": "Bitcoin volatility on a 30-day basis closed December 25 at 90.18% annualized, the highest reading in nearly two years of Kraken daily closes. The figure covers every 30-day window since February 4, 2025, and it sits well above the 39.76% median for that span.…",
               "url": "https://www.dcforecasts.com/analysis/bitcoin-volatility-30-day-high-shorter-windows-cool/",
               "source": "Dcforecasts.com",
               "published": "2026-12-26T08:41:09Z",
               "image": "https://www.dcforecasts.com/wp-content/uploads/2026/12/bitcoin-volatility-30-day-high-shorter-windows-cool.webp"
-            },
-            {
-              "title": "Bitcoin Monthly Returns End 2026 Down 43%, Yet BTC Reclaims $1 Trillion",
-              "description": "Bitcoin monthly returns tell a blunt story as 2026 enters its final five days: seven of the twelve calendar months finished in the red, pulling spot BTC down 42.96% year to date from its December 31, 2025 close of $87,498 to $49,913 on December 26. Yet beneat…",
-              "url": "https://www.dcforecasts.com/analysis/bitcoin-monthly-returns-2026-reclaims-1-trillion-cap/",
-              "source": "Dcforecasts.com",
-              "published": "2026-12-26T00:41:05Z",
-              "image": "https://www.dcforecasts.com/wp-content/uploads/2026/12/bitcoin-monthly-returns-2026-reclaims-1-trillion-cap.webp"
-            },
-            {
-              "title": "Why Blockchain Users Switch Wallets and How Data Shows What Brings Them Back",
-              "description": "An exchange can send money back to a wallet while its owner still has the app closed.",
-              "url": "https://www.smartdatacollective.com/crypto-users-leave-app-brings-them-back/",
-              "source": "Smartdatacollective.com",
-              "published": "2026-12-25T18:48:32Z",
-              "image": "https://www.smartdatacollective.com/wp-content/uploads/2026/12/crypto-wallet-retention-hero.webp"
-            },
-            {
-              "title": "’Twas the Night Before Christmas at PYMNTS",
-              "description": "(2026) ’Twas the night before Christmas, and all through the bank, Not a FinTech was stirring, its last funding round sank. The digital wallets were loaded with care, In hopes that St. Nicholas soon would be there. The bankers were nestled all snug in their b…",
-              "url": "https://www.pymnts.com/opinion/2026/twas-the-night-before-christmas-pymnts/",
-              "source": "pymnts.com",
-              "published": "2026-12-25T09:00:05Z",
-              "image": "https://www.pymnts.com/wp-content/uploads/2026/12/PYMNTS-Christmas-poem.jpg"
             }
           ]
         },
@@ -237,28 +245,28 @@
           "icon": "☁️",
           "articles": [
             {
+              "title": "Analyst Highlights Irony in Choosing Centralized Banking Systems Over Crypto",
+              "description": "Analyst Rajat Soni says investors selling BTC for bank deposits are missing the irony, as cyberattacks on banks rise and Bitcoin's network stays secure.",
+              "url": "https://zycrypto.com/bitcoin-vs-banks-rajat-soni-security-cyberattacks/",
+              "source": "ZyCrypto",
+              "published": "2026-12-27T09:25:43Z",
+              "image": "https://zycrypto.com/wp-content/uploads/2026/12/analyst-highlights-irony-in-choosing-centralized-b-czs0qz.webp"
+            },
+            {
+              "title": "BNB Chain unveils four-phase roadmap to make BSC quantum-resistant",
+              "description": "BNB Chain has published a four-phase post-quantum security roadmap, starting with smart account support through BEP-736 and tests expected around January 2027.",
+              "url": "https://zycrypto.com/bnb-chain-quantum-resistant-roadmap-four-phases/",
+              "source": "ZyCrypto",
+              "published": "2026-12-26T20:13:14Z",
+              "image": "https://zycrypto.com/wp-content/uploads/2026/12/bnb-chain-unveils-four-phase-roadmap-to-make-bsc-q-rooeix.webp"
+            },
+            {
               "title": "Show HN: Xrpc.sh – Zero-KYC multi-chain RPC with MCP (21 tools), L402, and x402",
               "description": "Zero-KYC bare-metal blockchain RPC across 15 networks with native MCP server (21 tools), Smart Gas Oracle, Multi-Chain Anti-MEV execution, Multi-Tx Bundle Simulator, Anti-Honeypot Token Scanner, Anti-Drainer Pre-Sign Checks, ERC-20 Webhooks, Lightning L402, B…",
               "url": "https://xrpc.sh/",
               "source": "Xrpc.sh",
               "published": "2026-12-25T23:06:17Z",
               "image": "https://xrpc.sh/assets/og-image.png"
-            },
-            {
-              "title": "Crypto Santa rally more myth than trend, analyst says as BTC hits $50K",
-              "description": "Analyst DarkFost calls the crypto Santa rally a myth as Bitcoin tests $50,000, citing a 57% historical chance of a bearish Christmas week.",
-              "url": "https://zycrypto.com/bitcoin-santa-rally-myth-analyst-btc-50k/",
-              "source": "ZyCrypto",
-              "published": "2026-12-25T21:38:55Z",
-              "image": "https://zycrypto.com/wp-content/uploads/2026/12/crypto-santa-rally-more-myth-than-trend-analyst-sa-lbwwv5.webp"
-            },
-            {
-              "title": "Six Days Left: Can Bitcoin Still Hit Bernstein’s $125,000 Target?",
-              "description": "Bitcoin needs a gain of roughly 178% to reach Bernstein's $125,000 target by the end of 2026, as ETF outflows and a $10 billion options expiry weigh.",
-              "url": "https://zycrypto.com/bitcoin-far-from-bernstein-125000-target/",
-              "source": "ZyCrypto",
-              "published": "2026-12-25T19:53:34Z",
-              "image": "https://zycrypto.com/wp-content/uploads/2026/12/bitcoin-still-far-from-bernstein-s-125-000-target-4xh0ma.webp"
             },
             {
               "title": "AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan",
@@ -275,14 +283,6 @@
               "source": "Bitcoinfoundation.org",
               "published": "2026-12-23T09:38:05Z",
               "image": "https://bitcoinfoundation.org/wp-content/uploads/2026/12/what-is-dia-crypto-upbit-listing-and-its-175-pre-launch-rally.webp"
-            },
-            {
-              "title": "Show HN: Verified Compilation of SBPF to GPU (and CPU)",
-              "description": "I built this as a christmas gift to x:@toly, as a form of appreciation (despite me hating shitcoins and managing to block them out of my experience for the entirety of the blockchain boom and burst, someone launched one at one of my github projects earlier th…",
-              "url": "https://github.com/emberian/trjitt",
-              "source": "Github.com",
-              "published": "2026-12-20T15:25:36Z",
-              "image": "https://opengraph.githubassets.com/ffd96d996e0abb0f30836cb8889036bc3a7874c3d35dbf0adfd8dcc2eafbb1a8/emberian/trjitt"
             }
           ]
         }
