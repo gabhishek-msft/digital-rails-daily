@@ -1,5 +1,5 @@
 {
-  "date": "December 28, 2026",
+  "date": "December 29, 2026",
   "categories": {
     "zkp-finance": {
       "title": "ZKP in Finance",
@@ -7,20 +7,20 @@
       "color": "#ffb900",
       "articles": [
         {
+          "title": "Why Bitcoin Miners Are at the Heart of Starknet’s 49% Price Rally",
+          "description": "Bitcoin miners could soon earn another cryptocurrency without buying new equipment or increasing their electricity consumption. The token they stand to earn has already rallied nearly 50% in a week.\nStarknet (STRK), a blockchain originally built to make Ether…",
+          "url": "https://biztoc.com/x/1289a238e629fcfd",
+          "source": "Biztoc.com",
+          "published": "2026-12-28T09:05:11Z",
+          "image": "https://cdn.biztoc.com/1289a238e629fcfd_s.webp"
+        },
+        {
           "title": "Jumps 18% on Christmas, Beating Every Other Top 100 Coin",
           "description": "Christmas came with a gift for Starknet (STRK) holders. The token jumped almost 18% in a day, more than any other top 100 cryptocurrency.\nBitcoin (BTC) miners could be next in line for a present. Holders are voting on a plan that would pay them in STRK to hel…",
           "url": "https://biztoc.com/x/9b5cf4413a343f6e",
           "source": "Biztoc.com",
           "published": "2026-12-25T11:54:44Z",
           "image": "https://cdn.biztoc.com/9b5cf4413a343f6e_s.webp"
-        },
-        {
-          "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-          "description": "Anthropic’s Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-          "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
-          "source": "Danclark.org",
-          "published": "2026-12-21T00:41:17Z",
-          "image": null
         }
       ]
     },
@@ -44,14 +44,6 @@
           "source": "Bitcoinfoundation.org",
           "published": "2026-12-22T20:23:55Z",
           "image": "https://bitcoinfoundation.org/wp-content/uploads/2026/12/image-1797970699.webp"
-        },
-        {
-          "title": "Top 10 Best-Performing Crypto Assets of 2026",
-          "description": "Bitcoin lost nearly half its value and the median coin in our snapshot fell 65%, but a handful of tokens tied to buybacks, AI, and privacy still posted big gains.",
-          "url": "https://decrypt.co/385515/top-10-best-performing-crypto-assets-2026",
-          "source": "Decrypt",
-          "published": "2026-12-21T19:01:03Z",
-          "image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2026/02/bull-bear-decrypt-style-gID_7.jpg"
         }
       ]
     },
@@ -60,6 +52,38 @@
       "icon": "🏦",
       "color": "#00a4ef",
       "articles": [
+        {
+          "title": "The Year in Stablecoins 2026: Wall Street Moves In as Supply Shrinks",
+          "description": "Regulators finished most of the GENIUS Act rulebook and big banks lined up to issue coins, but stablecoin supply shrank over the year.",
+          "url": "https://decrypt.co/385639/the-year-in-stablecoins-2026-wall-street-moves-in-as-supply-shrinks",
+          "source": "Decrypt",
+          "published": "2026-12-28T12:01:03Z",
+          "image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/06/stablecoins-decrypt-style-01-scaled-gID_7.jpg"
+        },
+        {
+          "title": "Year in Review: AI, Drones and Circular Tech Fuel Supply Chain Funding Boom",
+          "description": "In 2026, AI, drones and circular technologies fueled major investments in supply chain innovation, risk reduction and profitability.",
+          "url": "https://wwd.com/sourcing-journal/industry-news/ai-drones-and-circular-tech-fuel-supply-chain-funding-boom-1239500052/",
+          "source": "WWD",
+          "published": "2026-12-28T12:00:00Z",
+          "image": "https://wwd.com/wp-content/uploads/2026/11/ziplinewalmart.png"
+        },
+        {
+          "title": "Nomura agrees to sell crypto subsidiary Laser Digital to Marex",
+          "description": "Nomura has agreed to sell its crypto subsidiary, Laser Digital, to UK-based broker Marex in a deal expected to close in the first half of 2027.",
+          "url": "https://cointelegraph.com/news/nomura-sell-crypto-subsidiary-laser-digital-2027",
+          "source": "Cointelegraph",
+          "published": "2026-12-28T11:39:47Z",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAY3H29SXQV3PW4KZ1QZ4EGP/japan-stablecoin-sakura-spring-business-1280x853.webp"
+        },
+        {
+          "title": "Marex Strikes Deal for Nomura's Crypto Business Laser Digital - Nomura Holdings (NYSE:NMR), Marex Group…",
+          "description": "Marex Group agrees to acquire Laser Digital from Nomura, expanding its institutional crypto and digital asset prime services.",
+          "url": "https://biztoc.com/x/f73b25f2405b78f8",
+          "source": "Biztoc.com",
+          "published": "2026-12-28T10:53:00Z",
+          "image": "https://cdn.biztoc.com/f73b25f2405b78f8_s.webp"
+        },
         {
           "title": "Bitcoin’s government adoption came with a hefty price tag in 2026",
           "description": "Sovereign Bitcoin holdings went from a symbol of mainstream adoption to a source of market anxiety as threats of government sales held traders hostage.",
@@ -85,44 +109,12 @@
           "image": "https://assets.beincrypto.com/img/go3bHrSeXNa6g4WGQRosFy6fnpw=/smart/8fbc6cd4a7d84ce8a5b7d3b22e0c6d9f"
         },
         {
-          "title": "US crypto regulation: The year in review and what’s at stake in 2027",
-          "description": "US regulators advanced rules for stablecoins, crypto custody and trading in 2026, but a shift in congressional power leaves the future of broader reforms uncertain.",
-          "url": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027",
-          "source": "Cointelegraph",
-          "published": "2026-12-26T18:00:00Z",
-          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFW54F3P41FZX37JCD783N5/trump-hearing-congress-1280x853.webp"
-        },
-        {
           "title": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
           "description": "Ripple won a federal bank charter, a Moody's rating and Robinhood's business. XRP holders got a 79% drawdown.",
           "url": "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below",
           "source": "Decrypt",
           "published": "2026-12-26T17:01:03Z",
           "image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/07/brad-garlinghouse-xrp-ripple-decrypt-style-2-scaled-gID_7.jpg"
-        },
-        {
-          "title": "Two-Thirds of U.S. Crypto ETFs Earn Under $300K as IBIT and GBTC Take Half",
-          "description": "Roughly two-thirds of active U.S. crypto ETFs generate less than $300,000 a year in estimated management fees, according to a December 2026 Bloomberg Intelligence study. Across roughly 170 active digital asset exchange-traded funds holding about $75 billion i…",
-          "url": "https://www.dcforecasts.com/bitcoin-news/us-crypto-etfs-under-300k-fees-ibit-gbtc-lead/",
-          "source": "Dcforecasts.com",
-          "published": "2026-12-26T16:43:38Z",
-          "image": "https://www.dcforecasts.com/wp-content/uploads/2026/12/us-crypto-etfs-under-300k-fees-ibit-gbtc-lead.webp"
-        },
-        {
-          "title": "Outgoing Sen. Lummis Introduces HOLD Act Requiring Spot ETFs to Hold Forked Assets for 180 Days",
-          "description": "Outgoing Sen. Cynthia Lummis (R-Wyo.) introduced the Hard Fork Oversight and Limited Disposition Act, or HOLD Act, on Wednesday, a bill that would require single-asset spot crypto exchange-traded products to hold forked assets for shareholders, according to a…",
-          "url": "https://activistpost.com/outgoing-sen-lummis-introduces-hold-act-requiring-spot-etfs-to-hold-forked-assets-for-180-days/",
-          "source": "Activistpost.com",
-          "published": "2026-12-25T19:56:00Z",
-          "image": "https://activistpost.com/wp-content/uploads/2026/12/hi-dr-reichentals-digital-future-quantum-computing-1024x687.jpg"
-        },
-        {
-          "title": "BlackRock’s IBIT Adds $59M as Bitcoin ETFs Face Record November Outflows",
-          "description": "Why is bitcoin going up? Bitcoin gained 4.3% even as US spot ETFs recorded a record $6.5B in November outflows, pointing to a fragile demand rebound.\nThe post BlackRock’s IBIT Adds $59M as Bitcoin ETFs Face Record November Outflows appeared first on Bitcoin F…",
-          "url": "https://bitcoinfoundation.org/news/bitcoin/blackrocks-ibit-adds-59m-as-bitcoin-etfs-face-record-november-outflows/",
-          "source": "Bitcoinfoundation.org",
-          "published": "2026-12-25T17:50:17Z",
-          "image": "https://bitcoinfoundation.org/wp-content/uploads/2026/12/blackrocks-ibit-adds-59m-as-bitcoin-etfs-face-record-november-outflows.webp"
         }
       ]
     },
@@ -131,6 +123,14 @@
       "icon": "🏥",
       "color": "#00cc88",
       "articles": [
+        {
+          "title": "Coinbase Christmas Day heist: A $86 million âsmall amountâ exposes the illusion of crypto security",
+          "description": "The Christmas Day theft from Coinbase, one of the largest cryptocurrency exchanges in the United States, was not merely a technical glitch. It was a direct strike against the fantasy that digital money, built on promises of decentralization and trust, has som…",
+          "url": "https://www.naturalnews.com/2026-12-28-coinbase-christmas-day-heist-a-86-million-small-amount-exposes-the-illusion-of-crypto-security.html",
+          "source": "Naturalnews.com",
+          "published": "2026-12-28T06:00:00Z",
+          "image": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/12/bitcoin-price-decline-cryptocurrency-market-selloff-ai-encryption-fears-7718-a259c9e8-original.jpg"
+        },
         {
           "title": "Blockchain, Digital Payments, and the Search for Greater Transparency",
           "description": "Blockchain, Digital Payments, and the Search for Greater Transparency. Today, digital payments are common practice in Turkey. One can pay for food, cover home",
@@ -172,14 +172,6 @@
           "image": "https://www.rte.ie/images/00257a1a-1600.jpg"
         },
         {
-          "title": "House Leaders Put Crypto Firms Inside the Quantum Warning",
-          "description": "Bipartisan House leaders urged urgent post-quantum cryptography adoption December 22, warning the quantum threat reaches crypto and blockchain firms too.\nThe post House Leaders Put Crypto Firms Inside the Quantum Warning appeared first on Techreport.",
-          "url": "https://techreport.com/news/business/house-leaders-put-crypto-firms-inside-the-quantum-warning/",
-          "source": "Techreport.com",
-          "published": "2026-12-23T02:16:11Z",
-          "image": "https://techreport.com/wp-content/uploads/2026/12/cover-3597768-1797992162580.jpg"
-        },
-        {
           "title": "Cosmos Health Outlines Direct Registration Services Through Its Transfer Agent, Giving All Shareholders the Option to Hold Their Shares Directly in Their Own Names",
           "description": "Cosmos Health Outlines Direct Registration Services Through Its Transfer Agent, Giving All Shareholders the Option to Hold Their Shares Directly in Their Own Namesyahoo.com",
           "url": "https://finance.yahoo.com/markets/stocks/articles/cosmos-health-outlines-direct-registration-143000829.html",
@@ -199,44 +191,44 @@
           "icon": "💡",
           "articles": [
             {
+              "title": "Shiba Inu Burns Add Up to Just $43 in Year-End Slowdown",
+              "description": "Shiba Inu burns totaled just $43 in a year-end report, underscoring how limited community removals do little to reduce SHIB’s vast circulating supply.\nThe post Shiba Inu Burns Add Up to Just $43 in Year-End Slowdown appeared first on Bitcoin Foundation.",
+              "url": "https://bitcoinfoundation.org/news/altcoins/shiba-inu-burns-add-up-to-just-43-in-year-end-slowdown/",
+              "source": "Bitcoinfoundation.org",
+              "published": "2026-12-28T13:06:45Z",
+              "image": "https://bitcoinfoundation.org/wp-content/uploads/2026/12/shiba-inu-burns-add-up-to-just-43-in-year-end-slowdown.webp"
+            },
+            {
+              "title": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
+              "description": "Crypto hackers didn’t take Christmas off, with Coinbase among the firms hit over the holiday. Meanwhile, Bitcoin briefly reclaimed $50,000 and Ethereum developers advanced plans to tackle quantum threats.",
+              "url": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest",
+              "source": "Cointelegraph",
+              "published": "2026-12-28T01:41:23Z",
+              "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAX2K7SXP3VWRKSEQSS3E19W/hodlers-digest-cover-2025-style-1280x720.webp"
+            },
+            {
+              "title": "CME Bitcoin Futures: Leveraged Funds Shed 11,349 BTC of Longs, Most Since 2023",
+              "description": "CME Bitcoin futures just recorded their steepest exit of leveraged long positions in nearly four years. Between the Dec. 16 and Dec. 21, 2026 snapshots in the CFTC’s Commitments of Traders report, leveraged funds cut their long positions in CME Bitcoin and Mi…",
+              "url": "https://www.dcforecasts.com/analysis/cme-bitcoin-futures-leveraged-funds-longs-cut-december-2026/",
+              "source": "Dcforecasts.com",
+              "published": "2026-12-27T23:48:44Z",
+              "image": "https://www.dcforecasts.com/wp-content/uploads/2026/12/cme-bitcoin-futures-leveraged-funds-longs-cut-december-2026.webp"
+            },
+            {
+              "title": "Someone Stuffed Native macOS 27.3 Onto an 8.8-Inch OPPO Pad Mini, Complete With AirDrop and 144Hz OLED",
+              "description": "Developer GuangYiDing built an open-source UEFI toolchain that boots bare-metal macOS on a Snapdragon 8 Gen 5 Android tablet, unlocking trackpad gestures, stylus input, and offline dual-booting.",
+              "url": "https://lockergnome.com/native-macos-27-3-oppo-pad-mini-airdrop-oled/",
+              "source": "Lockergnome.com",
+              "published": "2026-12-27T18:14:58Z",
+              "image": "https://lockergnome.com/_astro/native-macos-27-3-oppo-pad-mini-airdrop-oled.Dky1p6mQ_oAOxf.jpg"
+            },
+            {
               "title": "Could Record IBIT ETF Short Interest of 79.4 Million Shares Fuel Bitcoin’s Next Squeeze?",
               "description": "Short interest in the IBIT ETF, BlackRock’s iShares Bitcoin Trust, reached a record 79,445,403 shares at the Dec. 15, 2026 settlement, according to FINRA consolidated short interest data retrieved on Dec. 27. That is a 54.9% jump from 51,303,332 shares two we…",
               "url": "https://www.dcforecasts.com/bitcoin-news/ibit-etf-short-interest-record-bitcoin-squeeze/",
               "source": "Dcforecasts.com",
               "published": "2026-12-27T12:47:47Z",
               "image": "https://www.dcforecasts.com/wp-content/uploads/2026/12/ibit-etf-short-interest-record-bitcoin-squeeze.webp"
-            },
-            {
-              "title": "Crypto founder tells former Meta chief AI scientist Yann LeCun that his successor Alexandr Wang is 'winning'; LeCun replies: You are probably too stupid to understand, but...",
-              "description": "Former Meta chief AI scientist Yann LeCun has hit back at crypto founder Alex Masmej, who claimed on X that LeCun's successor Alexandr Wang is \"winning\". LeCun called him \"probably too stupid to understand\" and said his criticism of auto-regressive LLMs was c…",
-              "url": "https://timesofindia.indiatimes.com/technology/tech-news/crypto-founder-tells-former-meta-chief-ai-scientist-yann-lecun-that-his-successor-alexandr-wang-is-winning-lecun-replies-you-are-probably-too-stupid-to-understand-but-/articleshow/137078086.cms",
-              "source": "The Times of India",
-              "published": "2026-12-27T08:26:09Z",
-              "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-137078159/137078159.jpg"
-            },
-            {
-              "title": "Compute on Demand – P2P GPU Compute Marketplace and MCP Server on Base",
-              "description": "Decentralized peer-to-peer GPU compute marketplace on Base, with an MCP server for AI agents to buy and sell local LLM inference and image generation, paid in USDC. - Pinchloaf/compute-on-demand-ma...",
-              "url": "https://github.com/Pinchloaf/compute-on-demand-mainnet",
-              "source": "Github.com",
-              "published": "2026-12-27T02:19:58Z",
-              "image": "https://opengraph.githubassets.com/6fd2f95b81eedf0e639df2748f3b195afc687c417100a188d002b8422a57e599/Pinchloaf/compute-on-demand-mainnet"
-            },
-            {
-              "title": "Coinbase CEO Brian Armstrong Takes On Stock Exchanges With Trades That Stay Open Overnight",
-              "description": "Coinbase co-founder Brian Armstrong, who controls nearly half the company's votes, is pushing it beyond crypto and onto Wall Street's turf.",
-              "url": "https://observer.com/2026/12/coinbase-ceo-brian-armstrong-takes-on-stock-exchanges-with-trades-that-stay-open-overnight/",
-              "source": "Observer",
-              "published": "2026-12-26T19:54:34Z",
-              "image": "https://observer.com/wp-content/uploads/sites/2/2026/12/GettyImages-2293376411_597be8.jpg?quality=80"
-            },
-            {
-              "title": "Bitcoin Volatility Hits 90%: Have the Sharpest Swings Already Cooled?",
-              "description": "Bitcoin volatility on a 30-day basis closed December 25 at 90.18% annualized, the highest reading in nearly two years of Kraken daily closes. The figure covers every 30-day window since February 4, 2025, and it sits well above the 39.76% median for that span.…",
-              "url": "https://www.dcforecasts.com/analysis/bitcoin-volatility-30-day-high-shorter-windows-cool/",
-              "source": "Dcforecasts.com",
-              "published": "2026-12-26T08:41:09Z",
-              "image": "https://www.dcforecasts.com/wp-content/uploads/2026/12/bitcoin-volatility-30-day-high-shorter-windows-cool.webp"
             }
           ]
         },
@@ -245,20 +237,28 @@
           "icon": "☁️",
           "articles": [
             {
-              "title": "Analyst Highlights Irony in Choosing Centralized Banking Systems Over Crypto",
-              "description": "Analyst Rajat Soni says investors selling BTC for bank deposits are missing the irony, as cyberattacks on banks rise and Bitcoin's network stays secure.",
-              "url": "https://zycrypto.com/bitcoin-vs-banks-rajat-soni-security-cyberattacks/",
-              "source": "ZyCrypto",
-              "published": "2026-12-27T09:25:43Z",
-              "image": "https://zycrypto.com/wp-content/uploads/2026/12/analyst-highlights-irony-in-choosing-centralized-b-czs0qz.webp"
+              "title": "Coinbase confirms attackers hacked its systems on Christmas Day",
+              "description": "Around $86 million was stolen, mostly in USDC, which Coinbase describes as a \"small amount\".",
+              "url": "https://www.techradar.com/pro/security/coinbase-confirms-attackers-hacked-its-systems-on-christmas-day",
+              "source": "TechRadar",
+              "published": "2026-12-28T12:05:00Z",
+              "image": "https://cdn.mos.cms.futurecdn.net/qnyUhKjj6RUzJyAhPUoAbn-966-80.jpg"
             },
             {
-              "title": "BNB Chain unveils four-phase roadmap to make BSC quantum-resistant",
-              "description": "BNB Chain has published a four-phase post-quantum security roadmap, starting with smart account support through BEP-736 and tests expected around January 2027.",
-              "url": "https://zycrypto.com/bnb-chain-quantum-resistant-roadmap-four-phases/",
+              "title": "Could AI threaten the encryption protecting your bank account, online payments and private messages? Why Google is restricting Gemini and what it means for your digital security",
+              "description": "Google DeepMind is introducing safeguards in Gemini models to prevent them from helping weaken widely used cryptography. The policy responds to concerns that AI could speed up cryptanalysis, while clarifying that no encryption has been broken. Cybersecurity t…",
+              "url": "https://timesofindia.indiatimes.com/technology/aiq/could-ai-threaten-the-encryption-protecting-your-bank-account-online-payments-and-private-messages-why-google-is-restricting-gemini-and-what-it-means-for-your-digital-security/articleshow/137102078.cms",
+              "source": "The Times of India",
+              "published": "2026-12-28T07:57:41Z",
+              "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-137102394/137102394.jpg"
+            },
+            {
+              "title": "Bitcoin Poised for 2023-Style Mega Rally in January as Prominent Crypto Researcher Spots Eerie Pattern",
+              "description": "Chris Burniske says the crypto market resembles late 2022, raising hopes of a Bitcoin rally in January like the near-50% gain BTC posted in 2023.",
+              "url": "https://zycrypto.com/bitcoin-january-rally-chris-burniske-2023-pattern/",
               "source": "ZyCrypto",
-              "published": "2026-12-26T20:13:14Z",
-              "image": "https://zycrypto.com/wp-content/uploads/2026/12/bnb-chain-unveils-four-phase-roadmap-to-make-bsc-q-rooeix.webp"
+              "published": "2026-12-28T04:22:35Z",
+              "image": "https://zycrypto.com/wp-content/uploads/2026/12/bitcoin-poised-for-2023-style-mega-rally-in-januar-dpiimw.webp"
             },
             {
               "title": "Show HN: Xrpc.sh – Zero-KYC multi-chain RPC with MCP (21 tools), L402, and x402",
