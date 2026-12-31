@@ -1,11 +1,19 @@
 {
-  "date": "December 30, 2026",
+  "date": "December 31, 2026",
   "categories": {
     "zkp-finance": {
       "title": "ZKP in Finance",
       "icon": "🛡️",
       "color": "#ffb900",
       "articles": [
+        {
+          "title": "Starknet Voters Back Shared Proof of Work Offering Miners Extra STRK",
+          "description": "Starknet's community backed a proposed independent blockchain secured through merged mining with Bitcoin, with 94.08% of participating voting power in favor.",
+          "url": "https://www.dcforecasts.com/bitcoin-news/starknet-shared-proof-of-work-bitcoin-miners-vote/",
+          "source": "Dcforecasts.com",
+          "published": "2026-12-29T17:44:41Z",
+          "image": "https://www.dcforecasts.com/wp-content/uploads/2026/12/starknet-shared-proof-of-work-bitcoin-miners-vote.webp"
+        },
         {
           "title": "Why Bitcoin Miners Are at the Heart of Starknet’s 49% Price Rally",
           "description": "Bitcoin miners could soon earn another cryptocurrency without buying new equipment or increasing their electricity consumption. The token they stand to earn has already rallied nearly 50% in a week.\nStarknet (STRK), a blockchain originally built to make Ether…",
@@ -30,12 +38,12 @@
       "color": "#e6a200",
       "articles": [
         {
-          "title": "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats",
-          "description": "Ethereum's developers spent 2026 planning to rebuild almost the entire protocol, as quantum computing and AI jumped up the threat list.",
-          "url": "https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats",
-          "source": "Decrypt",
-          "published": "2026-12-23T21:01:03Z",
-          "image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/05/Ethereum-decrypt-style-04-gID_7.jpg"
+          "title": "Zcash co-founder aims to make privacy proofs quantum-resistant within weeks",
+          "description": "Zcash co-founder Sean Bowe aims to replace the cryptographic proofs that secure private transactions with quantum-resistant alternatives within weeks.",
+          "url": "https://cointelegraph.com/news/zcash-co-founder-quantum-proof-private-transactions-weeks",
+          "source": "Cointelegraph",
+          "published": "2026-12-30T13:48:57Z",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6ZCTV693BR2130FJ37YTBT0/hi-bounties-and-do-they-work-zcash-2-1280x853.webp"
         }
       ]
     },
@@ -45,68 +53,68 @@
       "color": "#00a4ef",
       "articles": [
         {
-          "title": "The Year in Crypto Policy 2026: Clarity Act Stalls as Washington Braces for Change",
-          "description": "Stablecoin rules took shape and regulators stepped in, but crypto's market structure bill stalled in the Senate before the midterms.",
-          "url": "https://decrypt.co/384816/the-year-in-crypto-policy-2026-clarity-act-stalls-as-washington-braces-for-change",
+          "title": "The Year in Crypto ETFs 2026: Wall Street Built More Doors as Investors Headed for the Exits",
+          "description": "Morgan Stanley, BlackRock and Bitwise all launched new crypto funds this year. Meanwhile, spot Bitcoin ETFs are all but certain to post their first year of net outflows.",
+          "url": "https://decrypt.co/385785/year-crypto-etfs-2026-wall-street-built-more-doors-investors-head-exits",
           "source": "Decrypt",
-          "published": "2026-12-29T12:01:46Z",
-          "image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/08/us-capitol-decrypt-style-02-gID_7.jpg"
+          "published": "2026-12-30T11:01:03Z",
+          "image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/09/bitcoin-etf-decrypt-style-01-gID_7.jpg"
         },
         {
-          "title": "Crypto in India: 692,000 Tax Declarants, and No New Rulebook Planned",
-          "description": "Crypto in India is appearing on many more tax returns, while the government holds off on writing comprehensive rules for exchanges. On December 29, 2026, the Finance Ministry told Parliament that 692,000 taxpayers disclosed virtual digital asset transactions …",
-          "url": "https://www.dcforecasts.com/regulation/crypto-in-india-692000-taxpayers-existing-rules/",
-          "source": "Dcforecasts.com",
-          "published": "2026-12-29T11:49:25Z",
-          "image": "https://www.dcforecasts.com/wp-content/uploads/2026/12/crypto-in-india-692000-taxpayers-existing-rules.webp"
+          "title": "Three ways crypto could deepen its ties with Wall Street in 2027",
+          "description": "Tokenized financial assets, institutional Bitcoin investments and prediction markets emerging as new financial data tools are some of the crypto trends that may shape the sector’s adoption in 2027.",
+          "url": "https://cointelegraph.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027",
+          "source": "Cointelegraph",
+          "published": "2026-12-30T11:00:00Z",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA4H0XP6WNKC7QCQ47ZA6YT3/hi-3-trends-that-will-make-crypto-mainstream-1280x853.webp"
         },
         {
-          "title": "Govt has no plans for comprehensive crypto regulatory framework, says Finance Ministry",
-          "description": "India's government does not plan comprehensive crypto regulation, though providers remain subject to anti-money-laundering obligations. FIU-IND guidelines require registration, customer checks, monitoring, sanctions screening, records, governance, audits and …",
-          "url": "https://m.economictimes.com/news/economy/finance/india-has-no-plans-for-comprehensive-crypto-regulation-finance-ministry-says-30-tax-and-1-tds-remain/articleshow/137135745.cms",
-          "source": "Economictimes.com",
-          "published": "2026-12-29T10:03:40Z",
-          "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-274266,resizemode-75,msid-137135745/news/economy/finance/india-has-no-plans-for-comprehensive-crypto-regulation-finance-ministry-says-30-tax-and-1-tds-remain.jpg"
-        },
-        {
-          "title": "Gold suffers worst year since 2013, Bitcoin heads for second consecutive annual loss",
-          "description": "Gold has fallen approximately 17% this year to below $3,600 per troy ounce, marking its worst performance since 2013. Bitcoin has lost more than 43% of its value in 2026, heading for its second consecutive annual loss. The Federal Reserve’s interest rate hike…",
-          "url": "https://www.naturalnews.com/2026-12-29-gold-worst-year-bitcoin-second-consecutive-annual-loss.html",
+          "title": "North Korea Stole $6.96 Billion in Crypto During 2026, South Korean Intelligence Agency Says",
+          "description": "South Korea’s National Intelligence Service (NIS) announced on Tuesday, Dec. 29, that North Korea stole 9.3 trillion won ($6.96 billion) in cryptocurrency from overseas firms in 2026 – the most on record, according to the agency’s annual assessment of cyber t…",
+          "url": "https://www.naturalnews.com/2026-12-30-north-korea-stole-crypto-2026-sokor-intelligence.html",
           "source": "Naturalnews.com",
-          "published": "2026-12-29T06:00:00Z",
-          "image": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/12/Stock-Bankrupt-Market-Bad-Crash-Failure-Loss.jpg"
+          "published": "2026-12-30T06:00:00Z",
+          "image": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/12/cryptocurrency-theft-north-korea-hacking-binance-heist-8377-54e9ad9a-original.jpg"
         },
         {
-          "title": "South Korea Plans Licensed Crypto Market Makers to Help Smaller Exchanges",
-          "description": "South Korea plans to let licensed crypto market makers post continuous buy and sell quotes, giving exchanges a formal way to deepen trading in Bitcoin and other digital assets. The Korea Fair Trade Commission announced the proposal on December 29 as part of a…",
-          "url": "https://www.dcforecasts.com/regulation/south-korea-crypto-market-makers-bitcoin-liquidity/",
+          "title": "Nigeria’s capital market records historic growth in 2026",
+          "description": "Nigeria’s capital market growth in 2026 pushed market capitalisation above N220tn, driven by T+1 settlement, regulatory reforms and the Dangote refinery li\n\nRead More: https://punchng.com/nigerias-capital-market-records-historic-growth-in-2026/",
+          "url": "https://punchng.com/nigerias-capital-market-records-historic-growth-in-2026/",
+          "source": "The Punch",
+          "published": "2026-12-30T01:03:10Z",
+          "image": "https://cdn.punchng.com/wp-content/uploads/2025/12/02021241/Nigerias-Stock-Market.jpg"
+        },
+        {
+          "title": "Stablecoins’ 2027 Growth Market Is the Cost of Trust",
+          "description": "The stablecoin industry is entering 2027 with an unusual problem. The cheaper it becomes to move digital money on the blockchain, the more valuable it becomes to protect it. That is just one thread connecting some of the final cryptocurrency headlines of 2026…",
+          "url": "https://www.pymnts.com/cryptocurrency/2026/stablecoins-2027-growth-market-is-the-cost-of-trust/",
+          "source": "pymnts.com",
+          "published": "2026-12-30T00:00:25Z",
+          "image": "https://www.pymnts.com/wp-content/uploads/2026/12/SB5-digital-asset-vault-1.jpeg"
+        },
+        {
+          "title": "Diamond Bankruptcy: Fees, Settlements and the Consignment Saga",
+          "description": "The Diamond Comic Distributors Chapter 7 bankruptcy liquidation continues to generate paperwork, professional fees, and the occasional recovered dollar. Over the past couple of weeks, the court filings have piled up again: new fee applications topping half a …",
+          "url": "https://bleedingcool.com/comics/diamond-bankruptcy-fees-settlements-and-the-consignment-saga/",
+          "source": "Bleeding Cool News",
+          "published": "2026-12-29T22:58:09Z",
+          "image": "https://bleedingcool.com/wp-content/uploads/2025/01/diamond-comics-distributors-bankruptcy-1200x675.jpg"
+        },
+        {
+          "title": "Stablecoin Regulation Draws Fidelity and Six Other Firms to the OCC",
+          "description": "Seven companies, including Fidelity Digital Assets, SoFi Bank and Paxos, have pending applications with the OCC for payment stablecoin licenses under the GENIUS Act.",
+          "url": "https://www.dcforecasts.com/regulation/stablecoin-regulation-seven-occ-applicants/",
           "source": "Dcforecasts.com",
-          "published": "2026-12-29T03:44:38Z",
-          "image": "https://www.dcforecasts.com/wp-content/uploads/2026/12/south-korea-crypto-market-makers-bitcoin-liquidity.webp"
+          "published": "2026-12-29T22:47:23Z",
+          "image": "https://www.dcforecasts.com/wp-content/uploads/2026/12/stablecoin-regulation-seven-occ-applicants.webp"
         },
         {
-          "title": "Crypto Price Predictions 2027: $100K Bitcoin, Altcoin Recovery, or Another Lost Year?",
-          "description": "After a challenging year, Bitcoin has given up much of its previous rise. Ethereum has been struggling, too. Many altcoins also posted significant falls. In...\nThe post Crypto Price Predictions 2027: $100K Bitcoin, Altcoin Recovery, or Another Lost Year? appe…",
-          "url": "https://bitcoinfoundation.org/news/analysis/crypto-price-predictions-100k-bitcoin-altcoin-recovery-or-another-lost-year/",
-          "source": "Bitcoinfoundation.org",
-          "published": "2026-12-28T21:20:22Z",
-          "image": "https://bitcoinfoundation.org/wp-content/uploads/2026/12/Crypto-Price-Predictions-2027_-100K-or-Lost-Year_.webp"
-        },
-        {
-          "title": "Trump-Era Crypto Rules Face Democrat Reckoning As 2027 Arrives",
-          "description": "Trump-Era Crypto Rules Face Democrat Reckoning As 2027 Arrives\n\n Authored by Jona Jaupi via Cointelegraph,\r\nThe US took several steps toward integrating cryptocurrencies into the traditional financial sphere in 2026, despite a difficult year for crypto invest…",
-          "url": "https://www.zerohedge.com/crypto/trump-era-crypto-rules-face-democrat-reckoning-2027-arrives",
-          "source": "Zerohedge.com",
-          "published": "2026-12-28T20:45:00Z",
-          "image": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/12255-1-trump-hearing-congress.jpg"
-        },
-        {
-          "title": "\"Even A Small Sale Would Come As A Shock\": Why Washington's Bitcoin Hoard Haunts Traders",
-          "description": "\"Even A Small Sale Would Come As A Shock\": Why Washington's Bitcoin Hoard Haunts Traders\n\n Authored by Yohan Yun via Cointelegraph,\r\nBitcoin has gone from an asset whose adoption by governments was celebrated as a milestone to one whose presence in state coff…",
-          "url": "https://www.zerohedge.com/crypto/even-small-sale-would-come-shock-why-washingtons-bitcoin-hoard-haunts-traders",
-          "source": "Zerohedge.com",
-          "published": "2026-12-28T17:45:00Z",
-          "image": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/12172-1-christmas-winter-capitol.png"
+          "title": "Michael Howell pitches XRP as US answer to China’s digital yuan",
+          "description": "Michael Howell of CrossBorder Capital says XRP could be a strategic financial asset for the US as China's digital yuan challenges dollar dominance.",
+          "url": "https://zycrypto.com/xrp-us-strategic-asset-china-digital-yuan-howell/",
+          "source": "ZyCrypto",
+          "published": "2026-12-29T22:24:14Z",
+          "image": "https://zycrypto.com/wp-content/uploads/2026/12/michael-howell-pitches-xrp-as-us-answer-to-china-s-kno1vz.webp"
         }
       ]
     },
@@ -115,6 +123,22 @@
       "icon": "🏥",
       "color": "#00cc88",
       "articles": [
+        {
+          "title": "The boldest bitcoin predictions for 2026 are in — from $25,000 to $150,000",
+          "description": "Many commentators saw bitcoin hitting new highs in 2026, but that did not materialize due to security concerns and macro factors weighing on the market.",
+          "url": "https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html",
+          "source": "CNBC",
+          "published": "2026-12-30T06:06:23Z",
+          "image": "https://image.cnbcfm.com/api/v1/image/108373743-1791342277720-gettyimages-2296543585-img_3420.jpeg?v=1793320464&w=1200&h=675"
+        },
+        {
+          "title": "India can attract global capital through tokenised financial assets",
+          "description": "Tokenisation could make Indian financial assets more useful as collateral, improve their integration with global financial markets and attract greater institutional investment by expanding financing options.",
+          "url": "https://m.economictimes.com/opinion/et-commentary/india-can-attract-global-capital-through-tokenised-financial-assets/articleshow/137148363.cms",
+          "source": "Economictimes.com",
+          "published": "2026-12-29T17:37:07Z",
+          "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-2903657,resizemode-75,msid-137148363/opinion/et-commentary/india-can-attract-global-capital-through-tokenised-financial-assets.jpg"
+        },
         {
           "title": "Bitcoin Nodes Get Leaner as Core 32.2 Trims Worst-Case Memory by 94%",
           "description": "Bitcoin nodes gained a more efficient way to store transactions today, December 29, with the release of Bitcoin Core 32.2. The maintenance update arrives 62 days after version 32.1 and cuts worst-case memory use for transactions stored by nodes by roughly 94%…",
@@ -132,14 +156,6 @@
           "image": "https://image.cnbcfm.com/api/v1/image/108578012-1798503224988-gettyimages-2265405488-AFP_A2TE8LU.jpeg?v=1798503406&w=1200&h=675"
         },
         {
-          "title": "Coinbase Christmas Day heist: A $86 million âsmall amountâ exposes the illusion of crypto security",
-          "description": "The Christmas Day theft from Coinbase, one of the largest cryptocurrency exchanges in the United States, was not merely a technical glitch. It was a direct strike against the fantasy that digital money, built on promises of decentralization and trust, has som…",
-          "url": "https://www.naturalnews.com/2026-12-28-coinbase-christmas-day-heist-a-86-million-small-amount-exposes-the-illusion-of-crypto-security.html",
-          "source": "Naturalnews.com",
-          "published": "2026-12-28T06:00:00Z",
-          "image": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/12/bitcoin-price-decline-cryptocurrency-market-selloff-ai-encryption-fears-7718-a259c9e8-original.jpg"
-        },
-        {
           "title": "Blockchain, Digital Payments, and the Search for Greater Transparency",
           "description": "Blockchain, Digital Payments, and the Search for Greater Transparency. Today, digital payments are common practice in Turkey. One can pay for food, cover home",
           "url": "https://improvephotography.com/74727/blockchain-digital-payments-and-the-search-for-greater-transparency/",
@@ -154,22 +170,6 @@
           "source": "Pr-inside.com",
           "published": "2026-12-25T03:09:13Z",
           "image": "https://www.pr-inside.com/images/logos/pr-inside/logo_pr-inside_fb.png"
-        },
-        {
-          "title": "Cosmos Health Granted Amazon U.K. Reseller Role for Leading Blood Glucose Monitoring Brands, Including Roche's Accu-Chek, Menarini's GlucoMen and Ascensia's Contour",
-          "description": "Cosmos Health Granted Amazon U.K. Reseller Role for Leading Blood Glucose Monitoring Brands, Including Roche's Accu-Chek, Menarini's GlucoMen and Ascensia's Contouryahoo.com",
-          "url": "https://finance.yahoo.com/healthcare/articles/cosmos-health-granted-amazon-u-142500076.html",
-          "source": "Yahoo Entertainment",
-          "published": "2026-12-23T16:15:53Z",
-          "image": "https://s.yimg.com/lo/mysterio/api/769fae3518ca996333b62d0eac9d45e0150a45340c72c22f3e7db6b3433142c5/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Faccesswire.ca%2Fdc2ff1403d630a7ef4814c3bbeacc3bb.png"
-        },
-        {
-          "title": "Alan Duffy new chair of Digital Assets Industry Group",
-          "description": "Financial services executive Alan Duffy has been named as chair of the Digital Assets Industry Group (DAIG).",
-          "url": "https://www.rte.ie/news/business/2026/1223/1603910-alan-duffy-new-chair-of-digital-assets-industry-group/",
-          "source": "RTE",
-          "published": "2026-12-23T11:47:46Z",
-          "image": "https://www.rte.ie/images/00257a1a-1600.jpg"
         }
       ]
     },
@@ -183,36 +183,12 @@
           "icon": "💡",
           "articles": [
             {
-              "title": "Upbit Delays MAGMA Debut by 3 Hours After 55% Pre-Notice Rally",
-              "description": "MAGMA crypto rose 55% before Upbit announced its listing, then trading was delayed by three hours, putting the rally’s timing in the spotlight.\nThe post Upbit Delays MAGMA Debut by 3 Hours After 55% Pre-Notice Rally appeared first on Bitcoin Foundation.",
-              "url": "https://bitcoinfoundation.org/news/altcoins/upbit-delays-magma-debut-by-3-hours-after-55-pre-notice-rally/",
-              "source": "Bitcoinfoundation.org",
-              "published": "2026-12-29T09:16:19Z",
-              "image": "https://bitcoinfoundation.org/wp-content/uploads/2026/12/upbit-delays-magma-debut-by-3-hours-after-55-pre-notice-rally.webp"
-            },
-            {
-              "title": "Bitcoin mining difficulty sees first yearly drop in history as energy wars intensify",
-              "description": "The mining difficulty of Bitcoin has recorded its first annual decline in the 17-year history of the network, falling nearly 6 percent to 126.67 trillion in the latest adjustment, a development that exposes the deepening collision between cryptocurrency minin…",
-              "url": "https://www.naturalnews.com/2026-12-29-bitcoin-mining-difficulty-sees-first-yearly-drop.html",
-              "source": "Naturalnews.com",
-              "published": "2026-12-29T06:00:00Z",
-              "image": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/12/bitcoin-price-decline-quantum-encryption-post-quantum-cryptography-7737-21e02fbd-original.jpg"
-            },
-            {
-              "title": "a-better-antivirus",
-              "description": "Free, open-source infostealer detection for Windows, macOS and Linux. Plants fake passwords, crypto wallets, Discord tokens and browser logins and freezes any program that opens one, usually within 0.1 s. Use it alongside your antivirus.",
-              "url": "https://kitploit.com/en/tools/github/vulnix0x4/a-better-antivirus",
-              "source": "Kitploit.com",
-              "published": "2026-12-29T02:11:30Z",
-              "image": "https://assets.kitploit.com/production/public/tools/68207/8336894025d080bc4114a8a8a6487abfb6be962b03a765bb5361ba6bda9afda9-social-v1.webp"
-            },
-            {
-              "title": "New Polymarket accounts tripled to 32.5% of YES buyers before the Cuba strike",
-              "description": "A check of Polymarket, Kalshi, Polygon wallet funding and US options around the December 28, 2026 US strike on Cuba. No large insider swept the book, but brand-new accounts jumped from 11.0% to 32.5% of Polymarket YES buyers in the final 24 hours (p = 0.003).",
-              "url": "https://petervijeh.com/projects/cuba-strike",
-              "source": "Petervijeh.com",
-              "published": "2026-12-28T22:35:04Z",
-              "image": "https://petervijeh.com/projects/cuba-strike/opengraph-image"
+              "title": "\"Perpetual\" Lasted Eight Weeks: Court Freezes Single-Stock Perps In Win For Citadel, Cboe Over Coinbase And Kalshi",
+              "description": "\"Perpetual\" Lasted Eight Weeks: Court Freezes Single-Stock Perps In Win For Citadel, Cboe Over Coinbase And Kalshi\n\n Perpetual futures on US stocks were supposed to never expire (at least by definition). They made it exactly eight weeks.\r\nOn Tuesday, Manhatta…",
+              "url": "https://www.zerohedge.com/markets/perpetual-lasted-eight-weeks-court-freezes-single-stock-perps-win-citadel-cboe-over",
+              "source": "Zerohedge.com",
+              "published": "2026-12-30T05:05:40Z",
+              "image": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/kalshi%20perps.png"
             }
           ]
         },
@@ -221,28 +197,44 @@
           "icon": "☁️",
           "articles": [
             {
-              "title": "Google Docs Scam Promises a 30-Second Fix. Your Crypto Is the Target",
-              "description": "The contract opens on Google’s own site. Then a fake error asks you to run a command on your computer, putting your accounts and crypto wallet at risk.",
-              "url": "https://www.newsbtc.com/crypto-news/google-docs-scam-crypto-wallets/",
-              "source": "newsBTC",
-              "published": "2026-12-29T10:48:37Z",
-              "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/google-docs-crypto-scam-684f17a9a7ce.jpg"
+              "title": "P7 iPhone Stealer Hides C2 Servers Inside Nike, Facebook and Telegram Logos",
+              "description": "iPhone stealer P7 hides command servers inside popular logos, stealing passwords, crypto wallets and private messages across 90+ countries. P7 is iPhone stealer that hides its command servers inside images of stolen Nike, Facebook and Telegram logos. Accordin…",
+              "url": "https://securityaffairs.com/206879/malware/p7-iphone-stealer-hides-c2-servers-inside-nike-facebook-and-telegram-logos.html",
+              "source": "Securityaffairs.com",
+              "published": "2026-12-30T09:53:16Z",
+              "image": "https://securityaffairs.com/wp-content/uploads/2026/12/image-64.png"
             },
             {
-              "title": "2026: The year cyberattacks became an everyday occurrence",
-              "description": "As AI is used to both identify and exploit vulnerabilities, one of the defining questions for cybersecurity in the coming year will be who can put the technology to better use - those carrying out cyberattacks or those trying to prevent them.",
-              "url": "https://www.rte.ie/news/2026-in-review/2026/1229/1604190-clarity-cybersecurity-2026/",
-              "source": "RTE",
-              "published": "2026-12-29T06:00:01Z",
-              "image": "https://www.rte.ie/images/00259444-1600.jpg"
-            },
-            {
-              "title": "Adam Back urges Strategy to buy $3 billion in BTC over stock buybacks",
-              "description": "Adam Back urges Michael Saylor's Strategy to buy $3 billion in Bitcoin, arguing it would create more value for shareholders than preferred-stock buybacks.",
-              "url": "https://zycrypto.com/adam-back-strategy-buy-3-billion-bitcoin/",
+              "title": "Changer+ Stablecoin Wallet Announces Industry-First Wallet Score for All Users After 1.5M+ Global Installations",
+              "description": "Changer+, a self-custodial stablecoin wallet, has launched free address risk checks and zero network fees on eligible transfers after 1.5M installs.",
+              "url": "https://zycrypto.com/press-release/changer-plus-stablecoin-wallet-launches-wallet-score/",
               "source": "ZyCrypto",
-              "published": "2026-12-28T17:05:25Z",
-              "image": "https://zycrypto.com/wp-content/uploads/2026/12/adam-back-urges-strategy-to-buy-3-billion-in-btc-o-zm5nfk.webp"
+              "published": "2026-12-30T07:21:49Z",
+              "image": "https://zycrypto.com/wp-content/uploads/2026/12/Changer-Stablecoin-Wallet-Announces-Industry-First-Wallet-Score-for-All-Users-After-1.5M-Global-Installations.webp"
+            },
+            {
+              "title": "ETH whale who bought $73M at $2,132 starts selling to cut losses",
+              "description": "A large Ethereum holder sent 1,820 ETH worth $2.82 million to FalconX, Lookonchain data shows, as paper losses on the position reach about $24 million.",
+              "url": "https://zycrypto.com/ethereum-whale-moves-eth-falconx-cut-losses/",
+              "source": "ZyCrypto",
+              "published": "2026-12-29T22:20:04Z",
+              "image": "https://zycrypto.com/wp-content/uploads/2026/12/eth-whale-who-bought-73m-at-2-132-starts-selling-t-jwzlf6.webp"
+            },
+            {
+              "title": "US judge blocks Kalshi, Coinnbase stock perpetuals",
+              "description": "WASHINGTON, Dec 29 : A federal judge in Manhattan on Tuesday blocked US regulators' decision last month to allow the trading platforms Kalshi, Bitnomial and Coinbase to offer so-called perpetuals that are based on the value of individual stocks.The decision m…",
+              "url": "https://www.channelnewsasia.com/business/us-judge-blocks-kalshi-coinnbase-stock-perpetuals-6741961",
+              "source": "CNA",
+              "published": "2026-12-29T20:18:35Z",
+              "image": "https://dam.mediacorp.sg/image/upload/s--2sc8Ey8O--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-29T202056Z_3_LYNXMPEMBS1C6_RTROPTP_3_KALSHI-MASSACHUSETTS-LAWSUIT.JPG?itok=Qs8OJJGZ"
+            },
+            {
+              "title": "US judge blocks Kalshi, Coinbase stock perpetuals",
+              "description": "WASHINGTON, Dec 29 : A federal judge in Manhattan on Tuesday blocked US regulators' decision last month to allow the trading platforms Kalshi, Bitnomial and Coinbase to offer so-called perpetuals that are based on the value of individual stocks.The decision m…",
+              "url": "https://www.channelnewsasia.com/business/us-judge-blocks-kalshi-coinbase-stock-perpetuals-6741961",
+              "source": "CNA",
+              "published": "2026-12-29T20:18:35Z",
+              "image": "https://dam.mediacorp.sg/image/upload/s--2sc8Ey8O--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-29T202056Z_3_LYNXMPEMBS1C6_RTROPTP_3_KALSHI-MASSACHUSETTS-LAWSUIT.JPG?itok=Qs8OJJGZ"
             },
             {
               "title": "The Year in Quantum Computing 2026: Forcing Crypto's Hand",
@@ -267,14 +259,6 @@
               "source": "Cointelegraph",
               "published": "2026-12-24T18:00:00Z",
               "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9CKDZFKFTPRRF7T3QNW3X8M/hi-will-quantum-safe-crypto-slow-ethereum-down-the-performance-tradeoff-explained-1280x853.webp"
-            },
-            {
-              "title": "What Is DIA Crypto? Upbit Listing and Its 175% Pre-Launch Rally",
-              "description": "The DIA Upbit listing followed a 175% pre-trading rally across KRW, BTC and USDT markets, while conflicting price feeds made the token’s move harder to track.\nThe post What Is DIA Crypto? Upbit Listing and Its 175% Pre-Launch Rally appeared first on Bitcoin F…",
-              "url": "https://bitcoinfoundation.org/news/altcoins/what-is-dia-crypto-upbit-listing-and-its-175-pre-launch-rally/",
-              "source": "Bitcoinfoundation.org",
-              "published": "2026-12-23T09:38:05Z",
-              "image": "https://bitcoinfoundation.org/wp-content/uploads/2026/12/what-is-dia-crypto-upbit-listing-and-its-175-pre-launch-rally.webp"
             }
           ]
         }
