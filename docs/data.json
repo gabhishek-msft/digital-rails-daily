@@ -1,11 +1,27 @@
 {
-  "date": "December 31, 2026",
+  "date": "January 01, 2027",
   "categories": {
     "zkp-finance": {
       "title": "ZKP in Finance",
       "icon": "🛡️",
       "color": "#ffb900",
       "articles": [
+        {
+          "title": "Starknet Price Jumps 31%, Zcash Reclaims $1,000 After Seven Weeks",
+          "description": "Zcash cleared $1,000 first. Starknet held 8 cents longer. Buyers who waited for those two prices saw almost the same return by 07:00 UTC.",
+          "url": "https://www.newsbtc.com/altcoin-news/starknet-price-rally-zcash-1000/",
+          "source": "newsBTC",
+          "published": "2026-12-31T07:20:24Z",
+          "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/starknet-zcash-rally-e63d4d9f90f3.jpg"
+        },
+        {
+          "title": "intrpt",
+          "description": "CLI security scanner for smart contracts: proposes attacks, writes sandboxed tests, delivers independently validated candidates (EVM, Solana/Anchor, Aptos Move, Sui Move)",
+          "url": "https://kitploit.com/en/tools/github/nrvxvn/intrpt",
+          "source": "Kitploit.com",
+          "published": "2026-12-30T19:16:36Z",
+          "image": "https://assets.kitploit.com/production/public/tools/68433/8cdc8c0ce85bd5cd65b5b7272aac3b2be82b0ff0935f24d6bf0e593df03f50bd-social-v1.webp"
+        },
         {
           "title": "Starknet Voters Back Shared Proof of Work Offering Miners Extra STRK",
           "description": "Starknet's community backed a proposed independent blockchain secured through merged mining with Bitcoin, with 94.08% of participating voting power in favor.",
@@ -38,6 +54,22 @@
       "color": "#e6a200",
       "articles": [
         {
+          "title": "BNB Chain Delays New Layer-1 Mainnet Target to H2 2027",
+          "description": "BNB Chain has shifted its new layer-1 mainnet target to the second half of 2027, retaining BNB as its native token without requiring existing apps to move.\nThe post BNB Chain Delays New Layer-1 Mainnet Target to H2 2027 appeared first on Bitcoin Foundation.",
+          "url": "https://bitcoinfoundation.org/news/altcoins/bnb-chain-delays-new-layer-1-mainnet-target-to-h2-2027/",
+          "source": "Bitcoinfoundation.org",
+          "published": "2026-12-31T10:00:20Z",
+          "image": "https://bitcoinfoundation.org/wp-content/uploads/2026/12/bnb-chain-delays-new-layer-1-mainnet-target-to-h2-2027.webp"
+        },
+        {
+          "title": "Ethereum researcher claims AI advance that could weaken crypto wallet security",
+          "description": "Researchers claim to have developed a faster method for attacking two elliptic curves using conventional computers, though Bitcoin and Ethereum face no immediate threat.",
+          "url": "https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography",
+          "source": "Cointelegraph",
+          "published": "2026-12-30T19:09:45Z",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB3VAPX3HA5BQFN72SC8YN9E/hi-what-is-brain-chip.png"
+        },
+        {
           "title": "Zcash co-founder aims to make privacy proofs quantum-resistant within weeks",
           "description": "Zcash co-founder Sean Bowe aims to replace the cryptographic proofs that secure private transactions with quantum-resistant alternatives within weeks.",
           "url": "https://cointelegraph.com/news/zcash-co-founder-quantum-proof-private-transactions-weeks",
@@ -53,6 +85,54 @@
       "color": "#00a4ef",
       "articles": [
         {
+          "title": "Crypto Crystal Ball 2027: Will Congress Ever Pass the Clarity Act?",
+          "description": "Experts say a crypto market structure bill could still pass in a Democrat-controlled Congress, but it'll have to start from scratch.",
+          "url": "https://decrypt.co/385228/crypto-crystal-ball-2027-will-congress-ever-pass-clarity-act",
+          "source": "Decrypt",
+          "published": "2026-12-31T14:01:02Z",
+          "image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/05/US-Capitol-decrypt-style-02-gID_7.png"
+        },
+        {
+          "title": "Treasury sets an outer 200% limit for qualifying stablecoin issuers’ transition issuance",
+          "description": "A temporary GENIUS Act safe harbor starts Jan. 18 for qualifying pre-existing State-approved issuers; its 200% ceiling is only an outer limit alongside separate de minimis and ordinary-course conditions.",
+          "url": "https://forkast.news/treasury-sets-an-outer-200-limit-for-qualifying-stablecoin-issuers-transition-issuance/",
+          "source": "Forkast.news",
+          "published": "2026-12-31T12:30:54Z",
+          "image": "https://forkast.news/wp-content/uploads/2026/12/treasury-state-stablecoin-transition-cap-5518e016-1024x687.jpg"
+        },
+        {
+          "title": "Senate Banking Committee Gains a Democratic Backer of Bitcoin Reserves",
+          "description": "James Talarico will join the Senate Banking Committee in January, bringing a lawmaker who voted to create the Texas Bitcoin reserve into one of Washington's main arenas for financial policy. Senate Democratic Leader Chuck Schumer announced the assignments on …",
+          "url": "https://www.dcforecasts.com/bitcoin-news/senate-banking-committee-talarico-texas-bitcoin-reserve/",
+          "source": "Dcforecasts.com",
+          "published": "2026-12-31T06:44:45Z",
+          "image": "https://www.dcforecasts.com/wp-content/uploads/2026/12/senate-banking-committee-talarico-texas-bitcoin-reserve.webp"
+        },
+        {
+          "title": "NYDFS Finalizes Stablecoin Rulebook, Giving Current Issuers a One-Year Runway",
+          "description": "New York's Department of Financial Services, known as NYDFS, adopted a new stablecoin regulation on December 30, 2026, aligning the state's oversight with the federal GENIUS Act ahead of their shared January 18, 2027 start.",
+          "url": "https://www.dcforecasts.com/regulation/nydfs-stablecoin-rulebook-one-year-transition/",
+          "source": "Dcforecasts.com",
+          "published": "2026-12-30T22:48:10Z",
+          "image": "https://www.dcforecasts.com/wp-content/uploads/2026/12/nydfs-stablecoin-rulebook-one-year-transition.webp"
+        },
+        {
+          "title": "7 Financial Firms Seek Stablecoin Licenses Before GENIUS Deadline",
+          "description": "Seven companies are now seeking payment stablecoin licenses before the GENIUS Act goes into effect next month. The latest application came from Fidelity Digital Assets on Monday (Dec. 28), while SoFi and Paxos submitted their applications last week. The GENIU…",
+          "url": "https://www.pymnts.com/cryptocurrency/2026/7-financial-firms-seek-stablecoin-licenses-before-genius-deadline/",
+          "source": "pymnts.com",
+          "published": "2026-12-30T21:00:04Z",
+          "image": "https://www.pymnts.com/wp-content/uploads/2026/11/OCC-Office-of-the-Comptroller-of-the-Currency.jpeg?w=457"
+        },
+        {
+          "title": "Bitcoin’s security scare raises a question for Wall Street’s tokenized stocks",
+          "description": "Two headlines caught my eye over the past week. Bitcoin fell to its lowest price in more than two years after U.S. officials warned that advances in AI could put some forms of cryptography at risk. Meanwhile, Nasdaq put a date on its plans to trade tokenized …",
+          "url": "https://activistpost.com/bitcoins-security-scare-raises-a-question-for-wall-streets-tokenized-stocks/",
+          "source": "Activistpost.com",
+          "published": "2026-12-30T17:00:00Z",
+          "image": "https://activistpost.com/wp-content/uploads/2026/12/Wells-Fargo-More-Than-Doubles-Its-Bitcoin-ETF-Stake-to-2.35-Billion-1024x576.jpg"
+        },
+        {
           "title": "The Year in Crypto ETFs 2026: Wall Street Built More Doors as Investors Headed for the Exits",
           "description": "Morgan Stanley, BlackRock and Bitwise all launched new crypto funds this year. Meanwhile, spot Bitcoin ETFs are all but certain to post their first year of net outflows.",
           "url": "https://decrypt.co/385785/year-crypto-etfs-2026-wall-street-built-more-doors-investors-head-exits",
@@ -67,54 +147,6 @@
           "source": "Cointelegraph",
           "published": "2026-12-30T11:00:00Z",
           "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA4H0XP6WNKC7QCQ47ZA6YT3/hi-3-trends-that-will-make-crypto-mainstream-1280x853.webp"
-        },
-        {
-          "title": "North Korea Stole $6.96 Billion in Crypto During 2026, South Korean Intelligence Agency Says",
-          "description": "South Korea’s National Intelligence Service (NIS) announced on Tuesday, Dec. 29, that North Korea stole 9.3 trillion won ($6.96 billion) in cryptocurrency from overseas firms in 2026 – the most on record, according to the agency’s annual assessment of cyber t…",
-          "url": "https://www.naturalnews.com/2026-12-30-north-korea-stole-crypto-2026-sokor-intelligence.html",
-          "source": "Naturalnews.com",
-          "published": "2026-12-30T06:00:00Z",
-          "image": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/12/cryptocurrency-theft-north-korea-hacking-binance-heist-8377-54e9ad9a-original.jpg"
-        },
-        {
-          "title": "Nigeria’s capital market records historic growth in 2026",
-          "description": "Nigeria’s capital market growth in 2026 pushed market capitalisation above N220tn, driven by T+1 settlement, regulatory reforms and the Dangote refinery li\n\nRead More: https://punchng.com/nigerias-capital-market-records-historic-growth-in-2026/",
-          "url": "https://punchng.com/nigerias-capital-market-records-historic-growth-in-2026/",
-          "source": "The Punch",
-          "published": "2026-12-30T01:03:10Z",
-          "image": "https://cdn.punchng.com/wp-content/uploads/2025/12/02021241/Nigerias-Stock-Market.jpg"
-        },
-        {
-          "title": "Stablecoins’ 2027 Growth Market Is the Cost of Trust",
-          "description": "The stablecoin industry is entering 2027 with an unusual problem. The cheaper it becomes to move digital money on the blockchain, the more valuable it becomes to protect it. That is just one thread connecting some of the final cryptocurrency headlines of 2026…",
-          "url": "https://www.pymnts.com/cryptocurrency/2026/stablecoins-2027-growth-market-is-the-cost-of-trust/",
-          "source": "pymnts.com",
-          "published": "2026-12-30T00:00:25Z",
-          "image": "https://www.pymnts.com/wp-content/uploads/2026/12/SB5-digital-asset-vault-1.jpeg"
-        },
-        {
-          "title": "Diamond Bankruptcy: Fees, Settlements and the Consignment Saga",
-          "description": "The Diamond Comic Distributors Chapter 7 bankruptcy liquidation continues to generate paperwork, professional fees, and the occasional recovered dollar. Over the past couple of weeks, the court filings have piled up again: new fee applications topping half a …",
-          "url": "https://bleedingcool.com/comics/diamond-bankruptcy-fees-settlements-and-the-consignment-saga/",
-          "source": "Bleeding Cool News",
-          "published": "2026-12-29T22:58:09Z",
-          "image": "https://bleedingcool.com/wp-content/uploads/2025/01/diamond-comics-distributors-bankruptcy-1200x675.jpg"
-        },
-        {
-          "title": "Stablecoin Regulation Draws Fidelity and Six Other Firms to the OCC",
-          "description": "Seven companies, including Fidelity Digital Assets, SoFi Bank and Paxos, have pending applications with the OCC for payment stablecoin licenses under the GENIUS Act.",
-          "url": "https://www.dcforecasts.com/regulation/stablecoin-regulation-seven-occ-applicants/",
-          "source": "Dcforecasts.com",
-          "published": "2026-12-29T22:47:23Z",
-          "image": "https://www.dcforecasts.com/wp-content/uploads/2026/12/stablecoin-regulation-seven-occ-applicants.webp"
-        },
-        {
-          "title": "Michael Howell pitches XRP as US answer to China’s digital yuan",
-          "description": "Michael Howell of CrossBorder Capital says XRP could be a strategic financial asset for the US as China's digital yuan challenges dollar dominance.",
-          "url": "https://zycrypto.com/xrp-us-strategic-asset-china-digital-yuan-howell/",
-          "source": "ZyCrypto",
-          "published": "2026-12-29T22:24:14Z",
-          "image": "https://zycrypto.com/wp-content/uploads/2026/12/michael-howell-pitches-xrp-as-us-answer-to-china-s-kno1vz.webp"
         }
       ]
     },
@@ -124,6 +156,22 @@
       "color": "#00cc88",
       "articles": [
         {
+          "title": "Bittensor suspected exploited; WTAO crashes up to 91%, chain halts",
+          "description": "A wallet dumped 139,204 WTAO and 19,049 TAO for about $12.36M in ETH as the Bittensor chain halted. Upbit and Bithumb suspended TAO.\nThe post Bittensor suspected exploited; WTAO crashes up to 91%, chain halts appeared first on Techreport.",
+          "url": "https://techreport.com/news/business/bittensor-suspected-exploit-wtao-crash/",
+          "source": "Techreport.com",
+          "published": "2026-12-31T03:05:30Z",
+          "image": "https://techreport.com/wp-content/uploads/2026/12/bittensor-wtao-wallet-blueprint.jpg"
+        },
+        {
+          "title": "Coinbase Says Flaw in Deposit Process Allowed $87.5 Million Hack",
+          "description": "The hacker who stole $87.5 million of Coinbase corporate funds on Friday (Dec. 25) exploited a flaw in how the company processes Solana deposits, Coinbase said in a Tuesday (Dec. 29) blog post. In the attack, the hacker used the flaw to cause Coinbase’s syste…",
+          "url": "https://www.pymnts.com/cryptocurrency/2026/coinbase-says-flaw-in-deposit-process-allowed-87-5-million-hack/",
+          "source": "pymnts.com",
+          "published": "2026-12-30T20:12:27Z",
+          "image": "https://www.pymnts.com/wp-content/uploads/2026/12/Coinbase.jpeg"
+        },
+        {
           "title": "The boldest bitcoin predictions for 2026 are in — from $25,000 to $150,000",
           "description": "Many commentators saw bitcoin hitting new highs in 2026, but that did not materialize due to security concerns and macro factors weighing on the market.",
           "url": "https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html",
@@ -132,28 +180,20 @@
           "image": "https://image.cnbcfm.com/api/v1/image/108373743-1791342277720-gettyimages-2296543585-img_3420.jpeg?v=1793320464&w=1200&h=675"
         },
         {
+          "title": "Ripple Became a Bank in 2026, Yet XRP Lost Its $1 Historic Support Level: Inside Crypto’s Wildest Year Yet",
+          "description": "Ripple won final OCC approval for a national trust bank in October 2026, but XRP fell below $1 by mid-November and has yet to reclaim the level.",
+          "url": "https://zycrypto.com/ripple-national-trust-bank-xrp-loses-1-dollar-support/",
+          "source": "ZyCrypto",
+          "published": "2026-12-29T18:33:55Z",
+          "image": "https://zycrypto.com/wp-content/uploads/2026/12/ripple-became-a-bank-in-2026-yet-xrp-lost-its-1-hi-36gdbv.webp"
+        },
+        {
           "title": "India can attract global capital through tokenised financial assets",
           "description": "Tokenisation could make Indian financial assets more useful as collateral, improve their integration with global financial markets and attract greater institutional investment by expanding financing options.",
           "url": "https://m.economictimes.com/opinion/et-commentary/india-can-attract-global-capital-through-tokenised-financial-assets/articleshow/137148363.cms",
           "source": "Economictimes.com",
           "published": "2026-12-29T17:37:07Z",
           "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-2903657,resizemode-75,msid-137148363/opinion/et-commentary/india-can-attract-global-capital-through-tokenised-financial-assets.jpg"
-        },
-        {
-          "title": "Bitcoin Nodes Get Leaner as Core 32.2 Trims Worst-Case Memory by 94%",
-          "description": "Bitcoin nodes gained a more efficient way to store transactions today, December 29, with the release of Bitcoin Core 32.2. The maintenance update arrives 62 days after version 32.1 and cuts worst-case memory use for transactions stored by nodes by roughly 94%…",
-          "url": "https://www.dcforecasts.com/bitcoin-news/bitcoin-nodes-core-32-2-memory-upgrade/",
-          "source": "Dcforecasts.com",
-          "published": "2026-12-29T07:47:37Z",
-          "image": "https://www.dcforecasts.com/wp-content/uploads/2026/12/bitcoin-nodes-core-32-2-memory-upgrade.webp"
-        },
-        {
-          "title": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
-          "description": "The Iran war disrupted Dubai's crypto industry, but exchange flows recovered within weeks. Oil prices and U.S. sanctions could shape what happens in 2027.",
-          "url": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
-          "source": "CNBC",
-          "published": "2026-12-29T00:21:14Z",
-          "image": "https://image.cnbcfm.com/api/v1/image/108578012-1798503224988-gettyimages-2265405488-AFP_A2TE8LU.jpeg?v=1798503406&w=1200&h=675"
         },
         {
           "title": "Blockchain, Digital Payments, and the Search for Greater Transparency",
@@ -183,12 +223,28 @@
           "icon": "💡",
           "articles": [
             {
-              "title": "\"Perpetual\" Lasted Eight Weeks: Court Freezes Single-Stock Perps In Win For Citadel, Cboe Over Coinbase And Kalshi",
-              "description": "\"Perpetual\" Lasted Eight Weeks: Court Freezes Single-Stock Perps In Win For Citadel, Cboe Over Coinbase And Kalshi\n\n Perpetual futures on US stocks were supposed to never expire (at least by definition). They made it exactly eight weeks.\r\nOn Tuesday, Manhatta…",
-              "url": "https://www.zerohedge.com/markets/perpetual-lasted-eight-weeks-court-freezes-single-stock-perps-win-citadel-cboe-over",
-              "source": "Zerohedge.com",
-              "published": "2026-12-30T05:05:40Z",
-              "image": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/kalshi%20perps.png"
+              "title": "Brazil’s $10,000 Self Custody Transfers Get a 24-Hour Fraud Check on January 1",
+              "description": "Moving newly funded crypto from a Brazilian platform into self custody will involve a standard 24-hour wait for transfers above $10,000 starting January 1, 2027. The Central Bank of Brazil's fraud-prevention rule also covers transfers to foreign crypto busine…",
+              "url": "https://www.dcforecasts.com/regulation/brazil-self-custody-24-hour-crypto-transfer-check-2027/",
+              "source": "Dcforecasts.com",
+              "published": "2026-12-31T08:49:55Z",
+              "image": "https://www.dcforecasts.com/wp-content/uploads/2026/12/brazil-self-custody-24-hour-crypto-transfer-check-2027.webp"
+            },
+            {
+              "title": "gpucc Hands an Entire C Compiler to an RTX 3090 and Spits Out a Bootable Linux Kernel in 0.56 Seconds",
+              "description": "Developer kklemon's experimental CUDA toolchain skips the host CPU for parsing and code generation, speeding up SQLite and FFmpeg builds too while trading away heavy runtime optimizations.",
+              "url": "https://lockergnome.com/gpucc-hands-an-entire-c-compiler-to-an-rtx-and-spits-out-a/",
+              "source": "Lockergnome.com",
+              "published": "2026-12-30T20:55:06Z",
+              "image": "https://lockergnome.com/_astro/gpucc-hands-an-entire-c-compiler-to-an-rtx-and-spits-out-a.BzcowfDr_Z4tkPo.jpg"
+            },
+            {
+              "title": "Early-stage startups face cybersecurity questions",
+              "description": "Even early-stage startups face an urgent question from investors: Who’s in charge of your security?\nRob Hadick, managing partner of crypto venture firm Dragonfly, once saved the question for later funding rounds. But now “even the early-stage companies, they …",
+              "url": "https://biztoc.com/x/ccd9f53e07023c09",
+              "source": "Biztoc.com",
+              "published": "2026-12-30T17:03:44Z",
+              "image": "https://cdn.biztoc.com/ccd9f53e07023c09_s.webp"
             }
           ]
         },
@@ -197,44 +253,28 @@
           "icon": "☁️",
           "articles": [
             {
-              "title": "P7 iPhone Stealer Hides C2 Servers Inside Nike, Facebook and Telegram Logos",
-              "description": "iPhone stealer P7 hides command servers inside popular logos, stealing passwords, crypto wallets and private messages across 90+ countries. P7 is iPhone stealer that hides its command servers inside images of stolen Nike, Facebook and Telegram logos. Accordin…",
-              "url": "https://securityaffairs.com/206879/malware/p7-iphone-stealer-hides-c2-servers-inside-nike-facebook-and-telegram-logos.html",
-              "source": "Securityaffairs.com",
-              "published": "2026-12-30T09:53:16Z",
-              "image": "https://securityaffairs.com/wp-content/uploads/2026/12/image-64.png"
-            },
-            {
-              "title": "Changer+ Stablecoin Wallet Announces Industry-First Wallet Score for All Users After 1.5M+ Global Installations",
-              "description": "Changer+, a self-custodial stablecoin wallet, has launched free address risk checks and zero network fees on eligible transfers after 1.5M installs.",
-              "url": "https://zycrypto.com/press-release/changer-plus-stablecoin-wallet-launches-wallet-score/",
+              "title": "Bitcoin could near $3M with 10% of global assets, Todd Ault suggests",
+              "description": "Todd Ault sees Bitcoin as a global reserve asset that could capture up to 10% of $600 trillion in wealth, implying a price near $3 million per coin.",
+              "url": "https://zycrypto.com/bitcoin-3-million-todd-ault-global-reserve-asset/",
               "source": "ZyCrypto",
-              "published": "2026-12-30T07:21:49Z",
-              "image": "https://zycrypto.com/wp-content/uploads/2026/12/Changer-Stablecoin-Wallet-Announces-Industry-First-Wallet-Score-for-All-Users-After-1.5M-Global-Installations.webp"
+              "published": "2026-12-31T12:38:54Z",
+              "image": "https://zycrypto.com/wp-content/uploads/2026/12/bitcoin-could-near-3m-with-10-of-global-assets-tod-34rhvy.webp"
             },
             {
-              "title": "ETH whale who bought $73M at $2,132 starts selling to cut losses",
-              "description": "A large Ethereum holder sent 1,820 ETH worth $2.82 million to FalconX, Lookonchain data shows, as paper losses on the position reach about $24 million.",
-              "url": "https://zycrypto.com/ethereum-whale-moves-eth-falconx-cut-losses/",
-              "source": "ZyCrypto",
-              "published": "2026-12-29T22:20:04Z",
-              "image": "https://zycrypto.com/wp-content/uploads/2026/12/eth-whale-who-bought-73m-at-2-132-starts-selling-t-jwzlf6.webp"
+              "title": "From IPO mania to bitcoin’s bust, these 5 storylines defined markets in 2026",
+              "description": "Memory stocks soared, an oil shock fueled inflation, and value trounced growth. Let's recap a wild year for investors.",
+              "url": "https://www.businessinsider.com/stock-market-2026-review-spacex-anthropic-ipos-ai-oil-bitcoin-2026-12",
+              "source": "Business Insider",
+              "published": "2026-12-31T10:50:01Z",
+              "image": "https://i.insider.com/6b363bad3b3f4da20865945d?width=1200&format=jpeg"
             },
             {
-              "title": "US judge blocks Kalshi, Coinnbase stock perpetuals",
-              "description": "WASHINGTON, Dec 29 : A federal judge in Manhattan on Tuesday blocked US regulators' decision last month to allow the trading platforms Kalshi, Bitnomial and Coinbase to offer so-called perpetuals that are based on the value of individual stocks.The decision m…",
-              "url": "https://www.channelnewsasia.com/business/us-judge-blocks-kalshi-coinnbase-stock-perpetuals-6741961",
-              "source": "CNA",
-              "published": "2026-12-29T20:18:35Z",
-              "image": "https://dam.mediacorp.sg/image/upload/s--2sc8Ey8O--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-29T202056Z_3_LYNXMPEMBS1C6_RTROPTP_3_KALSHI-MASSACHUSETTS-LAWSUIT.JPG?itok=Qs8OJJGZ"
-            },
-            {
-              "title": "US judge blocks Kalshi, Coinbase stock perpetuals",
-              "description": "WASHINGTON, Dec 29 : A federal judge in Manhattan on Tuesday blocked US regulators' decision last month to allow the trading platforms Kalshi, Bitnomial and Coinbase to offer so-called perpetuals that are based on the value of individual stocks.The decision m…",
-              "url": "https://www.channelnewsasia.com/business/us-judge-blocks-kalshi-coinbase-stock-perpetuals-6741961",
-              "source": "CNA",
-              "published": "2026-12-29T20:18:35Z",
-              "image": "https://dam.mediacorp.sg/image/upload/s--2sc8Ey8O--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-29T202056Z_3_LYNXMPEMBS1C6_RTROPTP_3_KALSHI-MASSACHUSETTS-LAWSUIT.JPG?itok=Qs8OJJGZ"
+              "title": "Citi and Visa Help Crypto Companies Compete for Consumer Paychecks",
+              "description": "One of the most valuable assets in consumer banking arrives every other Friday. It’s the paycheck. And some of the biggest names in traditional financial services are making it easier for cryptocurrency companies to capture it. Two announcements in December i…",
+              "url": "https://www.pymnts.com/cryptocurrency/2026/citi-and-visa-help-crypto-companies-compete-for-consumer-paychecks/",
+              "source": "pymnts.com",
+              "published": "2026-12-31T09:02:26Z",
+              "image": "https://www.pymnts.com/wp-content/uploads/2026/12/digital-wallets-wages-income-crypto.jpeg"
             },
             {
               "title": "The Year in Quantum Computing 2026: Forcing Crypto's Hand",
@@ -251,14 +291,6 @@
               "source": "Xrpc.sh",
               "published": "2026-12-25T23:06:17Z",
               "image": "https://xrpc.sh/assets/og-image.png"
-            },
-            {
-              "title": "AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan",
-              "description": "Etherealize co-founder Danny Ryan says advances in AI are pushing banks and blockchain developers to accelerate their transition to quantum-resistant cryptography.",
-              "url": "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan",
-              "source": "Cointelegraph",
-              "published": "2026-12-24T18:00:00Z",
-              "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9CKDZFKFTPRRF7T3QNW3X8M/hi-will-quantum-safe-crypto-slow-ethereum-down-the-performance-tradeoff-explained-1280x853.webp"
             }
           ]
         }
